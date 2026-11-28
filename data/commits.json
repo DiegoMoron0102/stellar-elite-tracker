@@ -227008,5 +227008,520 @@
     "d": 0
    }
   ]
+ },
+ "fc22bda91741154bc1f7a7e2f50ba3b788979c46": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-28T21:49:13Z",
+  "message": "Prende anotarse con Google sin billetera y el perfil en la red principal (#329)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "src/sala/campana-persona.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/perfiles.test.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 8,
+    "d": 8
+   }
+  ]
+ },
+ "8873ba8b79921291a75f3b26a8cd7ed674823a38": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-28T21:34:50Z",
+  "message": "Lo que había que cerrar antes de prender el perfil y el modo de personas (#327)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "docs/threat-model.en.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/campana/adentro.ts",
+    "a": 13,
+    "d": 14
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/campana/conectar-persona.test.ts",
+    "a": 143,
+    "d": 6
+   },
+   {
+    "f": "src/campana/conectar-persona.ts",
+    "a": 52,
+    "d": 13
+   },
+   {
+    "f": "src/campana/google.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/campana/google.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/campana/memoria.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/campana/memoria.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 90,
+    "d": 3
+   },
+   {
+    "f": "src/docs-sala-personas.test.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/evento-ganadores.test.ts",
+    "a": 38,
+    "d": 1
+   },
+   {
+    "f": "src/evento-tarjeta.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 14,
+    "d": 5
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/participar.ts",
+    "a": 13,
+    "d": 9
+   },
+   {
+    "f": "src/sala/campana-persona-despues.test.ts",
+    "a": 209,
+    "d": 0
+   },
+   {
+    "f": "src/sala/celular-persona.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/sala/celular-persona.ts",
+    "a": 21,
+    "d": 3
+   },
+   {
+    "f": "src/sala/mundo-sala.ts",
+    "a": 12,
+    "d": 4
+   },
+   {
+    "f": "src/terminos-google.test.ts",
+    "a": 11,
+    "d": 5
+   },
+   {
+    "f": "src/ui/campana-resultado-codigos.test.ts",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-resultado.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/verify-personas.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 38,
+    "d": 12
+   },
+   {
+    "f": "workers/sala/src/alta-perfil.test.ts",
+    "a": 46,
+    "d": 5
+   },
+   {
+    "f": "workers/sala/src/campana.ts",
+    "a": 16,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 33,
+    "d": 14
+   },
+   {
+    "f": "workers/sala/src/perfiles.test.ts",
+    "a": 243,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/perfiles.ts",
+    "a": 130,
+    "d": 24
+   }
+  ]
+ },
+ "891b478c66f81a94b83790f366f00cd1fe644fc5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-28T20:05:49Z",
+  "message": "Quien organiza arma y activa sola una campaña de personas con premios en dólares (#326)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-festejo.test.ts",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares.test.ts",
+    "a": 253,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular.ts",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "src/campana/comision-panel-envios.test.ts",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "src/campana/comision-panel.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/campana/con-google-bandera.test.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "src/campana/con-google-bandera.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar-persona-dolares.test.ts",
+    "a": 160,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/bases-persona-dolares.test.ts",
+    "a": 171,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/bases.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/costo-envios.test.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/costo.ts",
+    "a": 14,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/estado.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/modo.test.ts",
+    "a": 155,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/modo.ts",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel-con-google.test.ts",
+    "a": 738,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel-persona-premio.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 77,
+    "d": 22
+   },
+   {
+    "f": "src/campana/ganaste-dolares.test.ts",
+    "a": 318,
+    "d": 0
+   },
+   {
+    "f": "src/campana/ganaste-dolares.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/campana/personas-dolares-paridad.test.ts",
+    "a": 247,
+    "d": 0
+   },
+   {
+    "f": "src/campana/personas-dolares.test.ts",
+    "a": 212,
+    "d": 0
+   },
+   {
+    "f": "src/campana/personas-dolares.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/campana/premio.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-crear.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-ganaste-dolares.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana-con-google.test.ts",
+    "a": 172,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 17,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-personas.test.ts",
+    "a": 310,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-firmar.test.ts",
+    "a": 27,
+    "d": 13
+   },
+   {
+    "f": "src/sala/campana-org-activar.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-persona.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/sala/campana-premio-en-mano.test.ts",
+    "a": 10,
+    "d": 9
+   },
+   {
+    "f": "src/sala/personas-estado.test.ts",
+    "a": 119,
+    "d": 0
+   },
+   {
+    "f": "src/sala/personas-estado.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/sala/validar-campana.ts",
+    "a": 9,
+    "d": 12
+   },
+   {
+    "f": "src/ui/campana-comision-envios.test.ts",
+    "a": 222,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 32,
+    "d": 9
+   },
+   {
+    "f": "src/ui/campana-mandar-real.test.ts",
+    "a": 178,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 985,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 188,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mandar-usdc-premio.test.ts",
+    "a": 532,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-usdc.ts",
+    "a": 90,
+    "d": 16
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 19,
+    "d": 5
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 40,
+    "d": 7
+   }
+  ]
  }
 }

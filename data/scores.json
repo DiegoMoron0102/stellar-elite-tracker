@@ -1,15 +1,15 @@
 {
- "generado": "2026-11-28T14:45:52+00:00",
+ "generado": "2026-11-28T23:07:49+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11426.81,
-   "per_capita": 11426.81,
-   "commits": 1757,
-   "pts_commits": 11145.81,
-   "dias_activos": 55,
+   "total": 11449.51,
+   "per_capita": 11449.51,
+   "commits": 1760,
+   "pts_commits": 11163.51,
+   "dias_activos": 56,
    "contribuidores": [
     "GuidoSV7",
     "nema1502"
@@ -391,7 +391,8 @@
    "2026-11-24": 82.35000000000001,
    "2026-11-25": 1677.7500000000005,
    "2026-11-26": 132.09000000000003,
-   "2026-11-27": 65.32
+   "2026-11-27": 65.32,
+   "2026-11-28": 17.7
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -605,7 +606,8 @@
    "2026-11-24": 17,
    "2026-11-25": 266,
    "2026-11-26": 20,
-   "2026-11-27": 10
+   "2026-11-27": 10,
+   "2026-11-28": 3
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -717,6 +719,36 @@
   }
  },
  "commits": [
+  {
+   "sha": "fc22bda",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-28T21:49:13Z",
+   "msg": "Prende anotarse con Google sin billetera y el perfil en la red principal (#329)",
+   "pts": 6.7,
+   "nota": ""
+  },
+  {
+   "sha": "8873ba8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-28T21:34:50Z",
+   "msg": "Lo que había que cerrar antes de prender el perfil y el modo de personas (#327)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "891b478",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-28T20:05:49Z",
+   "msg": "Quien organiza arma y activa sola una campaña de personas con premios en dólares (#326)",
+   "pts": 1.0,
+   "nota": "import masivo (55 archivos)"
+  },
   {
    "sha": "6fc3482",
    "team": "Tinkazo",
