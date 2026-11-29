@@ -227523,5 +227523,200 @@
     "d": 7
    }
   ]
+ },
+ "2992d702cc2c5c866719fa7be09ef9ac234e3740": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-28T23:18:49Z",
+  "message": "Lo que tiene que estar antes de prender el armador de campañas de personas con dólares (#331)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/legal.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/prd.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/campana-css.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/campana/campana.css",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/campana/conectar-persona.test.ts",
+    "a": 10,
+    "d": 7
+   },
+   {
+    "f": "src/campana/conectar-persona.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/panel-con-google.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "src/campana/persona-bandera.test.ts",
+    "a": 2,
+    "d": 7
+   },
+   {
+    "f": "src/campana/persona-bandera.ts",
+    "a": 3,
+    "d": 16
+   },
+   {
+    "f": "src/campana/personas-dolares-paridad.test.ts",
+    "a": 32,
+    "d": 4
+   },
+   {
+    "f": "src/campana/personas-dolares.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/campana/personas-dolares.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/campana/previa.test.ts",
+    "a": 113,
+    "d": 11
+   },
+   {
+    "f": "src/campana/textos-perfil.ts",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 0,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 11,
+    "d": 5
+   },
+   {
+    "f": "src/sala/activar-personas.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-org-activar.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-persona.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/terminos-google.test.ts",
+    "a": 84,
+    "d": 18
+   },
+   {
+    "f": "src/ui/campana-comision-envios.test.ts",
+    "a": 51,
+    "d": 3
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 25,
+    "d": 7
+   },
+   {
+    "f": "src/ui/campana-mandar-real.test.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 144,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 54,
+    "d": 16
+   },
+   {
+    "f": "src/ui/mandar-usdc-premio.test.ts",
+    "a": 58,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mandar-usdc.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/perfiles.ts",
+    "a": 3,
+    "d": 2
+   }
+  ]
  }
 }

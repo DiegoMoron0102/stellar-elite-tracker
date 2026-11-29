@@ -1,14 +1,14 @@
 {
- "generado": "2026-11-28T23:07:49+00:00",
+ "generado": "2026-11-29T04:40:36+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11449.51,
-   "per_capita": 11449.51,
-   "commits": 1760,
-   "pts_commits": 11163.51,
+   "total": 11459.51,
+   "per_capita": 11459.51,
+   "commits": 1761,
+   "pts_commits": 11173.51,
    "dias_activos": 56,
    "contribuidores": [
     "GuidoSV7",
@@ -392,7 +392,7 @@
    "2026-11-25": 1677.7500000000005,
    "2026-11-26": 132.09000000000003,
    "2026-11-27": 65.32,
-   "2026-11-28": 17.7
+   "2026-11-28": 27.7
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -607,7 +607,7 @@
    "2026-11-25": 266,
    "2026-11-26": 20,
    "2026-11-27": 10,
-   "2026-11-28": 3
+   "2026-11-28": 4
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -719,6 +719,16 @@
   }
  },
  "commits": [
+  {
+   "sha": "2992d70",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-28T23:18:49Z",
+   "msg": "Lo que tiene que estar antes de prender el armador de campañas de personas con dólares (#331)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "fc22bda",
    "team": "Tinkazo",
