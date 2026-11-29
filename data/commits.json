@@ -227718,5 +227718,1105 @@
     "d": 2
    }
   ]
+ },
+ "6da45f796f387fca0d5a0a8ecff316d6722512cd": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-29T14:01:42Z",
+  "message": "El piso de créditos del servicio de comisiones dice lo que corre (#345)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 40,
+    "d": 23
+   },
+   {
+    "f": "src/stellar/hoja-de-operacion.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/hoja-de-pagos.test.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 23,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/compras.ts",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/documentos-lectura.test.ts",
+    "a": 312,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 37,
+    "d": 24
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 45,
+    "d": 12
+   }
+  ]
+ },
+ "29ce8e61864e82bad66d4d373f8204fcbdafb773": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-29T12:55:31Z",
+  "message": "Que la campaña de personas se cobre sola: el costo del evento, apagado (#342)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 81,
+    "d": 4
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/campana-comision-aforo.test.mjs",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "scripts/campana-comision.mjs",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/cobro-evento.test.ts",
+    "a": 157,
+    "d": 0
+   },
+   {
+    "f": "src/campana/cobro-evento.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar-aforo.test.ts",
+    "a": 155,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar.ts",
+    "a": 26,
+    "d": 6
+   },
+   {
+    "f": "src/campana/crear/bases-tamano.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/bases.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/costo-evento.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/costo.ts",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/estado.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/modo.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel-evento.test.ts",
+    "a": 417,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 126,
+    "d": 13
+   },
+   {
+    "f": "src/campana/evento-paridad.test.ts",
+    "a": 183,
+    "d": 0
+   },
+   {
+    "f": "src/campana/modelo.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/campana/reglas-de-activar.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/campana/textos-crear.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana-evento.test.ts",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/sala/activar-evento-apagado.test.ts",
+    "a": 126,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-evento-despues.test.ts",
+    "a": 142,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-evento-dolares.test.ts",
+    "a": 136,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-evento.test.ts",
+    "a": 202,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-aforo.test.ts",
+    "a": 242,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/sala/evento-archivo.test.ts",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "src/sala/personas-estado-evento.test.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/sala/personas-estado.ts",
+    "a": 56,
+    "d": 10
+   },
+   {
+    "f": "src/stellar/evento-config.test.ts",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/evento-config.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-evento.test.ts",
+    "a": 240,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 65,
+    "d": 11
+   },
+   {
+    "f": "src/ui/campana-grande.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-evento-apagado.test.ts",
+    "a": 157,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-evento-orden.test.ts",
+    "a": 225,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-evento.test.ts",
+    "a": 329,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 76,
+    "d": 7
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 47,
+    "d": 7
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 69,
+    "d": 18
+   },
+   {
+    "f": "workers/sala/src/campana.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 21,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "7addda614263ed95c85d95ab60959fa8dc8f22fd": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-29T12:42:22Z",
+  "message": "La cuenta se prepara antes del primer sorteo oficial, detrás de una variable apagada (#343)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-al-sorteo.test.ts",
+    "a": 140,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-al-sorteo.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/cuenta-al-sorteo.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/cuenta-al-sorteo.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo-paso.test.ts",
+    "a": 312,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo.base.json",
+    "a": 602,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo.test.ts",
+    "a": 584,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo.ts",
+    "a": 125,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-estado.ts",
+    "a": 26,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-al-sorteo-boton.test.ts",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-al-sorteo.test.ts",
+    "a": 431,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 124,
+    "d": 7
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze-al-sorteo.test.ts",
+    "a": 290,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/ui/wallet-ui-al-sorteo.test.ts",
+    "a": 165,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "16a1cc3a0b830ee56d1188dd9ce7c7c45e06622f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-29T10:42:49Z",
+  "message": "Prueba de cuentas con llave para sellar y sortear en la red de prueba (#307)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/prueba-llave.yml",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": ".gitignore",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/prueba-llave.md",
+    "a": 208,
+    "d": 0
+   },
+   {
+    "f": "package.json",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 92,
+    "d": 6
+   },
+   {
+    "f": "prueba/llave/index.html",
+    "a": 84,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-sin-prueba-de-llave.mjs",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/premio-llave.mjs",
+    "a": 281,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/premio-llave.test.mjs",
+    "a": 249,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/previo-llave.mjs",
+    "a": 119,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/previo-llave.test.mjs",
+    "a": 115,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/recorrido-llave.mjs",
+    "a": 158,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/recorrido-llave.test.mjs",
+    "a": 252,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sin-prueba-de-llave.mjs",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sin-prueba-de-llave.test.mjs",
+    "a": 145,
+    "d": 0
+   },
+   {
+    "f": "scripts/recorrido-llave.mjs",
+    "a": 416,
+    "d": 0
+   },
+   {
+    "f": "scripts/resumen-llave.mjs",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/aislamiento.test.ts",
+    "a": 216,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/almacen-con-semilla.test.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/almacen-con-semilla.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/ayuda-de-pruebas.ts",
+    "a": 103,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/buffer-global.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/buffer-global.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/buscar-cuenta.test.ts",
+    "a": 238,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/buscar-cuenta.ts",
+    "a": 333,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/cobro.test.ts",
+    "a": 166,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/cobro.ts",
+    "a": 311,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/comprobante.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/comprobante.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/datos-reales.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/destino.test.ts",
+    "a": 144,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/destino.ts",
+    "a": 147,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/en-el-build.test.ts",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/en-el-build.ts",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/error-de-entrada.test.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/error-de-entrada.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/estados.test.ts",
+    "a": 308,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/estados.ts",
+    "a": 332,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/evento.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/evento.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/flujo-premio.test.ts",
+    "a": 655,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/flujo.test.ts",
+    "a": 960,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/flujo.ts",
+    "a": 1812,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/kit-orden.test.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/lista.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/lista.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/medidas.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/medidas.ts",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/motivo-llave.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/motivo-llave.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/nacimiento.test.ts",
+    "a": 99,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/nacimiento.ts",
+    "a": 123,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pagador.test.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pagador.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pagina.ts",
+    "a": 363,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pendiente.test.ts",
+    "a": 237,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pendiente.ts",
+    "a": 318,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/premio.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/premio.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/puente-kit.test.ts",
+    "a": 285,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/puente-kit.ts",
+    "a": 177,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/puente-tipos.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/red.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/red.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/reglas.test.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/reglas.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/ronda.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/ronda.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/rpc.test.ts",
+    "a": 156,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/rpc.ts",
+    "a": 191,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/textos.ts",
+    "a": 405,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/transacciones.test.ts",
+    "a": 223,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/transacciones.ts",
+    "a": 253,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/vencimiento.test.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/vencimiento.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/webauthn-envoltorio.test.ts",
+    "a": 132,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/webauthn-envoltorio.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 92,
+    "d": 0
+   }
+  ]
+ },
+ "72ff297d3f04124d61e32e6194673aaa7c31bb6e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-11-29T10:31:43Z",
+  "message": "Precios: las opciones en tarjetas (#324)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "precios.html",
+    "a": 47,
+    "d": 24
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/comision-texto.test.ts",
+    "a": 32,
+    "d": 14
+   },
+   {
+    "f": "src/comision-texto.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 30,
+    "d": 2
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 303,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 45,
+    "d": 1
+   }
+  ]
+ },
+ "32e81b8f5105532c9431d4068a703780d7a32ec4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-11-29T10:23:03Z",
+  "message": "Las ramas tienen guía: cómo se nombran, se ponen al día y se suben (#334)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/git/workflow.md",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "src/gobierno-repo.test.ts",
+    "a": 134,
+    "d": 0
+   }
+  ]
+ },
+ "5cf28c4ab1ed1c64b299c493751fc8f160b2f149": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-11-29T09:55:07Z",
+  "message": "Las dependencias de producción quedan sin avisos de seguridad (#337)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 12,
+    "d": 14
+   }
+  ]
+ },
+ "d4f2f7ab192c4880fdb3e66a9b6cc645c95e9dcc": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-11-29T09:07:58Z",
+  "message": "Juegos: los nombres como títulos y la franja de color en cada tarjeta (#323)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "juegos.html",
+    "a": 22,
+    "d": 22
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/juegos-lectura.test.ts",
+    "a": 139,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "6ba95eac2a6b7e6c86209e394bc88d3a9c0326a4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-11-29T08:50:06Z",
+  "message": "Métricas: contar la llegada del cupón, el canje y la salida a Prueba (#325)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/contar.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/contar.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 233,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 15,
+    "d": 7
+   },
+   {
+    "f": "src/ui/cupon-enlace.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cupon-metricas.test.ts",
+    "a": 162,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cupon-terminos.test.ts",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.test.ts",
+    "a": 28,
+    "d": 2
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/conteo.ts",
+    "a": 9,
+    "d": 3
+   }
+  ]
+ },
+ "6dacfb501118e1aef43413e07b4c4d99bfc92423": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-29T07:29:29Z",
+  "message": "El enlace a los Términos lleva el idioma de la pantalla, y la hoja dice el monto mínimo del premio (#332)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/conectar-persona.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/campana/previa.test.ts",
+    "a": 39,
+    "d": 5
+   },
+   {
+    "f": "src/campana/textos-perfil.ts",
+    "a": 12,
+    "d": 6
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 7,
+    "d": 3
+   }
+  ]
  }
 }

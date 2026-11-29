@@ -1,17 +1,18 @@
 {
- "generado": "2026-11-29T04:40:36+00:00",
+ "generado": "2026-11-29T14:46:20+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11459.51,
-   "per_capita": 11459.51,
-   "commits": 1761,
-   "pts_commits": 11173.51,
-   "dias_activos": 56,
+   "total": 11536.83,
+   "per_capita": 11536.83,
+   "commits": 1771,
+   "pts_commits": 11242.83,
+   "dias_activos": 57,
    "contribuidores": [
     "GuidoSV7",
+    "muimui69",
     "nema1502"
    ],
    "tamano": 1,
@@ -392,7 +393,8 @@
    "2026-11-25": 1677.7500000000005,
    "2026-11-26": 132.09000000000003,
    "2026-11-27": 65.32,
-   "2026-11-28": 27.7
+   "2026-11-28": 27.7,
+   "2026-11-29": 69.32000000000001
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -607,7 +609,8 @@
    "2026-11-25": 266,
    "2026-11-26": 20,
    "2026-11-27": 10,
-   "2026-11-28": 4
+   "2026-11-28": 4,
+   "2026-11-29": 10
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -719,6 +722,106 @@
   }
  },
  "commits": [
+  {
+   "sha": "6da45f7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-29T14:01:42Z",
+   "msg": "El piso de créditos del servicio de comisiones dice lo que corre (#345)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "29ce8e6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-29T12:55:31Z",
+   "msg": "Que la campaña de personas se cobre sola: el costo del evento, apagado (#342)",
+   "pts": 1.0,
+   "nota": "import masivo (51 archivos)"
+  },
+  {
+   "sha": "7addda6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-29T12:42:22Z",
+   "msg": "La cuenta se prepara antes del primer sorteo oficial, detrás de una variable apagada (#343)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "16a1cc3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-29T10:42:49Z",
+   "msg": "Prueba de cuentas con llave para sellar y sortear en la red de prueba (#307)",
+   "pts": 1.0,
+   "nota": "import masivo (78 archivos)"
+  },
+  {
+   "sha": "72ff297",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-11-29T10:31:43Z",
+   "msg": "Precios: las opciones en tarjetas (#324)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "32e81b8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-11-29T10:23:03Z",
+   "msg": "Las ramas tienen guía: cómo se nombran, se ponen al día y se suben (#334)",
+   "pts": 9.07,
+   "nota": ""
+  },
+  {
+   "sha": "5cf28c4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-11-29T09:55:07Z",
+   "msg": "Las dependencias de producción quedan sin avisos de seguridad (#337)",
+   "pts": 2.0,
+   "nota": ""
+  },
+  {
+   "sha": "d4f2f7a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-11-29T09:07:58Z",
+   "msg": "Juegos: los nombres como títulos y la franja de color en cada tarjeta (#323)",
+   "pts": 8.64,
+   "nota": ""
+  },
+  {
+   "sha": "6ba95ea",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-11-29T08:50:06Z",
+   "msg": "Métricas: contar la llegada del cupón, el canje y la salida a Prueba (#325)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6dacfb5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-29T07:29:29Z",
+   "msg": "El enlace a los Términos lleva el idioma de la pantalla, y la hoja dice el monto mínimo del premio (#332)",
+   "pts": 7.61,
+   "nota": ""
+  },
   {
    "sha": "2992d70",
    "team": "Tinkazo",
