@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T14:46:20+00:00",
+ "generado": "2026-11-29T23:30:49+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2366.75,
-   "per_capita": 2366.75,
-   "commits": 307,
-   "pts_commits": 2168.75,
-   "dias_activos": 36,
+   "total": 2400.44,
+   "per_capita": 2400.44,
+   "commits": 312,
+   "pts_commits": 2197.44,
+   "dias_activos": 37,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -334,7 +334,8 @@
    "2026-11-23": 111.23,
    "2026-11-24": 349.44999999999993,
    "2026-11-25": 189.92,
-   "2026-11-26": 40.480000000000004
+   "2026-11-26": 40.480000000000004,
+   "2026-11-29": 28.690000000000005
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -550,7 +551,8 @@
    "2026-11-23": 13,
    "2026-11-24": 47,
    "2026-11-25": 34,
-   "2026-11-26": 5
+   "2026-11-26": 5,
+   "2026-11-29": 5
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -722,6 +724,56 @@
   }
  },
  "commits": [
+  {
+   "sha": "4bf7f3e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "fercodes",
+   "date": "2026-11-29T22:02:22Z",
+   "msg": "chore(server): upgrade Serverpod 4.0.4 to 4.1.2 (#393) (#420)",
+   "pts": 1.0,
+   "nota": "import masivo (65 archivos)"
+  },
+  {
+   "sha": "6da163b",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-29T21:45:22Z",
+   "msg": "test(hire): testnet proof of the stuck-submit reject and the consumer claim refund (#277) (#423)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "18643f8",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "fercodes",
+   "date": "2026-11-29T21:44:53Z",
+   "msg": "docs(sdk): make the quickstart work from outside the repo (#349) (#355)",
+   "pts": 9.63,
+   "nota": ""
+  },
+  {
+   "sha": "4dc0b23",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-29T21:44:30Z",
+   "msg": "docs(adr): move the Stellar 8004 drop-in review out of the ADR numbering (#394) (#440)",
+   "pts": 0.0,
+   "nota": "sin cambios de lineas"
+  },
+  {
+   "sha": "cd98976",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-29T21:44:23Z",
+   "msg": "docs(adr): propose ADR-0015 branching and artifact versioning (#425) (#426)",
+   "pts": 8.06,
+   "nota": ""
+  },
   {
    "sha": "6da45f7",
    "team": "Tinkazo",
