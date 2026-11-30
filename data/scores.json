@@ -1,15 +1,15 @@
 {
- "generado": "2026-11-29T23:30:49+00:00",
+ "generado": "2026-11-30T05:12:23+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11536.83,
-   "per_capita": 11536.83,
-   "commits": 1771,
-   "pts_commits": 11242.83,
-   "dias_activos": 57,
+   "total": 11591.95,
+   "per_capita": 11591.95,
+   "commits": 1777,
+   "pts_commits": 11292.95,
+   "dias_activos": 58,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2400.44,
-   "per_capita": 2400.44,
-   "commits": 312,
-   "pts_commits": 2197.44,
-   "dias_activos": 37,
+   "total": 2433.84,
+   "per_capita": 2433.84,
+   "commits": 315,
+   "pts_commits": 2225.84,
+   "dias_activos": 38,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -335,7 +335,8 @@
    "2026-11-24": 349.44999999999993,
    "2026-11-25": 189.92,
    "2026-11-26": 40.480000000000004,
-   "2026-11-29": 28.690000000000005
+   "2026-11-29": 28.690000000000005,
+   "2026-11-30": 28.4
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -395,7 +396,8 @@
    "2026-11-26": 132.09000000000003,
    "2026-11-27": 65.32,
    "2026-11-28": 27.7,
-   "2026-11-29": 69.32000000000001
+   "2026-11-29": 69.32000000000001,
+   "2026-11-30": 50.12
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -552,7 +554,8 @@
    "2026-11-24": 47,
    "2026-11-25": 34,
    "2026-11-26": 5,
-   "2026-11-29": 5
+   "2026-11-29": 5,
+   "2026-11-30": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -612,7 +615,8 @@
    "2026-11-26": 20,
    "2026-11-27": 10,
    "2026-11-28": 4,
-   "2026-11-29": 10
+   "2026-11-29": 10,
+   "2026-11-30": 6
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -724,6 +728,96 @@
   }
  },
  "commits": [
+  {
+   "sha": "4802432",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-30T04:55:52Z",
+   "msg": "chore(contracts): record SEP-55 build provenance for Soroban deploys (#432) (#446)",
+   "pts": 9.73,
+   "nota": ""
+  },
+  {
+   "sha": "2b35128",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-30T02:48:37Z",
+   "msg": "Precios y el modo Oficial dicen lo que Tinkazo cobra hoy (#356)",
+   "pts": 8.71,
+   "nota": ""
+  },
+  {
+   "sha": "381db80",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-30T02:41:50Z",
+   "msg": "chore(cli): add the Apache-2.0 license and version 0.1.0 to puls3_cli (#224) (#441)",
+   "pts": 8.67,
+   "nota": ""
+  },
+  {
+   "sha": "3fbe3c8",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-11-30T02:39:50Z",
+   "msg": "chore(repo): remove the duplicated and unused files agreed in #394 (#442)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8ba71fc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-30T02:26:46Z",
+   "msg": "La tabla de banderas dice que el sitio pide el sorteo al servidor (#359)",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "5df854a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-11-30T02:04:13Z",
+   "msg": "Las devoluciones por un sello tardío: una por sorteo y topes más bajos (#353)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "fc3c063",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-11-30T01:05:49Z",
+   "msg": "Los servicios se revisan en la CI: sus tipos y la prueba de la sala (#349)",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "733e22e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-11-30T00:58:42Z",
+   "msg": "La música de los juegos llega solo por pistas: fuera las camas viejas (#350)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6ba9b1d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-11-30T00:47:53Z",
+   "msg": "Los servicios responden con las mismas cabeceras de seguridad (#351)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "4bf7f3e",
    "team": "Puls3",

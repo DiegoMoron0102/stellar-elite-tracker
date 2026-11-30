@@ -229258,5 +229258,590 @@
     "d": 1
    }
   ]
+ },
+ "48024320676b4276e8bce283defa99661fee4f89": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-11-30T04:55:52Z",
+  "message": "chore(contracts): record SEP-55 build provenance for Soroban deploys (#432) (#446)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "contracts/.cargo/audit.toml",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "contracts/README.md",
+    "a": 45,
+    "d": 1
+   },
+   {
+    "f": "contracts/deployments/testnet.json",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "docs/operations/escrow-rotation.md",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "scripts/deploy-escrow-testnet.sh",
+    "a": 41,
+    "d": 15
+   },
+   {
+    "f": "scripts/deploy-testnet.sh",
+    "a": 32,
+    "d": 11
+   },
+   {
+    "f": "scripts/lib/contract-provenance.sh",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/env-inventory.test.sh",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "scripts/tests/escrow-deploy.test.sh",
+    "a": 62,
+    "d": 1
+   },
+   {
+    "f": "scripts/tests/registry-deploy.test.sh",
+    "a": 104,
+    "d": 0
+   }
+  ]
+ },
+ "381db80873838506e0e3acf2e0d26949b182637c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-11-30T02:41:50Z",
+  "message": "chore(cli): add the Apache-2.0 license and version 0.1.0 to puls3_cli (#224) (#441)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_cli/LICENSE",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli/pubspec.yaml",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "3fbe3c83edc4042016a0e2aae7d584a5519e05e5": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-11-30T02:39:50Z",
+  "message": "chore(repo): remove the duplicated and unused files agreed in #394 (#442)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "design/logo-lab/scripts/build-brand-kit.mjs",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "design/logo-lab/scripts/build-brand-pdf.mjs",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "design/logo-lab/scripts/export-brand.tsx",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/architecture/models/agent_catalog_unavailable.spy.yaml",
+    "a": 0,
+    "d": 5
+   },
+   {
+    "f": "docs/blueprints/screens.md",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "docs/brand/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/brand/puls3-brand-guide.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/brand/tokens.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/agent_mini_card.dart",
+    "a": 0,
+    "d": 73
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/agent_showcase_card.dart",
+    "a": 0,
+    "d": 279
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/feature_point.dart",
+    "a": 0,
+    "d": 40
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/landing/landing_blocks.dart",
+    "a": 0,
+    "d": 552
+   }
+  ]
+ },
+ "2b351283320dd8faeab67a0285d9b5fc10dab7fb": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T02:48:37Z",
+  "message": "Precios y el modo Oficial dicen lo que Tinkazo cobra hoy (#356)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "precios.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/cobro-de-hoy-textos.test.ts",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/logo-textos.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/paginas-con-cobro-freno.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 14,
+    "d": 9
+   },
+   {
+    "f": "src/textos-con-cupon.test.ts",
+    "a": 28,
+    "d": 8
+   }
+  ]
+ },
+ "8ba71fc4318220fab546c962839526d395b09fc3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T02:26:46Z",
+  "message": "La tabla de banderas dice que el sitio pide el sorteo al servidor (#359)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "5df854adae66d662d895d5ba30a5bc215f190ad0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T02:04:13Z",
+  "message": "Las devoluciones por un sello tardío: una por sorteo y topes más bajos (#353)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-sin-sorteos.test.ts",
+    "a": 10,
+    "d": 11
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sello-tarde-aviso.test.ts",
+    "a": 13,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sello-tarde-aviso.ts",
+    "a": 13,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 21,
+    "d": 11
+   },
+   {
+    "f": "workers/patrocinio/src/admin.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/carga.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/compras-piloto-dos.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 56,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion-bordes.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion-por-sorteo.test.ts",
+    "a": 274,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion-reintento.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion-tope-general.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion.test.ts",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/sello-tarde-real.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/sello-tarde.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/sello-tarde.ts",
+    "a": 19,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 19,
+    "d": 17
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "fc3c0639ac4fd8ef8671931ebedad43343c83a32": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-11-30T01:05:49Z",
+  "message": "Los servicios se revisan en la CI: sus tipos y la prueba de la sala (#349)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 74,
+    "d": 6
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/cuenta/tsconfig.json",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/tsconfig.json",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "workers/musica/tsconfig.json",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/tsconfig.json",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "workers/tipos-cf.d.ts",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "workers/vigilante/src/vuelta-protocolo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/vigilante/tsconfig.json",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "733e22ef6b021c3b9349104dd3dd0cc4a35b6921": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-11-30T00:58:42Z",
+  "message": "La música de los juegos llega solo por pistas: fuera las camas viejas (#350)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/banco-apagado.test.ts",
+    "a": 2,
+    "d": 5
+   },
+   {
+    "f": "src/sonidos/banco-musica.test.ts",
+    "a": 0,
+    "d": 44
+   },
+   {
+    "f": "src/sonidos/banco.ts",
+    "a": 4,
+    "d": 31
+   },
+   {
+    "f": "src/sonidos/entorno.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/musica-remota.test.ts",
+    "a": 0,
+    "d": 48
+   },
+   {
+    "f": "src/sonidos/musica-remota.ts",
+    "a": 0,
+    "d": 52
+   },
+   {
+    "f": "src/sonidos/pistas-enganche.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sonidos/pistas-enganche.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/pistas-lista.test.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "workers/musica/README.md",
+    "a": 40,
+    "d": 26
+   },
+   {
+    "f": "workers/musica/nombres-de-pistas.mjs",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "workers/musica/src/logica.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "workers/musica/src/nombres-de-pistas.test.ts",
+    "a": 94,
+    "d": 0
+   },
+   {
+    "f": "workers/musica/subir.mjs",
+    "a": 37,
+    "d": 36
+   }
+  ]
+ },
+ "6ba9b1d76c531347aba737f4d5045a7a46d4f906": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-11-30T00:47:53Z",
+  "message": "Los servicios responden con las mismas cabeceras de seguridad (#351)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/sala/cabeceras-sala.test.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.base.json",
+    "a": 268,
+    "d": 268
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/sala/topes-equipos.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/cabeceras.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "workers/cabeceras.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "workers/cuenta/README.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "workers/cuenta/src/cabeceras-cuenta.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "workers/cuenta/src/servidor.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/src/cabeceras-enlaces.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/src/index.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 13,
+    "d": 1
+   }
+  ]
  }
 }
