@@ -229843,5 +229843,485 @@
     "d": 1
    }
   ]
+ },
+ "6d7686b131a847947c79b9825c26e29c3b3a873e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-11-30T17:02:53Z",
+  "message": "docs(adr): accept ADR-0015 and record the decisions taken on #425 (#449)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 14,
+    "d": 16
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "48f00a6a23cfcb0f55b487fab31c1a6ec4fc51ea": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-11-30T15:14:57Z",
+  "message": "docs(adr): accept ADR-0016, TypeScript as the only developer SDK (#447)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0007-developer-sdk.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0010-npm-sdk-signs-with-a-developer-key.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 83,
+    "d": 0
+   }
+  ]
+ },
+ "13c0897087b55763ae86e14fb158301aa786344a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T16:05:03Z",
+  "message": "La sala deja de activar sola las campañas de cuentas con premios en dólares (#374)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/modo.test.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/modo.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/panel-activar.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel-con-google.test.ts",
+    "a": 49,
+    "d": 9
+   },
+   {
+    "f": "src/campana/crear/panel-persona-sin-cobro.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/campana/reglas-de-activar-cuentas.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/campana/reglas-de-activar.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana-con-google.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sala/activar-cuentas.test.ts",
+    "a": 245,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-cupos.test.ts",
+    "a": 135,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-evento-apagado.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/sala/activar-evento-dolares.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/sala/activar-mundo.ts",
+    "a": 28,
+    "d": 4
+   },
+   {
+    "f": "src/sala/activar-personas.test.ts",
+    "a": 15,
+    "d": 7
+   },
+   {
+    "f": "src/sala/activar.test.ts",
+    "a": 18,
+    "d": 10
+   },
+   {
+    "f": "src/sala/campana-de-cuenta.test.ts",
+    "a": 11,
+    "d": 7
+   },
+   {
+    "f": "src/sala/campana-org-activar.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-persona.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-recuperar.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/sala/tus-campanas.test.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-activar.test.ts",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "src/ui/campana-sala-cuentas-con-dolares.test.ts",
+    "a": 246,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 14,
+    "d": 11
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 52,
+    "d": 5
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 47,
+    "d": 6
+   },
+   {
+    "f": "workers/sala/src/activar-cupos.ts",
+    "a": 87,
+    "d": 6
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 57,
+    "d": 8
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 20,
+    "d": 4
+   }
+  ]
+ },
+ "e19e1787805ae03d36502485d120571b318046a4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T12:57:41Z",
+  "message": "El sitio dice los 5 sorteos oficiales gratis de cada mes (#373)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "bcfe7a2c34aa21027529ef6bbb70bcf7212b8dd4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T12:12:43Z",
+  "message": "El portero de la red principal da 5 sorteos oficiales gratis cada mes (#371)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "411e67382a031793afe528fdc47f104aacb27e97": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T11:42:43Z",
+  "message": "Cada cuenta puede recibir sus sorteos oficiales gratis una vez por mes (#360)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 331,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 323,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-paso.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-paso.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/alta-api.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 30,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-regalo.test.ts",
+    "a": 190,
+    "d": 5
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 85,
+    "d": 22
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.test.ts",
+    "a": 241,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.ts",
+    "a": 124,
+    "d": 26
+   },
+   {
+    "f": "src/ui/sin-sorteos-regalo.test.ts",
+    "a": 48,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sin-sorteos.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 61,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/altas-mensual.test.ts",
+    "a": 515,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 126,
+    "d": 19
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 105,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/correo-envios.test.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 34,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/derechos.test.ts",
+    "a": 107,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 94,
+    "d": 17
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 11,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 12,
+    "d": 0
+   }
+  ]
+ },
+ "139e9cffba02b30accc2ed97f176b2ec07f414c4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T10:20:47Z",
+  "message": "Las campañas nuevas con premio en dólares se arman de personas (#367)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "015d914da89f36a66b2e61e5a8b987f2686a21ed": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-11-30T06:10:51Z",
+  "message": "La vigilancia acepta el patrocinio de líneas mientras los pagos están prendidos (#364)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/compras-config.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/patrocinio-permitido.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/vigilancia.test.ts",
+    "a": 19,
+    "d": 0
+   }
+  ]
  }
 }
