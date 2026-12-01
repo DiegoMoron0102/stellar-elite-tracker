@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T17:49:44+00:00",
+ "generado": "2026-12-01T08:08:38+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2447.44,
-   "per_capita": 2447.44,
-   "commits": 317,
-   "pts_commits": 2239.44,
-   "dias_activos": 38,
+   "total": 2534.65,
+   "per_capita": 2534.65,
+   "commits": 328,
+   "pts_commits": 2321.65,
+   "dias_activos": 39,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -336,7 +336,8 @@
    "2026-11-25": 189.92,
    "2026-11-26": 40.480000000000004,
    "2026-11-29": 28.690000000000005,
-   "2026-11-30": 42.0
+   "2026-11-30": 50.44,
+   "2026-12-01": 73.77
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -555,7 +556,8 @@
    "2026-11-25": 34,
    "2026-11-26": 5,
    "2026-11-29": 5,
-   "2026-11-30": 5
+   "2026-11-30": 6,
+   "2026-12-01": 10
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -728,6 +730,116 @@
   }
  },
  "commits": [
+  {
+   "sha": "e065fd3",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T05:14:30Z",
+   "msg": "chore(mcp): remove the Dart puls3_mcp from the workspace (#455) (#460)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "4df41c3",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T04:41:34Z",
+   "msg": "chore(infra): deploy the server through a production environment limited to main (#465) (#466)",
+   "pts": 5.39,
+   "nota": ""
+  },
+  {
+   "sha": "26b6838",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T04:01:52Z",
+   "msg": "chore(ci): merge PRs through a merge queue instead of requiring up-to-date branches (#463) (#464)",
+   "pts": 6.73,
+   "nota": ""
+  },
+  {
+   "sha": "eceb3db",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T03:44:54Z",
+   "msg": "feat(mcp): start a hire from the TypeScript MCP server (#405) (#461)",
+   "pts": 9.42,
+   "nota": ""
+  },
+  {
+   "sha": "d06fb61",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "dependabot[bot]",
+   "date": "2026-12-01T03:28:09Z",
+   "msg": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /design/logo-lab (#462)",
+   "pts": 0.0,
+   "nota": "solo archivos generados"
+  },
+  {
+   "sha": "c6fe19c",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-01T03:17:36Z",
+   "msg": "chore(release): stamp versions on the server image and the Flutter web build (#431) (#457)",
+   "pts": 8.34,
+   "nota": ""
+  },
+  {
+   "sha": "2766236",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T02:55:45Z",
+   "msg": "feat(mcp): the MCP server in TypeScript on @puls3_org/sdk (#455) (#459)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8d07cb7",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T02:41:44Z",
+   "msg": "feat(sdk-ts): carry subcontract in AgentManifestDraft (#456) (#458)",
+   "pts": 7.6,
+   "nota": ""
+  },
+  {
+   "sha": "17d3ac1",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T02:29:28Z",
+   "msg": "docs(adr): record option 1 for hires that predate hire.escrow (#307) (#452)",
+   "pts": 6.29,
+   "nota": ""
+  },
+  {
+   "sha": "617f75e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T02:22:02Z",
+   "msg": "feat(cli): the puls3 command line in TypeScript, with studio create, update, drafts and deploy (#444) (#450)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "0c03aa1",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-11-30T19:04:51Z",
+   "msg": "docs(ops): runbook for the multisig escrow admin shared by the dev team (#421) (#448)",
+   "pts": 8.44,
+   "nota": ""
+  },
   {
    "sha": "6d7686b",
    "team": "Puls3",

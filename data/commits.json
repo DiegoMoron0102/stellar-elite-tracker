@@ -230323,5 +230323,570 @@
     "d": 0
    }
   ]
+ },
+ "e065fd3dee64558d2a55ee4f88203b4ada3398f7": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T05:14:30Z",
+  "message": "chore(mcp): remove the Dart puls3_mcp from the workspace (#455) (#460)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 1,
+    "d": 5
+   },
+   {
+    "f": "README.md",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "pubspec.lock",
+    "a": 0,
+    "d": 24
+   },
+   {
+    "f": "pubspec.yaml",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp/README.md",
+    "a": 0,
+    "d": 45
+   },
+   {
+    "f": "puls3_mcp/analysis_options.yaml",
+    "a": 0,
+    "d": 9
+   },
+   {
+    "f": "puls3_mcp/bin/puls3_mcp.dart",
+    "a": 0,
+    "d": 62
+   },
+   {
+    "f": "puls3_mcp/lib/puls3_mcp.dart",
+    "a": 0,
+    "d": 16
+   },
+   {
+    "f": "puls3_mcp/lib/src/puls3_mcp_server.dart",
+    "a": 0,
+    "d": 369
+   },
+   {
+    "f": "puls3_mcp/pubspec.yaml",
+    "a": 0,
+    "d": 23
+   },
+   {
+    "f": "puls3_mcp/test/puls3_mcp_server_test.dart",
+    "a": 0,
+    "d": 634
+   },
+   {
+    "f": "puls3_sdk/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/Dockerfile",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/pubspec.yaml",
+    "a": 3,
+    "d": 6
+   },
+   {
+    "f": "scripts/e2e-flutter-docker.sh",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/tests/melos-config.test.sh",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "4df41c38bb1d38512fffbea3900d9c3f7a4406b3": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T04:41:34Z",
+  "message": "chore(infra): deploy the server through a production environment limited to main (#465) (#466)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/deploy-server.yml",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 4,
+    "d": 2
+   }
+  ]
+ },
+ "26b68384d522d2b1a3983ffb0572fabe010e1c18": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T04:01:52Z",
+  "message": "chore(ci): merge PRs through a merge queue instead of requiring up-to-date branches (#463) (#464)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": ".github/workflows/issue-gate.yml",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": ".github/workflows/secrets.yml",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 11,
+    "d": 2
+   }
+  ]
+ },
+ "eceb3db501baa526ee6ac63ce2605772a1e012be": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T03:44:54Z",
+  "message": "feat(mcp): start a hire from the TypeScript MCP server (#405) (#461)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 78,
+    "d": 4
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 119,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/test/integration/mcp_contract_test.dart",
+    "a": 124,
+    "d": 1
+   }
+  ]
+ },
+ "d06fb612849b0c16bf44610f1810044cf85f3fef": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "dependabot[bot]",
+  "date": "2026-12-01T03:28:09Z",
+  "message": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /design/logo-lab (#462)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "design/logo-lab/package-lock.json",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "c6fe19c9294082cfc64b2dd35eb477c72cac4fe8": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-01T03:17:36Z",
+  "message": "chore(release): stamp versions on the server image and the Flutter web build (#431) (#457)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/CHANGELOG.md",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/Dockerfile",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "scripts/cloudflare-pages-build.sh",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/cloudflare-pages-build.test.sh",
+    "a": 68,
+    "d": 0
+   }
+  ]
+ },
+ "2766236b3289cd600b7bc309843d9e058d135530": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T02:55:45Z",
+  "message": "feat(mcp): the MCP server in TypeScript on @puls3_org/sdk (#455) (#459)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 44,
+    "d": 4
+   },
+   {
+    "f": "README.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 19,
+    "d": 17
+   },
+   {
+    "f": "puls3_mcp_ts/.gitignore",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/LICENSE",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/package-lock.json",
+    "a": 1659,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/package.json",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/scripts/run-tests.mjs",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/src/bin/puls3-mcp.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 381,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 572,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/tsconfig.json",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/tsconfig.test.json",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/mcp_contract_test.dart",
+    "a": 157,
+    "d": 48
+   },
+   {
+    "f": "puls3_server/test/integration/sdk_contract/sdk_world.dart",
+    "a": 16,
+    "d": 6
+   }
+  ]
+ },
+ "8d07cb7a05fb15e571972ee53dfc3614238ce6ca": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T02:41:44Z",
+  "message": "feat(sdk-ts): carry subcontract in AgentManifestDraft (#456) (#458)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/src/index.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/src/models.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/test/sdk.test.ts",
+    "a": 52,
+    "d": 0
+   }
+  ]
+ },
+ "17d3ac16156afc0ee8bab5dc77ca55a2ca030c50": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T02:29:28Z",
+  "message": "docs(adr): record option 1 for hires that predate hire.escrow (#307) (#452)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0009-ratings-after-the-escrow-job-archives.md",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/escrow-rotation.md",
+    "a": 16,
+    "d": 17
+   }
+  ]
+ },
+ "617f75e01bb53a245935bf1bb0a778fd0d906a86": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T02:22:02Z",
+  "message": "feat(cli): the puls3 command line in TypeScript, with studio create, update, drafts and deploy (#444) (#450)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 49,
+    "d": 5
+   },
+   {
+    "f": "README.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/architecture/examples/manifest-problems.json",
+    "a": 1583,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 118,
+    "d": 26
+   },
+   {
+    "f": "docs/cli/run-locally.md",
+    "a": 3,
+    "d": 11
+   },
+   {
+    "f": "docs/sow-evidence.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli/test/reference_doc_test.dart",
+    "a": 0,
+    "d": 117
+   },
+   {
+    "f": "puls3_cli_ts/.gitignore",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/LICENSE",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/README.md",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/example/soroban_pre_audit.json",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/package-lock.json",
+    "a": 616,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/scripts/run-tests.mjs",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/args.ts",
+    "a": 117,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/bin/puls3.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 957,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/local_run.ts",
+    "a": 263,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/manifest.ts",
+    "a": 489,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 676,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 206,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/reference_doc.test.ts",
+    "a": 100,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/run.test.ts",
+    "a": 287,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/support.ts",
+    "a": 314,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/tsconfig.json",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/tsconfig.test.json",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/test/manifest_test.dart",
+    "a": 46,
+    "d": 0
+   }
+  ]
+ },
+ "0c03aa1bb7f110bb8e85ba036ec4d6c549062788": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-11-30T19:04:51Z",
+  "message": "docs(ops): runbook for the multisig escrow admin shared by the dev team (#421) (#448)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/admin-multisig.md",
+    "a": 170,
+    "d": 0
+   }
+  ]
  }
 }
