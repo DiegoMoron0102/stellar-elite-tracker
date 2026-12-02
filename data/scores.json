@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T08:08:38+00:00",
+ "generado": "2026-12-02T09:47:45+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 2534.65,
-   "per_capita": 2534.65,
-   "commits": 328,
-   "pts_commits": 2321.65,
+   "total": 2652.08,
+   "per_capita": 2652.08,
+   "commits": 345,
+   "pts_commits": 2439.08,
    "dias_activos": 39,
    "contribuidores": [
     "Pericena",
@@ -337,7 +337,7 @@
    "2026-11-26": 40.480000000000004,
    "2026-11-29": 28.690000000000005,
    "2026-11-30": 50.44,
-   "2026-12-01": 73.77
+   "2026-12-01": 191.2
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -557,7 +557,7 @@
    "2026-11-26": 5,
    "2026-11-29": 5,
    "2026-11-30": 6,
-   "2026-12-01": 10
+   "2026-12-01": 27
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -730,6 +730,176 @@
   }
  },
  "commits": [
+  {
+   "sha": "d901ac6",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T22:33:15Z",
+   "msg": "docs(sow): weeks 3 and 4 evidence, with an npm SDK run on testnet (#488)",
+   "pts": 6.78,
+   "nota": ""
+  },
+  {
+   "sha": "6077a7e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T21:19:06Z",
+   "msg": "feat(app): add a public Developers page for the Studio, SDK and CLI (#490)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a35b3cd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T21:19:02Z",
+   "msg": "feat(cli): publish @puls3_org/cli to npm and use the public testnet server by default (#489)",
+   "pts": 8.64,
+   "nota": ""
+  },
+  {
+   "sha": "648bdfe",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-01T20:07:27Z",
+   "msg": "docs(sdk): the wire protocol page describes Serverpod 4.1.2 (#302) (#475)",
+   "pts": 5.46,
+   "nota": ""
+  },
+  {
+   "sha": "09cd2ed",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T19:57:55Z",
+   "msg": "chore(infra): install the Serverpod Cloud CLI from a lockfile (#478) (#485)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "4727c23",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T19:57:51Z",
+   "msg": "fix(ci): pass the sqlite3 source: system define into the server image (#472) (#481)",
+   "pts": 7.52,
+   "nota": ""
+  },
+  {
+   "sha": "48b97ec",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-01T17:56:14Z",
+   "msg": "ci(ready-to-close): label open issues whose criteria are all checked after Refs-only work (#483) (#484)",
+   "pts": 8.92,
+   "nota": ""
+  },
+  {
+   "sha": "5349113",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-01T17:56:08Z",
+   "msg": "ci(issue-gate): fail a Refs PR when its open issue has every criterion checked (#406) (#482)",
+   "pts": 7.27,
+   "nota": ""
+  },
+  {
+   "sha": "ab35ee9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T17:35:36Z",
+   "msg": "docs(cli): the quickstart's rename is required, with a Windows clone note (#445) (#486)",
+   "pts": 4.17,
+   "nota": ""
+  },
+  {
+   "sha": "6227826",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T17:16:54Z",
+   "msg": "docs(mcp): note hire_start's AgentNotFound text in the changelog (#455) (#480)",
+   "pts": 3.0,
+   "nota": ""
+  },
+  {
+   "sha": "c7c7cfd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T16:54:08Z",
+   "msg": "docs(cli): a quickstart from a fresh clone to a live agent (#445) (#451)",
+   "pts": 9.55,
+   "nota": ""
+  },
+  {
+   "sha": "682df53",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T15:00:44Z",
+   "msg": "fix(mcp): name the agent id in hire_start's AgentNotFound (#455) (#467)",
+   "pts": 6.29,
+   "nota": ""
+  },
+  {
+   "sha": "770ba34",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T15:00:42Z",
+   "msg": "docs(contributing): queue PRs with Merge when ready or the enqueue mutation, not gh pr merge (#463) (#471)",
+   "pts": 5.46,
+   "nota": ""
+  },
+  {
+   "sha": "b9ea956",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T15:00:39Z",
+   "msg": "chore(ci): build sqlite3 against the system library instead of downloading it (#472) (#477)",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "9e890b6",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-01T15:00:37Z",
+   "msg": "fix(ci): deploy with serverpod_cloud_cli 1.5.0, the only release that still compiles (#479)",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "6dfcbe3",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T14:56:31Z",
+   "msg": "feat(cli): simple deploy credentials: local test keys, --key, whoami and clear errors (#468) (#470)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "28849bd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-01T14:28:46Z",
+   "msg": "test(sdk-ts): the session lock release test no longer races its own owner restore (#473) (#474)",
+   "pts": 5.86,
+   "nota": ""
+  },
   {
    "sha": "e065fd3",
    "team": "Puls3",

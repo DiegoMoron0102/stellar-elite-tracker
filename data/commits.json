@@ -230888,5 +230888,570 @@
     "d": 0
    }
   ]
+ },
+ "d901ac62f6e4a995c53bab44c1564bac5728921d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T22:33:15Z",
+  "message": "docs(sow): weeks 3 and 4 evidence, with an npm SDK run on testnet (#488)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/sow-evidence.md",
+    "a": 33,
+    "d": 19
+   }
+  ]
+ },
+ "6077a7ebabbb32e54f9773a811b625936510db6e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T21:19:06Z",
+  "message": "feat(app): add a public Developers page for the Studio, SDK and CLI (#490)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 132,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 213,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/app.dart",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/app_shell.dart",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/developers_screen.dart",
+    "a": 163,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/command_snippet.dart",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/developer_path_card.dart",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/site_footer.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/top_bar.dart",
+    "a": 65,
+    "d": 39
+   },
+   {
+    "f": "puls3_flutter/test/screens/developers_screen_test.dart",
+    "a": 85,
+    "d": 0
+   }
+  ]
+ },
+ "a35b3cd1088063e86f2b4fbb585598cf455a1ee4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T21:19:02Z",
+  "message": "feat(cli): publish @puls3_org/cli to npm and use the public testnet server by default (#489)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/publish-cli-ts.yml",
+    "a": 61,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 6,
+    "d": 20
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 6,
+    "d": 9
+   },
+   {
+    "f": "docs/cli/run-locally.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "puls3_cli_ts/README.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 27,
+    "d": 19
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "puls3_cli_ts/test/keys.test.ts",
+    "a": 5,
+    "d": 3
+   }
+  ]
+ },
+ "648bdfe1fc924268b5623e3d2ec26d5d4868748d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "XxHugheadxX",
+  "date": "2026-12-01T20:07:27Z",
+  "message": "docs(sdk): the wire protocol page describes Serverpod 4.1.2 (#302) (#475)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/sdk/protocol.md",
+    "a": 14,
+    "d": 7
+   }
+  ]
+ },
+ "09cd2edd7c10d36fa46d30d768f9a95335423c18": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T19:57:55Z",
+  "message": "chore(infra): install the Serverpod Cloud CLI from a lockfile (#478) (#485)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 41,
+    "d": 4
+   },
+   {
+    "f": ".github/workflows/deploy-server.yml",
+    "a": 25,
+    "d": 5
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 24,
+    "d": 39
+   },
+   {
+    "f": "tool/scloud/bin/scloud.dart",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "tool/scloud/pubspec.lock",
+    "a": 613,
+    "d": 0
+   },
+   {
+    "f": "tool/scloud/pubspec.yaml",
+    "a": 12,
+    "d": 0
+   }
+  ]
+ },
+ "4727c232cdf635b971cf7a67ea7c9ae3b4a5d352": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T19:57:51Z",
+  "message": "fix(ci): pass the sqlite3 source: system define into the server image (#472) (#481)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/Dockerfile",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/sqlite3-hook-define.test.sh",
+    "a": 72,
+    "d": 0
+   }
+  ]
+ },
+ "48b97ec266616fdf3e846ff528f821e9a23bd307": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-01T17:56:14Z",
+  "message": "ci(ready-to-close): label open issues whose criteria are all checked after Refs-only work (#483) (#484)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/scripts/ready-to-close.js",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": ".github/scripts/ready-to-close.test.js",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/ready-to-close.yml",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "53491133bc6bc396acc0df28b96f8f5b7e6ae514": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-01T17:56:08Z",
+  "message": "ci(issue-gate): fail a Refs PR when its open issue has every criterion checked (#406) (#482)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/scripts/issue-gate.js",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": ".github/scripts/issue-gate.test.js",
+    "a": 55,
+    "d": 2
+   },
+   {
+    "f": ".github/workflows/issue-gate.yml",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "ab35ee9de64653070d50b93bea8f19b084d16f98": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T17:35:36Z",
+  "message": "docs(cli): the quickstart's rename is required, with a Windows clone note (#445) (#486)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "6227826b8abca8cae88a6c4e9e820b8956259b9c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T17:16:54Z",
+  "message": "docs(mcp): note hire_start's AgentNotFound text in the changelog (#455) (#480)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "c7c7cfda1d595cfd5a8a165f3cc32cc49ef91795": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T16:54:08Z",
+  "message": "docs(cli): a quickstart from a fresh clone to a live agent (#445) (#451)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".gitleaks.toml",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 233,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/verification/cli-quickstart.md",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/example/quickstart_summarizer.json",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "puls3_cli_ts/test/reference_doc.test.ts",
+    "a": 49,
+    "d": 0
+   }
+  ]
+ },
+ "682df53edaefc33b5b34d83a0ba9860477c50a4f": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T15:00:44Z",
+  "message": "fix(mcp): name the agent id in hire_start's AgentNotFound (#455) (#467)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/test/integration/mcp_contract_test.dart",
+    "a": 5,
+    "d": 2
+   }
+  ]
+ },
+ "770ba34b213a2dfe08d36021b5711d158eeea661": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T15:00:42Z",
+  "message": "docs(contributing): queue PRs with Merge when ready or the enqueue mutation, not gh pr merge (#463) (#471)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 20,
+    "d": 1
+   }
+  ]
+ },
+ "b9ea95659bdf0f82e8b75dc3a356dae1e719679f": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T15:00:39Z",
+  "message": "chore(ci): build sqlite3 against the system library instead of downloading it (#472) (#477)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "pubspec.yaml",
+    "a": 12,
+    "d": 0
+   }
+  ]
+ },
+ "9e890b6be14bbdb3275f8bf103f2414087738d2d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-01T15:00:37Z",
+  "message": "fix(ci): deploy with serverpod_cloud_cli 1.5.0, the only release that still compiles (#479)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/deploy-server.yml",
+    "a": 5,
+    "d": 1
+   }
+  ]
+ },
+ "6dfcbe3dd6a97925e63fc06e715985ba9b1ad149": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T14:56:31Z",
+  "message": "feat(cli): simple deploy credentials: local test keys, --key, whoami and clear errors (#468) (#470)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".gitleaks.toml",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 97,
+    "d": 11
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/README.md",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "puls3_cli_ts/src/bin/puls3.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 354,
+    "d": 33
+   },
+   {
+    "f": "puls3_cli_ts/src/keys.ts",
+    "a": 219,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/test/keys.test.ts",
+    "a": 397,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/reference_doc.test.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "puls3_cli_ts/test/support.ts",
+    "a": 25,
+    "d": 0
+   }
+  ]
+ },
+ "28849bd6a22df8f8dff182e715418005f4b1e6d4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-01T14:28:46Z",
+  "message": "test(sdk-ts): the session lock release test no longer races its own owner restore (#473) (#474)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/test/session.test.ts",
+    "a": 19,
+    "d": 9
+   }
+  ]
  }
 }
