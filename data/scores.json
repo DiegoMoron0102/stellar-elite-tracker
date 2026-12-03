@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-02T09:47:45+00:00",
+ "generado": "2026-12-03T14:09:54+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11632.84,
-   "per_capita": 11632.84,
-   "commits": 1783,
-   "pts_commits": 11333.84,
-   "dias_activos": 58,
+   "total": 11662.96,
+   "per_capita": 11662.96,
+   "commits": 1788,
+   "pts_commits": 11358.96,
+   "dias_activos": 59,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2652.08,
-   "per_capita": 2652.08,
-   "commits": 345,
-   "pts_commits": 2439.08,
-   "dias_activos": 39,
+   "total": 2676.78,
+   "per_capita": 2676.78,
+   "commits": 348,
+   "pts_commits": 2453.78,
+   "dias_activos": 41,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -337,7 +337,9 @@
    "2026-11-26": 40.480000000000004,
    "2026-11-29": 28.690000000000005,
    "2026-11-30": 50.44,
-   "2026-12-01": 191.2
+   "2026-12-01": 191.2,
+   "2026-12-02": 10.0,
+   "2026-12-03": 4.7
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -398,7 +400,8 @@
    "2026-11-27": 65.32,
    "2026-11-28": 27.7,
    "2026-11-29": 69.32000000000001,
-   "2026-11-30": 91.00999999999999
+   "2026-11-30": 91.00999999999999,
+   "2026-12-02": 25.12
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -557,7 +560,9 @@
    "2026-11-26": 5,
    "2026-11-29": 5,
    "2026-11-30": 6,
-   "2026-12-01": 27
+   "2026-12-01": 27,
+   "2026-12-02": 1,
+   "2026-12-03": 2
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -618,7 +623,8 @@
    "2026-11-27": 10,
    "2026-11-28": 4,
    "2026-11-29": 10,
-   "2026-11-30": 12
+   "2026-11-30": 12,
+   "2026-12-02": 5
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -730,6 +736,86 @@
   }
  },
  "commits": [
+  {
+   "sha": "0f4c557",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "dependabot[bot]",
+   "date": "2026-12-03T13:30:56Z",
+   "msg": "chore(deps): bump terser from 5.51.2 to 5.51.4 in /design/logo-lab (#487)",
+   "pts": 0.0,
+   "nota": "solo archivos generados"
+  },
+  {
+   "sha": "58a5c9d",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-03T13:12:04Z",
+   "msg": "docs(mcp): mark the MCP server experimental and state it starts from a clone, not npx (#227) (#501)",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "7f79891",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-02T19:29:30Z",
+   "msg": "La inscripción en tu evento a 3 y 5 dólares, y el cambio de día sin pérdida (#385)",
+   "pts": 1.0,
+   "nota": "import masivo (51 archivos)"
+  },
+  {
+   "sha": "7d3f17f",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-02T17:14:42Z",
+   "msg": "feat(app): the Developers page shows the SDK sample and an MCP server card (#491) (#502)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9857d8c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-02T16:06:20Z",
+   "msg": "La venta de sorteos oficiales desde 1, a 0,50 cada uno (#375)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "f241565",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-02T15:08:39Z",
+   "msg": "Los documentos dicen que el pago de premios está prendido (#382)",
+   "pts": 4.81,
+   "nota": ""
+  },
+  {
+   "sha": "2396a97",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-02T11:46:36Z",
+   "msg": "En mainnet la comisión la paga el portero, dice deployments.md (#380)",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "31f276b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-02T11:26:01Z",
+   "msg": "La renta del contrato se vigila cada día (#378)",
+   "pts": 6.73,
+   "nota": ""
+  },
   {
    "sha": "d901ac6",
    "team": "Puls3",

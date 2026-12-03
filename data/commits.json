@@ -231453,5 +231453,665 @@
     "d": 9
    }
   ]
+ },
+ "0f4c557543a45f432fa0e0c103c84f0c3565871c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "dependabot[bot]",
+  "date": "2026-12-03T13:30:56Z",
+  "message": "chore(deps): bump terser from 5.51.2 to 5.51.4 in /design/logo-lab (#487)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "design/logo-lab/package-lock.json",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "58a5c9d4e7b4e2077793425350218ab9946f8723": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-03T13:12:04Z",
+  "message": "docs(mcp): mark the MCP server experimental and state it starts from a clone, not npx (#227) (#501)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "7d3f17f5352b8f3d555e1486d076c3a920239281": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-02T17:14:42Z",
+  "message": "feat(app): the Developers page shows the SDK sample and an MCP server card (#491) (#502)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/blueprints/flows.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/blueprints/screens.md",
+    "a": 27,
+    "d": 2
+   },
+   {
+    "f": "docs/blueprints/wireframes/S13-developers-1440.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/blueprints/wireframes/S13-developers-390.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 42,
+    "d": 6
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 23,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 23,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 69,
+    "d": 9
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/developers_screen.dart",
+    "a": 28,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/code_snippet.dart",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/developer_link_row.dart",
+    "a": 67,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/developer_mcp_card.dart",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/developer_path_card.dart",
+    "a": 22,
+    "d": 52
+   },
+   {
+    "f": "puls3_flutter/test/screens/developers_screen_test.dart",
+    "a": 128,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/ui/code_snippet_test.dart",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/ui/developer_mcp_card_test.dart",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/tool/wireframes/wireframes_test.dart",
+    "a": 10,
+    "d": 0
+   }
+  ]
+ },
+ "7f798914250178a438eaeede655f4f19cdea33b2": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-02T19:29:30Z",
+  "message": "La inscripción en tu evento a 3 y 5 dólares, y el cambio de día sin pérdida (#385)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 67,
+    "d": 13
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "precios.html",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "scripts/devolver-inscripcion.mjs",
+    "a": 270,
+    "d": 0
+   },
+   {
+    "f": "scripts/devolver-inscripcion.test.mjs",
+    "a": 246,
+    "d": 0
+   },
+   {
+    "f": "src/campana/comision-panel-envios.test.ts",
+    "a": 43,
+    "d": 1
+   },
+   {
+    "f": "src/campana/comision-panel.ts",
+    "a": 21,
+    "d": 2
+   },
+   {
+    "f": "src/campana/comision-red.ts",
+    "a": 60,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/modo.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/crear-campana-evento.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/evento-en-la-pagina.test.ts",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "src/evento-en-la-pagina.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/evento-texto.test.ts",
+    "a": 579,
+    "d": 0
+   },
+   {
+    "f": "src/evento-texto.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sala/activar-cuentas.test.ts",
+    "a": 102,
+    "d": 4
+   },
+   {
+    "f": "src/sala/activar-mundo.ts",
+    "a": 25,
+    "d": 4
+   },
+   {
+    "f": "src/sala/campana-org-activar.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org-personas.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "src/sala/campana-tus.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/sala/evento-devuelto.test.ts",
+    "a": 284,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-evento.test.ts",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 19,
+    "d": 3
+   },
+   {
+    "f": "src/ui/campana-sala-activar.test.ts",
+    "a": 26,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-mundo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-tus.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/acceso-organizadora.ts",
+    "a": 62,
+    "d": 14
+   },
+   {
+    "f": "workers/patrocinio/src/admin.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/admin.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 62,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/devolver-organizadora.test.ts",
+    "a": 173,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 20,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/organizadora-worker.test.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 30,
+    "d": 11
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 104,
+    "d": 10
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/tus-campanas.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "9857d8c0ea623ce0aa94187f6d525de8830530a8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-02T16:06:20Z",
+  "message": "La venta de sorteos oficiales desde 1, a 0,50 cada uno (#375)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 16,
+    "d": 7
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 294,
+    "d": 13
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 290,
+    "d": 81
+   },
+   {
+    "f": "src/alta-textos-pago.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-pago.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-sin-pago.test.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-sin-pago.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "src/costo-del-retiro-portada.test.ts",
+    "a": 26,
+    "d": 8
+   },
+   {
+    "f": "src/costo-del-retiro-portada.ts",
+    "a": 23,
+    "d": 22
+   },
+   {
+    "f": "src/paginas-cobro.test.ts",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "src/paginas-cobro.ts",
+    "a": 25,
+    "d": 4
+   },
+   {
+    "f": "src/paginas-con-cobro-build.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/paginas-con-cobro-freno.test.ts",
+    "a": 71,
+    "d": 27
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 10,
+    "d": 7
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/alta-oferta.test.ts",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/alta-oferta.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pago-paquete.test.ts",
+    "a": 123,
+    "d": 29
+   },
+   {
+    "f": "src/ui/pago-paquete.ts",
+    "a": 24,
+    "d": 9
+   },
+   {
+    "f": "src/ui/pago-poco-texto.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pago-vista.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "terminos.html",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 53,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/cobros-objeto.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 52,
+    "d": 9
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/venta-por-unidad.test.ts",
+    "a": 102,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/vigilante-cobros.test.ts",
+    "a": 81,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "f2415650482c2e79be1bce7d6864621bbe75363e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-02T15:08:39Z",
+  "message": "Los documentos dicen que el pago de premios está prendido (#382)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/legal.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "2396a9734a6d0994d6e6564f51f9e1bab3433bdf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-02T11:46:36Z",
+  "message": "En mainnet la comisión la paga el portero, dice deployments.md (#380)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/deployments.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "31f276b9412b1bc2f21e946af2edb15866494def": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-02T11:26:01Z",
+  "message": "La renta del contrato se vigila cada día (#378)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/vigilar-renta.yml",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "docs/deployments.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }
