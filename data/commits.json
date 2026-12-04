@@ -232113,5 +232113,25 @@
     "d": 1
    }
   ]
+ },
+ "02b479acc2586f790300cbb5ffb6236f3eda2543": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-04T15:00:28Z",
+  "message": "docs(adr): update the CLI and MCP distribution facts in ADR-0015 and ADR-0016 (#506)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }
