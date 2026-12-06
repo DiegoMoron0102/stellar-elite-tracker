@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-06T14:54:36+00:00",
+ "generado": "2026-12-06T23:45:35+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11662.96,
-   "per_capita": 11662.96,
-   "commits": 1788,
-   "pts_commits": 11358.96,
-   "dias_activos": 59,
+   "total": 11681.07,
+   "per_capita": 11681.07,
+   "commits": 1790,
+   "pts_commits": 11372.07,
+   "dias_activos": 60,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -402,7 +402,8 @@
    "2026-11-28": 27.7,
    "2026-11-29": 69.32000000000001,
    "2026-11-30": 91.00999999999999,
-   "2026-12-02": 25.12
+   "2026-12-02": 25.12,
+   "2026-12-06": 13.11
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -626,7 +627,8 @@
    "2026-11-28": 4,
    "2026-11-29": 10,
    "2026-11-30": 12,
-   "2026-12-02": 5
+   "2026-12-02": 5,
+   "2026-12-06": 2
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -738,6 +740,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "f8c1b72",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-06T21:16:39Z",
+   "msg": "Los juegos de la portada en dos tamaños y la imagen de arriba primero (#387)",
+   "pts": 8.94,
+   "nota": ""
+  },
+  {
+   "sha": "a062893",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-06T04:14:16Z",
+   "msg": "La prueba del sorteo del servicio corta su observador al terminar",
+   "pts": 4.17,
+   "nota": ""
+  },
   {
    "sha": "02b479a",
    "team": "Puls3",

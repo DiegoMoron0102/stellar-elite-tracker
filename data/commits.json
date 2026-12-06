@@ -232133,5 +232133,175 @@
     "d": 1
    }
   ]
+ },
+ "f8c1b72859248e15992710a754b0d53ef25a51e8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-06T21:16:39Z",
+  "message": "Los juegos de la portada en dos tamaños y la imagen de arriba primero (#387)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".gitignore",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 17,
+    "d": 11
+   },
+   {
+    "f": "public/juegos/portada/chovena-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/chovena-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/oruro-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/oruro-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/teleferico-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/teleferico-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "scripts/capturas-juegos.mjs",
+    "a": 62,
+    "d": 8
+   },
+   {
+    "f": "scripts/lib/imagenes-viejas.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/imagenes-viejas.test.mjs",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/nuevo-juego.mjs",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/nuevo-juego.test.mjs",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/portada-imagenes.test.ts",
+    "a": 93,
+    "d": 0
+   }
+  ]
+ },
+ "a062893b5c62d47484e4e73a87ebe96297ac53de": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-06T04:14:16Z",
+  "message": "La prueba del sorteo del servicio corta su observador al terminar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/draw-servicio.test.ts",
+    "a": 7,
+    "d": 1
+   }
+  ]
  }
 }
