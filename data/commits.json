@@ -232303,5 +232303,585 @@
     "d": 1
    }
   ]
+ },
+ "4439fabe0a90743172de38bec05d6abbf95cab97": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T02:17:14Z",
+  "message": "La herramienta de capturas solo construye lo de este repositorio (#394)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/auditores.yml",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturar-vistas.mjs",
+    "a": 87,
+    "d": 22
+   },
+   {
+    "f": "scripts/lib/vistas-documentacion.test.mjs",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-flujo.test.mjs",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-pagina-dom.test.mjs",
+    "a": 181,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/vistas-pagina-foto.test.mjs",
+    "a": 109,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/vistas-pagina.mjs",
+    "a": 149,
+    "d": 7
+   },
+   {
+    "f": "scripts/lib/vistas-rama.mjs",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-rama.test.mjs",
+    "a": 105,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-recorrido.test.mjs",
+    "a": 154,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/vistas.test.mjs",
+    "a": 10,
+    "d": 2
+   }
+  ]
+ },
+ "2a88cf406df6b7151be48716245548a85f07c995": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T02:05:39Z",
+  "message": "La consulta de devolución deja rastro y el resto chico tiene salida (#393)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/comision-panel-envios.test.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/campana/comision-panel.test.ts",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "src/campana/comision-panel.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/sala/evento-devuelto.test.ts",
+    "a": 194,
+    "d": 6
+   },
+   {
+    "f": "src/ui/campana-comision-evento.test.ts",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-evento.test.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 44,
+    "d": 8
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "c31bd014e68128774a9f0638a4b743db1c72fa77": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T01:57:42Z",
+  "message": "El aviso de premio en dinero, el premio en mano y las tarjetas de precios (#392)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/cabecera-fila.mjs",
+    "a": 40,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/cabecera-fila.test.mjs",
+    "a": 123,
+    "d": 15
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/armar-premio-en-mano.test.ts",
+    "a": 67,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/estado.ts",
+    "a": 37,
+    "d": 2
+   },
+   {
+    "f": "src/campana/ganaste-dolares.test.ts",
+    "a": 74,
+    "d": 3
+   },
+   {
+    "f": "src/campana/ganaste-dolares.ts",
+    "a": 19,
+    "d": 3
+   },
+   {
+    "f": "src/evento-ganadores.test.ts",
+    "a": 21,
+    "d": 5
+   },
+   {
+    "f": "src/evento-tarjeta.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/marca-del-modo.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/paginas-cobro.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/paginas-cobro.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/portada-empresas-entrada.test.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 42,
+    "d": 5
+   },
+   {
+    "f": "src/styles.css",
+    "a": 12,
+    "d": 7
+   },
+   {
+    "f": "src/ui/premio-plata.test.ts",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premio-plata.ts",
+    "a": 29,
+    "d": 2
+   },
+   {
+    "f": "src/verify-personas.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 6,
+    "d": 5
+   }
+  ]
+ },
+ "037ee13b506ea83eea9db04ceaa62bd71d59ded6": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T01:47:41Z",
+  "message": "La cuenta al primer sorteo, el aviso sin devolución y la prueba de la llave (#391)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/prueba-llave.md",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "prueba/llave/index.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "scripts/resumen-llave.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/prueba-llave/aislamiento.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/cobro.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/prueba-llave/estados.test.ts",
+    "a": 34,
+    "d": 1
+   },
+   {
+    "f": "src/prueba-llave/estados.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/prueba-llave/pagina.test.ts",
+    "a": 153,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/pagina.ts",
+    "a": 19,
+    "d": 6
+   },
+   {
+    "f": "src/prueba-llave/textos.ts",
+    "a": 16,
+    "d": 12
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo.test.ts",
+    "a": 17,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-al-sorteo.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-al-sorteo.test.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.test.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 22,
+    "d": 8
+   },
+   {
+    "f": "src/ui/cupon-terminos.test.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze-al-sorteo.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sello-tarde-aviso.test.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/ui/sello-tarde-aviso.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "caaf8ca6fdfd201e9b4c0ed655c4400349e5f805": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T01:38:33Z",
+  "message": "La sala corrige hacia una cuenta con fila y el patrocinio dice su regla (#390)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/vigilar-portero.yml",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/revision-portero.mjs",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/vigilar-portero.mjs",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/vigilar-portero.test.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-cupos.test.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-cuentas-con-dolares.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/compras-config.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/patrocinio-permitido.test.ts",
+    "a": 35,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/vigilancia.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/activar-cupos.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/equipos-avisos.test.ts",
+    "a": 84,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/registro.test.ts",
+    "a": 118,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/registro.ts",
+    "a": 29,
+    "d": 6
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.ts",
+    "a": 8,
+    "d": 3
+   }
+  ]
+ },
+ "e1e5870b6372d1fd8bf30945f6cb923120a9dea5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-07T01:30:09Z",
+  "message": "Documentos y pruebas al día: carrera de respaldo, guía de ramas y ux (#389)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/git/workflow.md",
+    "a": 16,
+    "d": 6
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "src/gobierno-repo.test.ts",
+    "a": 135,
+    "d": 8
+   },
+   {
+    "f": "src/juegos-lectura.test.ts",
+    "a": 77,
+    "d": 10
+   },
+   {
+    "f": "src/ui/cuenta-lista-salida.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
  }
 }
