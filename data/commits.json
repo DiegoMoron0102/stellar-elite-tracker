@@ -232883,5 +232883,55 @@
     "d": 1
    }
   ]
+ },
+ "a5f137738bb5798dee5d1d71dbdbc947f9799951": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:19:26Z",
+  "message": "La herramienta de devolución muestra las salidas sin nota y avisa lo devuelto de más (#399)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/devolver-inscripcion.mjs",
+    "a": 87,
+    "d": 9
+   },
+   {
+    "f": "scripts/devolver-inscripcion.test.mjs",
+    "a": 123,
+    "d": 0
+   },
+   {
+    "f": "src/campana/comision-red.test.ts",
+    "a": 53,
+    "d": 1
+   },
+   {
+    "f": "src/campana/comision-red.ts",
+    "a": 29,
+    "d": 16
+   }
+  ]
+ },
+ "51a7e12d8ad6ef7c6c319a6ec2ad0936598496b8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:12:15Z",
+  "message": "La prueba del buscador de ganadores no depende del azar (#401)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/panel-ganadores.test.ts",
+    "a": 21,
+    "d": 2
+   }
+  ]
  }
 }

@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-08T05:55:08+00:00",
+ "generado": "2026-12-08T17:27:56+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11744.74,
-   "per_capita": 11744.74,
-   "commits": 1796,
-   "pts_commits": 11430.74,
-   "dias_activos": 61,
+   "total": 11764.66,
+   "per_capita": 11764.66,
+   "commits": 1798,
+   "pts_commits": 11445.66,
+   "dias_activos": 62,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -404,7 +404,8 @@
    "2026-11-30": 91.00999999999999,
    "2026-12-02": 25.12,
    "2026-12-06": 13.11,
-   "2026-12-07": 58.67
+   "2026-12-07": 58.67,
+   "2026-12-08": 14.92
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -630,7 +631,8 @@
    "2026-11-30": 12,
    "2026-12-02": 5,
    "2026-12-06": 2,
-   "2026-12-07": 6
+   "2026-12-07": 6,
+   "2026-12-08": 2
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -742,6 +744,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "a5f1377",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:19:26Z",
+   "msg": "La herramienta de devolución muestra las salidas sin nota y avisa lo devuelto de más (#399)",
+   "pts": 9.34,
+   "nota": ""
+  },
+  {
+   "sha": "51a7e12",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:12:15Z",
+   "msg": "La prueba del buscador de ganadores no depende del azar (#401)",
+   "pts": 5.58,
+   "nota": ""
+  },
   {
    "sha": "4439fab",
    "team": "Tinkazo",
