@@ -234268,5 +234268,740 @@
     "d": 14
    }
   ]
+ },
+ "48df57df3aea5005f40cfbe3957033256939fc0a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T18:54:40Z",
+  "message": "En el celular el idioma es un solo botón con un globo, igual en todas las páginas (#437)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "c.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "confirmar.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "crear-campana.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "equipos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "evento.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "historia.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "index.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "juegos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "lista.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "marca.html",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "participar.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "precios.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/medir-cabecera-oficial.mjs",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "seguridad.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "sorteo-para-meetup.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "sorteo-verificable.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/idioma-botones.test.ts",
+    "a": 222,
+    "d": 0
+   },
+   {
+    "f": "src/idioma.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/marca-del-modo.test.ts",
+    "a": 58,
+    "d": 4
+   },
+   {
+    "f": "src/styles.css",
+    "a": 27,
+    "d": 6
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "verificar.html",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "f1baff1b0e7bce5e5b529924993d5db6af118534": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T18:35:39Z",
+  "message": "probar.mjs comprueba el estimado del sello sin una cifra fija (#435)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/patrocinio/probar.mjs",
+    "a": 11,
+    "d": 1
+   }
+  ]
+ },
+ "92a4c0acd30b403d94a10b9d08381225f6b2a307": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T18:24:51Z",
+  "message": "El vigilante avisa si no puede mirar la red y descarta lecturas viejas (#436)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 2,
+    "d": 6
+   },
+   {
+    "f": "workers/vigilante/README.md",
+    "a": 11,
+    "d": 12
+   },
+   {
+    "f": "workers/vigilante/src/documentos.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/protocolo.test.ts",
+    "a": 336,
+    "d": 26
+   },
+   {
+    "f": "workers/vigilante/src/protocolo.ts",
+    "a": 348,
+    "d": 41
+   },
+   {
+    "f": "workers/vigilante/src/vuelta-protocolo.test.ts",
+    "a": 434,
+    "d": 17
+   },
+   {
+    "f": "workers/vigilante/src/vuelta-protocolo.ts",
+    "a": 80,
+    "d": 43
+   }
+  ]
+ },
+ "290cd853eb503384967bd745f50ff30114e9ad28": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T18:00:10Z",
+  "message": "El auditor de flujo entiende el Siguiente premio por lugares (#433)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "scripts/audit-flujo.mjs",
+    "a": 138,
+    "d": 34
+   },
+   {
+    "f": "scripts/lib/flujo-lugares.mjs",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/flujo-lugares.test.mjs",
+    "a": 197,
+    "d": 0
+   }
+  ]
+ },
+ "485ccbd277c2b0875605adf891265c5e3ff3ab3e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T17:35:16Z",
+  "message": "La prueba del registro de equipos ya no falla al azar (#432)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/equipos/registro.test.ts",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "6dc65d9eac12d402c89ba4c41adfd9d86dfc51c8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T16:54:09Z",
+  "message": "La música deja de buscar una cama de archivo que ya no se carga (#430)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/music-atraso.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/music-pistas-cama.test.ts",
+    "a": 56,
+    "d": 57
+   },
+   {
+    "f": "src/music.ts",
+    "a": 7,
+    "d": 143
+   },
+   {
+    "f": "src/sonidos/banco.ts",
+    "a": 0,
+    "d": 10
+   }
+  ]
+ },
+ "1b65ab1f08c8cc36ddadb5871c7c7edc07365de1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T16:27:31Z",
+  "message": "La prueba del almacén viejo de la sala mira lo que trae la versión de partida (#429)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/sala/README.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/prueba-local/almacen-viejo.mjs",
+    "a": 114,
+    "d": 15
+   },
+   {
+    "f": "workers/sala/prueba-local/forma-del-almacen.mjs",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/prueba-local/forma-del-almacen.test.mjs",
+    "a": 107,
+    "d": 0
+   }
+  ]
+ },
+ "b5a15f5881ae85506660df1e9a125ab1c355bd76": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T16:16:40Z",
+  "message": "Lo menor de la activación y de la compra a medias (#428)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/activacion-intento.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/activar-solo-desde-el-paso.test.ts",
+    "a": 59,
+    "d": 7
+   },
+   {
+    "f": "src/stellar/wallet-pollar-activar-vigencia.test.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 18,
+    "d": 8
+   },
+   {
+    "f": "src/ui/compra-motor.test.ts",
+    "a": 38,
+    "d": 1
+   },
+   {
+    "f": "src/ui/compra-motor.ts",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "895d86e77d10661bac4af988685919ffe741e2ff": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-09T16:03:10Z",
+  "message": "Siete juegos en el selector: la chovena, el teleférico y La Entrada pasan a observación (#425)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 8,
+    "d": 11
+   },
+   {
+    "f": "README.md",
+    "a": 8,
+    "d": 11
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/capturas/readme/partidas-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/partidas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "docs/juegos/chovena.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos/guajojo.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/juegos/la-entrada.en.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos/la-entrada.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos/sapo.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/teleferico.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos/toborochi.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/trompo.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/marca.md",
+    "a": 6,
+    "d": 7
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "historia.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 13,
+    "d": 15
+   },
+   {
+    "f": "juegos.html",
+    "a": 7,
+    "d": 37
+   },
+   {
+    "f": "marca.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "public/marca/qr/qr-juegos-blanco.svg",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "public/marca/qr/tinkazo-qr.zip",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/textos-sponsor.txt",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "public/marca/tinkazo-kit-sponsor.zip",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-emocion.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/bateria-recortes.test.mjs",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "scripts/lib/juegos.mjs",
+    "a": 14,
+    "d": 10
+   },
+   {
+    "f": "scripts/lib/juegos.test.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/resumen.test.mjs",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "scripts/marca/qr-clave.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/marca/textos-sponsor.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/medir-panel-espera.mjs",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "scripts/probar-stand.mjs",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "sorteo-para-meetup.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/kit/catalogo.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 22,
+    "d": 22
+   },
+   {
+    "f": "src/juegos-lectura.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/music.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/music.ts",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/portada-imagenes.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/sin-jerga-a-la-vista.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/styles.css",
+    "a": 32,
+    "d": 21
+   },
+   {
+    "f": "src/ui/escucha.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/escucha.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-panel.test.ts",
+    "a": 17,
+    "d": 17
+   },
+   {
+    "f": "src/ui/espera.test.ts",
+    "a": 22,
+    "d": 20
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 22,
+    "d": 4
+   },
+   {
+    "f": "src/ui/gamecard-varios.test.ts",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "src/ui/recomendar-turnos.test.ts",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "src/ui/recomendar.test.ts",
+    "a": 49,
+    "d": 54
+   },
+   {
+    "f": "src/ui/recomendar.ts",
+    "a": 17,
+    "d": 26
+   },
+   {
+    "f": "src/ui/selector-turnos.test.ts",
+    "a": 49,
+    "d": 12
+   }
+  ]
+ },
+ "e4d0450ed1692285873a68c745ca21885d06cc74": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-12-09T15:51:59Z",
+  "message": "La integración frena avisos altos y Dependabot propone los arreglos (#423)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/dependabot.yml",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "b76c7c3f124acda0cac7406fb263d5fa0c38a703": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-12-09T15:44:16Z",
+  "message": "Lo que quedaba del 354: tipos de los objetos, gitignore y sonido apagado (#422)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".gitignore",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/banco-apagado.test.ts",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "workers/cuenta/tsconfig.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/tsconfig.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/musica/tsconfig.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/tsconfig.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/tipos-cf.d.ts",
+    "a": 57,
+    "d": 39
+   },
+   {
+    "f": "workers/vigilante/tsconfig.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }

@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-09T03:03:58+00:00",
+ "generado": "2026-12-09T19:42:41+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11893.85,
-   "per_capita": 11893.85,
-   "commits": 1812,
-   "pts_commits": 11574.85,
-   "dias_activos": 62,
+   "total": 11979.12,
+   "per_capita": 11979.12,
+   "commits": 1823,
+   "pts_commits": 11655.12,
+   "dias_activos": 63,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -405,7 +405,8 @@
    "2026-12-02": 25.12,
    "2026-12-06": 13.11,
    "2026-12-07": 58.67,
-   "2026-12-08": 144.11
+   "2026-12-08": 144.11,
+   "2026-12-09": 80.27
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -632,7 +633,8 @@
    "2026-12-02": 5,
    "2026-12-06": 2,
    "2026-12-07": 6,
-   "2026-12-08": 16
+   "2026-12-08": 16,
+   "2026-12-09": 11
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -744,6 +746,116 @@
   }
  },
  "commits": [
+  {
+   "sha": "48df57d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T18:54:40Z",
+   "msg": "En el celular el idioma es un solo botón con un globo, igual en todas las páginas (#437)",
+   "pts": 9.76,
+   "nota": ""
+  },
+  {
+   "sha": "f1baff1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T18:35:39Z",
+   "msg": "probar.mjs comprueba el estimado del sello sin una cifra fija (#435)",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "92a4c0a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T18:24:51Z",
+   "msg": "El vigilante avisa si no puede mirar la red y descarta lecturas viejas (#436)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "290cd85",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T18:00:10Z",
+   "msg": "El auditor de flujo entiende el Siguiente premio por lugares (#433)",
+   "pts": 9.96,
+   "nota": ""
+  },
+  {
+   "sha": "485ccbd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T17:35:16Z",
+   "msg": "La prueba del registro de equipos ya no falla al azar (#432)",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "6dc65d9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T16:54:09Z",
+   "msg": "La música deja de buscar una cama de archivo que ya no se carga (#430)",
+   "pts": 9.11,
+   "nota": ""
+  },
+  {
+   "sha": "1b65ab1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T16:27:31Z",
+   "msg": "La prueba del almacén viejo de la sala mira lo que trae la versión de partida (#429)",
+   "pts": 9.04,
+   "nota": ""
+  },
+  {
+   "sha": "b5a15f5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T16:16:40Z",
+   "msg": "Lo menor de la activación y de la compra a medias (#428)",
+   "pts": 8.55,
+   "nota": ""
+  },
+  {
+   "sha": "895d86e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T16:03:10Z",
+   "msg": "Siete juegos en el selector: la chovena, el teleférico y La Entrada pasan a observación (#425)",
+   "pts": 1.0,
+   "nota": "import masivo (55 archivos)"
+  },
+  {
+   "sha": "e4d0450",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-12-09T15:51:59Z",
+   "msg": "La integración frena avisos altos y Dependabot propone los arreglos (#423)",
+   "pts": 6.88,
+   "nota": ""
+  },
+  {
+   "sha": "b76c7c3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-12-09T15:44:16Z",
+   "msg": "Lo que quedaba del 354: tipos de los objetos, gitignore y sonido apagado (#422)",
+   "pts": 7.95,
+   "nota": ""
+  },
   {
    "sha": "15e7adb",
    "team": "Tinkazo",
