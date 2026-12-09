@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-08T17:27:56+00:00",
+ "generado": "2026-12-09T03:03:58+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11764.66,
-   "per_capita": 11764.66,
-   "commits": 1798,
-   "pts_commits": 11445.66,
+   "total": 11893.85,
+   "per_capita": 11893.85,
+   "commits": 1812,
+   "pts_commits": 11574.85,
    "dias_activos": 62,
    "contribuidores": [
     "GuidoSV7",
@@ -405,7 +405,7 @@
    "2026-12-02": 25.12,
    "2026-12-06": 13.11,
    "2026-12-07": 58.67,
-   "2026-12-08": 14.92
+   "2026-12-08": 144.11
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -632,7 +632,7 @@
    "2026-12-02": 5,
    "2026-12-06": 2,
    "2026-12-07": 6,
-   "2026-12-08": 2
+   "2026-12-08": 16
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -744,6 +744,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "15e7adb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T23:35:29Z",
+   "msg": "Activar la cuenta nunca gira más de 44 segundos y dice por qué no salió (#418)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5850ecd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T23:27:21Z",
+   "msg": "Con un pago a medias, el sitio pide y firma lo que falta (#419)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "98dbb5c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T23:17:49Z",
+   "msg": "Cuenta y enlaces contestan con cabeceras de seguridad ante una falla inesperada, y lo menor del issue 354 (#417)",
+   "pts": 9.02,
+   "nota": ""
+  },
+  {
+   "sha": "f07f838",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T23:11:30Z",
+   "msg": "La lista de costos y la cuenta de un evento cuentan el regalo con sus 5 sorteos (#415)",
+   "pts": 7.11,
+   "nota": ""
+  },
+  {
+   "sha": "bcce3b1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T23:01:12Z",
+   "msg": "El celular de personas confirma No soy yo, vuelve a pedir el código y no se rearma con Google abierto (#413)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "555318a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T22:54:10Z",
+   "msg": "El sorteo del servicio no tapa un sorteo ya pedido, corta su espera y deja las devoluciones a la vista (#412)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ce09799",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T22:45:39Z",
+   "msg": "Los textos de cobro dicen lo que el sitio cobra hoy (#414)",
+   "pts": 7.34,
+   "nota": ""
+  },
+  {
+   "sha": "9384e37",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T18:25:49Z",
+   "msg": "Los textos del piso en cero dicen lo que hace el servicio (#410)",
+   "pts": 8.85,
+   "nota": ""
+  },
+  {
+   "sha": "20f9cfe",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T18:15:02Z",
+   "msg": "El sitio deja de decir que la red de prueba se borra el 16 de diciembre (#409)",
+   "pts": 9.91,
+   "nota": ""
+  },
+  {
+   "sha": "d8dfaa4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T18:07:07Z",
+   "msg": "El sitio deja de publicar el entorno entero de la construcción (#406)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9fdd210",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:56:44Z",
+   "msg": "Los auditores miden lo que el sitio hace hoy y la letra llega al piso (#398)",
+   "pts": 8.73,
+   "nota": ""
+  },
+  {
+   "sha": "ad0e338",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:48:08Z",
+   "msg": "El pago avisa cuando la orden que vuelve es de otra cantidad (#407)",
+   "pts": 9.43,
+   "nota": ""
+  },
+  {
+   "sha": "9fb9fd4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:38:02Z",
+   "msg": "La salida del paso de la cuenta no desaparece, no se adelanta y se anuncia (#397)",
+   "pts": 8.99,
+   "nota": ""
+  },
+  {
+   "sha": "5e0f85e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-08T17:27:38Z",
+   "msg": "El armador explica el tope de 8 personas y el premio en mano se cuida al leer (#396)",
+   "pts": 9.81,
+   "nota": ""
+  },
   {
    "sha": "a5f1377",
    "team": "Tinkazo",

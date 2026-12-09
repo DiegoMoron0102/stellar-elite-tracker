@@ -232933,5 +232933,1340 @@
     "d": 2
    }
   ]
+ },
+ "15e7adb0f64915a37c1522f510b600cb84bd5b2e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T23:35:29Z",
+  "message": "Activar la cuenta nunca gira más de 44 segundos y dice por qué no salió (#418)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/activacion-intento.test.ts",
+    "a": 593,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/activacion-intento.ts",
+    "a": 379,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/activar-solo-desde-el-paso.test.ts",
+    "a": 39,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/candado-de-prueba.ts",
+    "a": 88,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/pollar-falso.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/pollar-kit.test.ts",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-activar-vigencia.test.ts",
+    "a": 1146,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-activar.test.ts",
+    "a": 109,
+    "d": 6
+   },
+   {
+    "f": "src/stellar/wallet-pollar-voto.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 375,
+    "d": 39
+   },
+   {
+    "f": "src/ui/cuenta-lista-acceso-vista.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-bienvenida.test.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-cupon.test.ts",
+    "a": 61,
+    "d": 7
+   },
+   {
+    "f": "src/ui/cuenta-lista-estado.ts",
+    "a": 24,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-salida.test.ts",
+    "a": 203,
+    "d": 84
+   },
+   {
+    "f": "src/ui/cuenta-lista-toque.test.ts",
+    "a": 928,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 46,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 395,
+    "d": 110
+   }
+  ]
+ },
+ "5850ecd19f4947082c83382f551f2bd5a1bd9f29": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T23:27:21Z",
+  "message": "Con un pago a medias, el sitio pide y firma lo que falta (#419)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/stellar/alta-api-pago.test.ts",
+    "a": 67,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-pago.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compra-demo.test.ts",
+    "a": 44,
+    "d": 1
+   },
+   {
+    "f": "src/ui/compra-demo.ts",
+    "a": 13,
+    "d": 3
+   },
+   {
+    "f": "src/ui/compra-motor.test.ts",
+    "a": 681,
+    "d": 2
+   },
+   {
+    "f": "src/ui/compra-motor.ts",
+    "a": 116,
+    "d": 20
+   },
+   {
+    "f": "src/ui/compra-qr-estado.test.ts",
+    "a": 287,
+    "d": 14
+   },
+   {
+    "f": "src/ui/compra-qr-estado.ts",
+    "a": 130,
+    "d": 23
+   },
+   {
+    "f": "src/ui/compra-qr.test.ts",
+    "a": 91,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compra-qr.ts",
+    "a": 19,
+    "d": 14
+   },
+   {
+    "f": "src/ui/cuenta-lista-acceso.test.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-acceso.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-estado-salida.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-estado.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista-pago-vista.test.ts",
+    "a": 13,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-pago.test.ts",
+    "a": 727,
+    "d": 16
+   },
+   {
+    "f": "src/ui/cuenta-lista-retomar.test.ts",
+    "a": 37,
+    "d": 3
+   },
+   {
+    "f": "src/ui/cuenta-lista-saldo.test.ts",
+    "a": 119,
+    "d": 11
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 188,
+    "d": 57
+   },
+   {
+    "f": "src/ui/pago-panel.test.ts",
+    "a": 134,
+    "d": 4
+   },
+   {
+    "f": "src/ui/pago-panel.ts",
+    "a": 35,
+    "d": 28
+   },
+   {
+    "f": "src/ui/pago-paquete-saldo.test.ts",
+    "a": 170,
+    "d": 18
+   },
+   {
+    "f": "src/ui/pago-paquete.test.ts",
+    "a": 313,
+    "d": 46
+   },
+   {
+    "f": "src/ui/pago-paquete.ts",
+    "a": 109,
+    "d": 72
+   },
+   {
+    "f": "src/ui/pago-poco-texto.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/pago-vista.ts",
+    "a": 41,
+    "d": 11
+   }
+  ]
+ },
+ "98dbb5cdc5de227b44470b75fae0751461ecdbed": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T23:17:49Z",
+  "message": "Cuenta y enlaces contestan con cabeceras de seguridad ante una falla inesperada, y lo menor del issue 354 (#417)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/docs-sala-orden.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/music.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "src/sonidos/entorno.test.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "workers/cabeceras.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "workers/cabeceras.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/cuenta/README.md",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "workers/cuenta/src/cabeceras-cuenta.test.ts",
+    "a": 44,
+    "d": 1
+   },
+   {
+    "f": "workers/cuenta/src/servidor.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/cabeceras-enlaces.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/src/index.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/prueba-local/almacen-viejo.mjs",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/prueba-local/correr.mjs",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/prueba-local/servidor.mjs",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "f07f8384fd65ab13b3158f0c4168b3a8b050b52b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T23:11:30Z",
+  "message": "La lista de costos y la cuenta de un evento cuentan el regalo con sus 5 sorteos (#415)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/documentos-lectura.test.ts",
+    "a": 47,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "bcce3b12849ac2f97daca51757c4d39011929b10": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T23:01:12Z",
+  "message": "El celular de personas confirma No soy yo, vuelve a pedir el código y no se rearma con Google abierto (#413)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/peso-participar.mjs",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/peso-participar.test.mjs",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/campana/adentro.test.ts",
+    "a": 120,
+    "d": 1
+   },
+   {
+    "f": "src/campana/adentro.ts",
+    "a": 65,
+    "d": 8
+   },
+   {
+    "f": "src/campana/campana.css",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-codigo.test.ts",
+    "a": 147,
+    "d": 6
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 267,
+    "d": 7
+   },
+   {
+    "f": "src/campana/celular-respuesta-vieja.test.ts",
+    "a": 52,
+    "d": 3
+   },
+   {
+    "f": "src/campana/celular.ts",
+    "a": 131,
+    "d": 18
+   },
+   {
+    "f": "src/campana/conectar-persona.test.ts",
+    "a": 68,
+    "d": 3
+   },
+   {
+    "f": "src/campana/conectar-persona.ts",
+    "a": 27,
+    "d": 1
+   },
+   {
+    "f": "src/campana/memoria.test.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "src/campana/memoria.ts",
+    "a": 38,
+    "d": 2
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/campana/previa.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/docs-sala-personas.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/participar.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "555318adc59d8f0f8660a43359614dbbc3f792b7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T22:54:10Z",
+  "message": "El sorteo del servicio no tapa un sorteo ya pedido, corta su espera y deja las devoluciones a la vista (#412)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/revision-portero.mjs",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/revision-portero.test.mjs",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "src/plazo-del-gratis-mes.test.ts",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "src/plazo-del-gratis-mes.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-regalo.test.ts",
+    "a": 27,
+    "d": 8
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.ts",
+    "a": 9,
+    "d": 7
+   },
+   {
+    "f": "src/ui/sorteo-del-servicio.test.ts",
+    "a": 190,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sorteo-del-servicio.ts",
+    "a": 44,
+    "d": 12
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 25,
+    "d": 11
+   },
+   {
+    "f": "workers/patrocinio/src/admin.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas-mensual.test.ts",
+    "a": 55,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/altas-prueba.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 146,
+    "d": 14
+   },
+   {
+    "f": "workers/patrocinio/src/index.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 15,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 56,
+    "d": 12
+   },
+   {
+    "f": "workers/patrocinio/src/sorteadora.test.ts",
+    "a": 446,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/sorteadora.ts",
+    "a": 14,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/sorteos-conocidos.test.ts",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/sorteos-devueltos-falla.test.ts",
+    "a": 105,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/vigilante/src/documentos.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/vuelta.test.ts",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "ce09799bd9e493792a2e95f5425848d36364ece8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T22:45:39Z",
+  "message": "Los textos de cobro dicen lo que el sitio cobra hoy (#414)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "index.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "precios.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/cobro-de-hoy-textos.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/paginas-con-cobro-freno.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/textos-con-cupon.test.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "9384e371d024ad78b1423f79e3b48638812cbb31": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T18:25:49Z",
+  "message": "Los textos del piso en cero dicen lo que hace el servicio (#410)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "scripts/cupones.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/cupones.test.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/revision-portero.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/revision-portero.test.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/compras-config.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/compras.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/compras.ts",
+    "a": 11,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/documentos-lectura.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/estado-venta.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/piso-cero.test.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 12,
+    "d": 11
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.test.ts",
+    "a": 15,
+    "d": 2
+   },
+   {
+    "f": "workers/vigilante/src/mensaje.ts",
+    "a": 4,
+    "d": 2
+   }
+  ]
+ },
+ "20f9cfea6e63604fd9a1d282cd9498f01c167ee7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T18:15:02Z",
+  "message": "El sitio deja de decir que la red de prueba se borra el 16 de diciembre (#409)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "README.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/deployments.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/metricas/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/protocol.en.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/protocolo.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/prueba-llave.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/threat-model.en.md",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "precios.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/check-verificacion.mjs",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/verificar-archivo.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "seguridad.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "sorteo-verificable.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-sin-pago.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/regla-de-hoy-textos.base.json",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/evento-modo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 20,
+    "d": 20
+   },
+   {
+    "f": "src/i18n.test.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 26,
+    "d": 26
+   },
+   {
+    "f": "src/protocol/verificacion-historial-ataques.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/protocol/verificacion-historial-red.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/protocol/verificacion.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/sin-fecha-de-reinicio.test.ts",
+    "a": 220,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/historial.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/historial.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/pagos-red.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/premios.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sin-sorteos-ventana.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/verificacion-textos.test.ts",
+    "a": 24,
+    "d": 3
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "d8dfaa4deea4574cd326af6ef90a8b80b0522a5b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T18:07:07Z",
+  "message": "El sitio deja de publicar el entorno entero de la construcción (#406)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "scripts/check-banderas.mjs",
+    "a": 51,
+    "d": 18
+   },
+   {
+    "f": "scripts/check-sin-entorno-del-sistema.mjs",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas-archivo.test.mjs",
+    "a": 416,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas-red.test.mjs",
+    "a": 65,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/banderas.d.mts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 164,
+    "d": 20
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 35,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/sin-entorno-del-sistema.mjs",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sin-entorno-del-sistema.test.mjs",
+    "a": 259,
+    "d": 0
+   },
+   {
+    "f": "src/banderas-del-build.test.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 492,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/cobro-oficial.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/cuenta-al-sorteo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/cuenta-config.ts",
+    "a": 13,
+    "d": 14
+   },
+   {
+    "f": "src/stellar/ingreso-bandera.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/pagos-bandera.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/venta-piloto.ts",
+    "a": 28,
+    "d": 3
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "9fdd210576b65cbbe228f5474649dc126afd882b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:56:44Z",
+  "message": "Los auditores miden lo que el sitio hace hoy y la letra llega al piso (#398)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "escucha.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "scripts/audit-game.mjs",
+    "a": 81,
+    "d": 16
+   },
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/auditores-reglas.test.ts",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 6,
+    "d": 3
+   }
+  ]
+ },
+ "ad0e33847903c71e49c7f3745e07ce39f5d032e4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:48:08Z",
+  "message": "El pago avisa cuando la orden que vuelve es de otra cantidad (#407)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/alta-textos-pago.test.ts",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-pago.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pago-paquete-saldo.test.ts",
+    "a": 53,
+    "d": 2
+   },
+   {
+    "f": "src/ui/pago-paquete.test.ts",
+    "a": 180,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pago-paquete.ts",
+    "a": 44,
+    "d": 6
+   },
+   {
+    "f": "src/ui/pago-poco-texto.test.ts",
+    "a": 30,
+    "d": 0
+   }
+  ]
+ },
+ "9fb9fd4754ed28d6382c3a24a4bb1d88daf11ad8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:38:02Z",
+  "message": "La salida del paso de la cuenta no desaparece, no se adelanta y se anuncia (#397)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-salida.test.ts",
+    "a": 130,
+    "d": 7
+   },
+   {
+    "f": "src/ui/cuenta-lista-textos.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 66,
+    "d": 9
+   },
+   {
+    "f": "src/ui/cupon-metricas.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 6,
+    "d": 0
+   }
+  ]
+ },
+ "5e0f85e71135060208ec0f33e0b3d0373736580c": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-08T17:27:38Z",
+  "message": "El armador explica el tope de 8 personas y el premio en mano se cuida al leer (#396)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/armar-persona-dolares.test.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/armar-premio-en-mano.test.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar.ts",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "src/campana/crear/estado.ts",
+    "a": 24,
+    "d": 34
+   },
+   {
+    "f": "src/campana/crear/panel-con-google.test.ts",
+    "a": 104,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 23,
+    "d": 8
+   },
+   {
+    "f": "src/campana/modelo-premio-en-mano.test.ts",
+    "a": 31,
+    "d": 2
+   },
+   {
+    "f": "src/campana/modelo.ts",
+    "a": 11,
+    "d": 5
+   },
+   {
+    "f": "src/campana/textos-crear.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/etiquetas.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/invisibles.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history-personas.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 51,
+    "d": 14
+   }
+  ]
  }
 }
