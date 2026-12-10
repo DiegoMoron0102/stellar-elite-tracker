@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-09T19:42:41+00:00",
+ "generado": "2026-12-10T12:07:26+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 11979.12,
-   "per_capita": 11979.12,
-   "commits": 1823,
-   "pts_commits": 11655.12,
-   "dias_activos": 63,
+   "total": 12176.54,
+   "per_capita": 12176.54,
+   "commits": 1846,
+   "pts_commits": 11847.54,
+   "dias_activos": 64,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2685.1,
-   "per_capita": 2685.1,
-   "commits": 349,
-   "pts_commits": 2457.1,
-   "dias_activos": 42,
+   "total": 2718.48,
+   "per_capita": 2718.48,
+   "commits": 352,
+   "pts_commits": 2485.48,
+   "dias_activos": 43,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -340,7 +340,8 @@
    "2026-12-01": 191.2,
    "2026-12-02": 10.0,
    "2026-12-03": 4.7,
-   "2026-12-04": 3.32
+   "2026-12-04": 3.32,
+   "2026-12-10": 28.38
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -406,7 +407,8 @@
    "2026-12-06": 13.11,
    "2026-12-07": 58.67,
    "2026-12-08": 144.11,
-   "2026-12-09": 80.27
+   "2026-12-09": 113.41,
+   "2026-12-10": 159.28
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -568,7 +570,8 @@
    "2026-12-01": 27,
    "2026-12-02": 1,
    "2026-12-03": 2,
-   "2026-12-04": 1
+   "2026-12-04": 1,
+   "2026-12-10": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -634,7 +637,8 @@
    "2026-12-06": 2,
    "2026-12-07": 6,
    "2026-12-08": 16,
-   "2026-12-09": 11
+   "2026-12-09": 16,
+   "2026-12-10": 18
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -746,6 +750,266 @@
   }
  },
  "commits": [
+  {
+   "sha": "278e0e6",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-10T09:23:01Z",
+   "msg": "feat(docs-site): scaffold the Docusaurus site over the four doc folders (#492) (#508)",
+   "pts": 9.04,
+   "nota": ""
+  },
+  {
+   "sha": "02f3097",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-10T09:22:58Z",
+   "msg": "docs(sdk): rewrite the quickstart for @puls3_org/sdk, with a testnet hire (#497) (#505)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1927a25",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-10T09:22:56Z",
+   "msg": "docs(blueprints): design the docs site with the puls3 brand (#498) (#503)",
+   "pts": 9.34,
+   "nota": ""
+  },
+  {
+   "sha": "c36b23b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T08:26:41Z",
+   "msg": "Los servicios aceptan solo los orígenes que el proyecto usa de verdad (#472)",
+   "pts": 8.69,
+   "nota": ""
+  },
+  {
+   "sha": "028a8f7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T08:16:19Z",
+   "msg": "La portada nueva: once ajustes menores que dejó la revisión (#473)",
+   "pts": 9.39,
+   "nota": ""
+  },
+  {
+   "sha": "d78c988",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T08:05:24Z",
+   "msg": "Botón para pasar a Oficial antes de sellar y al terminar un sorteo de Prueba (#471)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "beb1b1b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T07:15:07Z",
+   "msg": "En el celular, crear campaña muestra cómo queda mientras se escribe (#470)",
+   "pts": 9.41,
+   "nota": ""
+  },
+  {
+   "sha": "eed0a32",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T06:39:16Z",
+   "msg": "La prueba de la vigencia de la activación espera el primer import del kit (#463)",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "5301b7f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T04:55:13Z",
+   "msg": "El sorteo del servicio deja una ficha por intento y avisa el ocupado (#460)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "873d59d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-10T04:39:11Z",
+   "msg": "El suspenso del borde del sapo también se ve en 3D (#454)",
+   "pts": 9.05,
+   "nota": ""
+  },
+  {
+   "sha": "48402b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T04:31:06Z",
+   "msg": "Las métricas del cupón cuentan el canje aunque se pierda la respuesta (#458)",
+   "pts": 9.41,
+   "nota": ""
+  },
+  {
+   "sha": "137de13",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T03:37:42Z",
+   "msg": "Las campañas con tamaño máximo vuelven a guardar el perfil, y el límite de las bases queda escrito (#452)",
+   "pts": 9.09,
+   "nota": ""
+  },
+  {
+   "sha": "aa1afc0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T03:26:29Z",
+   "msg": "La estrella del selector de juegos tiene su leyenda en Sortear (#451)",
+   "pts": 7.79,
+   "nota": ""
+  },
+  {
+   "sha": "94a8c11",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T03:15:19Z",
+   "msg": "La página del celular baja a pedido las pantallas de después del sorteo (#450)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2ee6bc1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T02:22:40Z",
+   "msg": "El resumen del vigilante nombra el patrocinio aceptado que está prendido (#449)",
+   "pts": 7.86,
+   "nota": ""
+  },
+  {
+   "sha": "a475bfa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T02:15:33Z",
+   "msg": "La prueba de los documentos del portero vuelve a atrapar el piso viejo (#448)",
+   "pts": 7.3,
+   "nota": ""
+  },
+  {
+   "sha": "7f9b5e4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T01:24:48Z",
+   "msg": "Una tarjeta para compartir la campaña de una empresa (#447)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a499f06",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T01:13:50Z",
+   "msg": "El aviso de devolución dice solo lo que el portero confirma de ese sello (#446)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "3c3046c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T00:25:06Z",
+   "msg": "El paso de la cuenta avisa sin conexión sin invitar a tocar nada (#445)",
+   "pts": 8.71,
+   "nota": ""
+  },
+  {
+   "sha": "ab9ff1f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T00:14:37Z",
+   "msg": "Las pestañas de la vista previa de crear campaña se leen como pestañas (#444)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "fc04ba9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-10T00:03:37Z",
+   "msg": "Quien ya está anotada vuelve a entrar desde otro celular pasada la hora de cierre (#443)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9e00209",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T23:53:13Z",
+   "msg": "La sala no reabre campañas de cuentas con un pago de antes del corte (#442)",
+   "pts": 9.92,
+   "nota": ""
+  },
+  {
+   "sha": "c8e4d36",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T22:51:44Z",
+   "msg": "Las páginas de lectura llevan la entrada de empresas (#440)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "37f57eb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T22:44:26Z",
+   "msg": "El video de la portada ya no dice cuántos juegos hay y dura 39 segundos (#441)",
+   "pts": 6.32,
+   "nota": ""
+  },
+  {
+   "sha": "a5c3417",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T21:52:26Z",
+   "msg": "Deja escrito que el primer regalo y la renovación pueden caer cerca (#439)",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "b771242",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-09T21:16:36Z",
+   "msg": "Las notas dicen que el Protocolo 30 ya se leyó también en la red principal (#438)",
+   "pts": 4.32,
+   "nota": ""
+  },
   {
    "sha": "48df57d",
    "team": "Tinkazo",
