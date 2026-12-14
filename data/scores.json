@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-13T10:52:08+00:00",
+ "generado": "2026-12-14T02:56:54+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12176.54,
-   "per_capita": 12176.54,
-   "commits": 1846,
-   "pts_commits": 11847.54,
-   "dias_activos": 64,
+   "total": 12371.99,
+   "per_capita": 12371.99,
+   "commits": 1867,
+   "pts_commits": 12032.99,
+   "dias_activos": 66,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2718.48,
-   "per_capita": 2718.48,
-   "commits": 352,
-   "pts_commits": 2485.48,
-   "dias_activos": 43,
+   "total": 2731.41,
+   "per_capita": 2731.41,
+   "commits": 354,
+   "pts_commits": 2493.41,
+   "dias_activos": 44,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -341,7 +341,8 @@
    "2026-12-02": 10.0,
    "2026-12-03": 4.7,
    "2026-12-04": 3.32,
-   "2026-12-10": 28.38
+   "2026-12-10": 28.38,
+   "2026-12-13": 7.93
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -408,7 +409,9 @@
    "2026-12-07": 58.67,
    "2026-12-08": 144.11,
    "2026-12-09": 113.41,
-   "2026-12-10": 159.28
+   "2026-12-10": 159.28,
+   "2026-12-13": 159.06,
+   "2026-12-14": 26.39
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -571,7 +574,8 @@
    "2026-12-02": 1,
    "2026-12-03": 2,
    "2026-12-04": 1,
-   "2026-12-10": 3
+   "2026-12-10": 3,
+   "2026-12-13": 2
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -638,7 +642,9 @@
    "2026-12-07": 6,
    "2026-12-08": 16,
    "2026-12-09": 16,
-   "2026-12-10": 18
+   "2026-12-10": 18,
+   "2026-12-13": 18,
+   "2026-12-14": 3
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -750,6 +756,236 @@
   }
  },
  "commits": [
+  {
+   "sha": "f3f2be4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-14T00:58:33Z",
+   "msg": "La prueba del código de entrega no confunde el código con un pedazo de otro número (#501)",
+   "pts": 6.39,
+   "nota": ""
+  },
+  {
+   "sha": "9cb55f0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-14T00:44:54Z",
+   "msg": "Precios y términos dicen lo que de verdad se cobra (#498)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a04282a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-14T00:31:14Z",
+   "msg": "Activar la cuenta no repite el voto al recargar (#499)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5178496",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T23:56:14Z",
+   "msg": "Aplica el formato de rustfmt al contrato de sorteos (#479)",
+   "pts": 8.73,
+   "nota": ""
+  },
+  {
+   "sha": "9fc3dc9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T23:47:52Z",
+   "msg": "El hover y el destello se prenden ya corregidos (#466)",
+   "pts": 9.41,
+   "nota": ""
+  },
+  {
+   "sha": "ed678e6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T23:37:13Z",
+   "msg": "La llama que gana queda entera debajo del cartel en el celular (#459)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2931df6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T23:27:01Z",
+   "msg": "La ruleta gira una vez por premio (#495)",
+   "pts": 1.0,
+   "nota": "import masivo (56 archivos)"
+  },
+  {
+   "sha": "e03b289",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T23:08:51Z",
+   "msg": "La herramienta de quien organiza deja los métodos que los Safari viejos no traen (#493)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "4971b23",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T22:48:31Z",
+   "msg": "La música manda las mismas cabeceras de seguridad que los otros servicios (#491)",
+   "pts": 8.85,
+   "nota": ""
+  },
+  {
+   "sha": "5a26cb4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T22:40:16Z",
+   "msg": "El pie de las páginas muestra cinco enlaces y pliega el resto (#469)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e45aa41",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T22:32:10Z",
+   "msg": "La tarjeta elegida no se apaga en el pase y el temblor se calla solo (#457)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7c706fd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T22:22:17Z",
+   "msg": "Los dibujos del sorteo dicen para quién son (#456)",
+   "pts": 9.41,
+   "nota": ""
+  },
+  {
+   "sha": "429fe74",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T21:56:58Z",
+   "msg": "La sala cobra la inscripción del evento con premio en mano: 3 y 5 (#489)",
+   "pts": 7.27,
+   "nota": ""
+  },
+  {
+   "sha": "779f29e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T21:35:16Z",
+   "msg": "La venta por unidad a 0,50 queda prendida en el archivo del portero (#488)",
+   "pts": 8.31,
+   "nota": ""
+  },
+  {
+   "sha": "1b37f38",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T20:10:24Z",
+   "msg": "Cada juego se ve en movimiento antes de elegirlo en la espera (#465)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "58ef827",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T20:01:27Z",
+   "msg": "Campañas de personas: los detalles que quedaban abiertos (#481)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a802411",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T16:28:06Z",
+   "msg": "El amigo secreto no habla de premio en sus textos (#477)",
+   "pts": 7.82,
+   "nota": ""
+  },
+  {
+   "sha": "3df3039",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T16:04:00Z",
+   "msg": "El auditor de modos recorre el tope de Prueba con 32 y 33 personas (#461)",
+   "pts": 9.47,
+   "nota": ""
+  },
+  {
+   "sha": "8396973",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-13T15:45:20Z",
+   "msg": "chore(repo): remove design/logo-lab, which now lives in the brandpuls3 repository (#514)",
+   "pts": 1.0,
+   "nota": "import masivo (73 archivos)"
+  },
+  {
+   "sha": "21759df",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-13T15:35:16Z",
+   "msg": "docs(adr): bring ADR statuses, back-links and stale facts up to date (#507)",
+   "pts": 6.93,
+   "nota": ""
+  },
+  {
+   "sha": "b564fc9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T13:23:45Z",
+   "msg": "La comisión se anuncia solo cuando está configurada (#476)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "f951137",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-13T12:44:03Z",
+   "msg": "La cuenta al primer sorteo oficial: lo que falta antes de prenderla (#475)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ecbd7ec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-13T12:35:29Z",
+   "msg": "Las pruebas de sellar cortan la cuenta regresiva al terminar (#453)",
+   "pts": 8.79,
+   "nota": ""
+  },
   {
    "sha": "278e0e6",
    "team": "Puls3",
