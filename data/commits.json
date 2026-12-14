@@ -239313,5 +239313,75 @@
     "d": 0
    }
   ]
+ },
+ "5c12d7f40b68a57e0c2aee3f5a34a2b8abe325e4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-14T11:35:24Z",
+  "message": "La corona de la ruleta muestra la rueda entera con todas las medallas (#512)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel-camera-guard.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel-corona.test.ts",
+    "a": 339,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel-corona.ts",
+    "a": 137,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 88,
+    "d": 23
+   }
+  ]
+ },
+ "2e3576e4a5ea63a5b8c0cf6f9de9579f8d9f42a0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-14T03:08:27Z",
+  "message": "Los README dicen lo que hay hoy en producción y lo que viene (#511)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 55,
+    "d": 35
+   },
+   {
+    "f": "README.md",
+    "a": 63,
+    "d": 43
+   },
+   {
+    "f": "docs/capturas/readme/verificar-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/verificar.webp",
+    "a": 0,
+    "d": 0
+   }
+  ]
  }
 }

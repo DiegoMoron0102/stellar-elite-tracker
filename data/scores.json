@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-14T02:56:54+00:00",
+ "generado": "2026-12-14T23:55:58+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12371.99,
-   "per_capita": 12371.99,
-   "commits": 1867,
-   "pts_commits": 12032.99,
+   "total": 12390.61,
+   "per_capita": 12390.61,
+   "commits": 1869,
+   "pts_commits": 12051.61,
    "dias_activos": 66,
    "contribuidores": [
     "GuidoSV7",
@@ -411,7 +411,7 @@
    "2026-12-09": 113.41,
    "2026-12-10": 159.28,
    "2026-12-13": 159.06,
-   "2026-12-14": 26.39
+   "2026-12-14": 45.01
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -644,7 +644,7 @@
    "2026-12-09": 16,
    "2026-12-10": 18,
    "2026-12-13": 18,
-   "2026-12-14": 3
+   "2026-12-14": 5
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -756,6 +756,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "5c12d7f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-14T11:35:24Z",
+   "msg": "La corona de la ruleta muestra la rueda entera con todas las medallas (#512)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2e3576e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-14T03:08:27Z",
+   "msg": "Los README dicen lo que hay hoy en producción y lo que viene (#511)",
+   "pts": 8.62,
+   "nota": ""
+  },
   {
    "sha": "f3f2be4",
    "team": "Tinkazo",
