@@ -239383,5 +239383,45 @@
     "d": 0
    }
   ]
+ },
+ "10b1917a26c08aa311fd8203bf2dba6359b3278f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "muimui69",
+  "date": "2026-12-15T03:50:22Z",
+  "message": "Un guion mide con cuánto margen entró de verdad cada sello (#496)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/metricas/README.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/margen-sellos.mjs",
+    "a": 213,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/margen-sellos.test.mjs",
+    "a": 263,
+    "d": 0
+   },
+   {
+    "f": "scripts/margen-sellos.mjs",
+    "a": 157,
+    "d": 0
+   },
+   {
+    "f": "scripts/margen-sellos.test.mjs",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "scripts/metricas-cadena.mjs",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }

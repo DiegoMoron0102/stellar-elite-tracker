@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-14T23:55:58+00:00",
+ "generado": "2026-12-15T17:47:28+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12390.61,
-   "per_capita": 12390.61,
-   "commits": 1869,
-   "pts_commits": 12051.61,
-   "dias_activos": 66,
+   "total": 12405.61,
+   "per_capita": 12405.61,
+   "commits": 1870,
+   "pts_commits": 12061.61,
+   "dias_activos": 67,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -411,7 +411,8 @@
    "2026-12-09": 113.41,
    "2026-12-10": 159.28,
    "2026-12-13": 159.06,
-   "2026-12-14": 45.01
+   "2026-12-14": 45.01,
+   "2026-12-15": 10.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -644,7 +645,8 @@
    "2026-12-09": 16,
    "2026-12-10": 18,
    "2026-12-13": 18,
-   "2026-12-14": 5
+   "2026-12-14": 5,
+   "2026-12-15": 1
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -756,6 +758,16 @@
   }
  },
  "commits": [
+  {
+   "sha": "10b1917",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "muimui69",
+   "date": "2026-12-15T03:50:22Z",
+   "msg": "Un guion mide con cuánto margen entró de verdad cada sello (#496)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "5c12d7f",
    "team": "Tinkazo",
