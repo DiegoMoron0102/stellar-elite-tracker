@@ -239423,5 +239423,30 @@
     "d": 1
    }
   ]
+ },
+ "329659276fe4a0c955f60570596f97b061a9f5b1": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-15T19:43:00Z",
+  "message": "chore(sdk-ts): release 0.2.2 (#456) (#517)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/package-lock.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/package.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }
