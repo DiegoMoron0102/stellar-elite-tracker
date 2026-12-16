@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-16T08:16:37+00:00",
+ "generado": "2026-12-16T20:36:53+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12405.61,
-   "per_capita": 12405.61,
-   "commits": 1870,
-   "pts_commits": 12061.61,
-   "dias_activos": 67,
+   "total": 12582.71,
+   "per_capita": 12582.71,
+   "commits": 1890,
+   "pts_commits": 12233.71,
+   "dias_activos": 68,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -65,11 +65,11 @@
   },
   {
    "name": "TilcAI",
-   "total": 1261.68,
-   "per_capita": 420.56,
-   "commits": 184,
-   "pts_commits": 1149.68,
-   "dias_activos": 20,
+   "total": 1276.68,
+   "per_capita": 425.56,
+   "commits": 185,
+   "pts_commits": 1159.68,
+   "dias_activos": 21,
    "contribuidores": [
     "JHAMILCALI",
     "OmarQV",
@@ -413,7 +413,8 @@
    "2026-12-10": 159.28,
    "2026-12-13": 159.06,
    "2026-12-14": 45.01,
-   "2026-12-15": 10.0
+   "2026-12-15": 10.0,
+   "2026-12-16": 172.09999999999997
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -508,7 +509,8 @@
    "2026-11-07": 16.94,
    "2026-11-08": 17.85,
    "2026-11-10": 5.58,
-   "2026-11-20": 23.66
+   "2026-11-20": 23.66,
+   "2026-12-16": 10.0
   },
   "GatoPago": {
    "2026-09-10": 1.0,
@@ -648,7 +650,8 @@
    "2026-12-10": 18,
    "2026-12-13": 18,
    "2026-12-14": 5,
-   "2026-12-15": 1
+   "2026-12-15": 1,
+   "2026-12-16": 20
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -743,7 +746,8 @@
    "2026-11-07": 2,
    "2026-11-08": 2,
    "2026-11-10": 1,
-   "2026-11-20": 4
+   "2026-11-20": 4,
+   "2026-12-16": 1
   },
   "GatoPago": {
    "2026-09-10": 1,
@@ -760,6 +764,216 @@
   }
  },
  "commits": [
+  {
+   "sha": "cebc379",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T20:01:41Z",
+   "msg": "El desplegador de la llave en la red principal, escrito en el código (#548)",
+   "pts": 9.54,
+   "nota": ""
+  },
+  {
+   "sha": "e09a91a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T19:42:06Z",
+   "msg": "Si un archivo no baja, la página lo dice y nunca se ve cruda (#547)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8d5d561",
+   "team": "TilcAI",
+   "repo": "TilcAI/tilcai-web",
+   "author": "JHAMILCALI",
+   "date": "2026-12-16T19:07:40Z",
+   "msg": "Feat/roller mascots (#32)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "41e194a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T19:04:34Z",
+   "msg": "Sellar con la llave del aparato, todavía apagada (#546)",
+   "pts": 1.0,
+   "nota": "import masivo (300 archivos)"
+  },
+  {
+   "sha": "adea7e9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T18:49:06Z",
+   "msg": "La lista cuida a cada persona antes de sellar (#545)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7cb19fa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T18:31:48Z",
+   "msg": "Los avisos de error no se pierden y el código se ve en todos lados (#544)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d8677b4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T17:35:53Z",
+   "msg": "Los errores de la gente nos llegan solos, con su código y sin sus datos (#543)",
+   "pts": 1.0,
+   "nota": "import masivo (90 archivos)"
+  },
+  {
+   "sha": "b10b4e8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T16:30:21Z",
+   "msg": "Hecho con Stellar va también donde se explica por qué confiar (#541)",
+   "pts": 6.86,
+   "nota": ""
+  },
+  {
+   "sha": "ba85842",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T16:08:41Z",
+   "msg": "En la sala el nombre entra entero y cerrar la pestaña no pierde a nadie (#540)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8c2674a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-16T16:01:50Z",
+   "msg": "La carrera y la ruleta se visten de Navidad según la ronda (#517)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d06303f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T15:50:41Z",
+   "msg": "El show sale siempre, aunque el servicio de comisiones no conteste (#524)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "572f517",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T15:12:46Z",
+   "msg": "En una campaña, los códigos se ven de a uno y quitar a alguien tiene vuelta (#539)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6301fec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T15:02:52Z",
+   "msg": "Nadie que ganó desaparece, y la hora del aparato no frena el sorteo (#538)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2cef537",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T13:21:50Z",
+   "msg": "El marco de las capturas de la portada mide lo mismo que ellas (#537)",
+   "pts": 7.73,
+   "nota": ""
+  },
+  {
+   "sha": "7b89d9e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T13:11:04Z",
+   "msg": "El buscador encuentra a cada persona con las palabras que escriba (#536)",
+   "pts": 9.55,
+   "nota": ""
+  },
+  {
+   "sha": "e425f6c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T12:23:08Z",
+   "msg": "La cuenta se prepara al sellar el primer sorteo oficial (#526)",
+   "pts": 8.27,
+   "nota": ""
+  },
+  {
+   "sha": "e246b85",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T11:57:20Z",
+   "msg": "El navegador solo corre lo que el sitio declara (#534)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "f5d8fbc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T11:46:17Z",
+   "msg": "Los textos y los documentos dicen lo que hay hoy (#533)",
+   "pts": 8.7,
+   "nota": ""
+  },
+  {
+   "sha": "7ebef26",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T11:37:34Z",
+   "msg": "La pregunta ¿Confiaste en el resultado? se prende (#366)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "f4b08b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T11:07:35Z",
+   "msg": "Mandar un premio con la cuenta de Google vuelve a salir, y cuesta lo mismo que en una campaña (#523)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "bc95486",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-16T09:01:53Z",
+   "msg": "La sala reintenta si la conexión no llega a abrirse (#514)",
+   "pts": 9.45,
+   "nota": ""
+  },
   {
    "sha": "3296592",
    "team": "Puls3",
