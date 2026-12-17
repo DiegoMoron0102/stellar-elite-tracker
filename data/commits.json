@@ -244458,5 +244458,110 @@
     "d": 15
    }
   ]
+ },
+ "24e201da0d6144fe58ec78cbe986e381f1c62b24": {
+  "team": "TilcAI",
+  "repo": "TilcAI/tilcai-web",
+  "author": "JHAMILCALI",
+  "date": "2026-12-17T13:49:20Z",
+  "message": "Feat/roller mascots (#33)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "AGENT_HISTORY.md",
+    "a": 187,
+    "d": 0
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/link-analytics.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/links.md",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "docs/roller-80x200.md",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "roller/tilcai-roller-100x200cm.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "scripts/export-roller-pdf.mjs",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/app/[lang]/links/links.module.css",
+    "a": 417,
+    "d": 47
+   },
+   {
+    "f": "src/app/[lang]/links/page.tsx",
+    "a": 13,
+    "d": 6
+   },
+   {
+    "f": "src/app/[lang]/roller/page.tsx",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/components/links/LinksBackdrop.tsx",
+    "a": 470,
+    "d": 0
+   },
+   {
+    "f": "src/components/links/LinksQrTrigger.tsx",
+    "a": 192,
+    "d": 0
+   },
+   {
+    "f": "src/components/roller/GlassScene.ts",
+    "a": 36,
+    "d": 106
+   },
+   {
+    "f": "src/components/roller/Roller.module.css",
+    "a": 29,
+    "d": 29
+   },
+   {
+    "f": "src/components/roller/RollerPoster.tsx",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/components/roller/rollerTheme.ts",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "src/lib/links/registry.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/lib/roller/copy.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/lib/site.ts",
+    "a": 2,
+    "d": 0
+   }
+  ]
  }
 }

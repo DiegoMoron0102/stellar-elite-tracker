@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:06:05+00:00",
+ "generado": "2026-12-17T21:37:59+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -65,11 +65,11 @@
   },
   {
    "name": "TilcAI",
-   "total": 1276.68,
-   "per_capita": 425.56,
-   "commits": 185,
-   "pts_commits": 1159.68,
-   "dias_activos": 21,
+   "total": 1291.68,
+   "per_capita": 430.56,
+   "commits": 186,
+   "pts_commits": 1169.68,
+   "dias_activos": 22,
    "contribuidores": [
     "JHAMILCALI",
     "OmarQV",
@@ -511,7 +511,8 @@
    "2026-11-08": 17.85,
    "2026-11-10": 5.58,
    "2026-11-20": 23.66,
-   "2026-12-16": 10.0
+   "2026-12-16": 10.0,
+   "2026-12-17": 10.0
   },
   "GatoPago": {
    "2026-09-10": 1.0,
@@ -749,7 +750,8 @@
    "2026-11-08": 2,
    "2026-11-10": 1,
    "2026-11-20": 4,
-   "2026-12-16": 1
+   "2026-12-16": 1,
+   "2026-12-17": 1
   },
   "GatoPago": {
    "2026-09-10": 1,
@@ -766,6 +768,16 @@
   }
  },
  "commits": [
+  {
+   "sha": "24e201d",
+   "team": "TilcAI",
+   "repo": "TilcAI/tilcai-web",
+   "author": "JHAMILCALI",
+   "date": "2026-12-17T13:49:20Z",
+   "msg": "Feat/roller mascots (#33)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "f25b5a1",
    "team": "Tinkazo",
