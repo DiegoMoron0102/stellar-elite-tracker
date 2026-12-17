@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-16T20:36:53+00:00",
+ "generado": "2026-12-17T03:56:32+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12582.71,
-   "per_capita": 12582.71,
-   "commits": 1890,
-   "pts_commits": 12233.71,
-   "dias_activos": 68,
+   "total": 12618.71,
+   "per_capita": 12618.71,
+   "commits": 1894,
+   "pts_commits": 12264.71,
+   "dias_activos": 69,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -414,7 +414,8 @@
    "2026-12-13": 159.06,
    "2026-12-14": 45.01,
    "2026-12-15": 10.0,
-   "2026-12-16": 172.09999999999997
+   "2026-12-16": 193.09999999999997,
+   "2026-12-17": 10.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -651,7 +652,8 @@
    "2026-12-13": 18,
    "2026-12-14": 5,
    "2026-12-15": 1,
-   "2026-12-16": 20
+   "2026-12-16": 23,
+   "2026-12-17": 1
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -764,6 +766,46 @@
   }
  },
  "commits": [
+  {
+   "sha": "f25b5a1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-17T00:14:17Z",
+   "msg": "Sumar sorteos: una hoja con todas las formas de conseguir sorteos oficiales (#555)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "00b6457",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T23:30:55Z",
+   "msg": "La llave del aparato, prendida en el sitio (#551)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ab5690d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T22:28:42Z",
+   "msg": "En los juegos va el nombre y el primer apellido, y quien gana, completo (#553)",
+   "pts": 1.0,
+   "nota": "import masivo (77 archivos)"
+  },
+  {
+   "sha": "e83c0b4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-16T20:55:40Z",
+   "msg": "Los sorteos gratis de cada mes, también con la llave del aparato (#550)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "cebc379",
    "team": "Tinkazo",
