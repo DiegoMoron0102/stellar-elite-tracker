@@ -244563,5 +244563,480 @@
     "d": 0
    }
   ]
+ },
+ "cd48acd1da8b45737fcc6b301dfdd16f9a9a23cd": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T11:45:12Z",
+  "message": "GitHub profesional: revisión de cada pedido, tipos de issue y seguridad (#568)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/ISSUE_TEMPLATE/config.yml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": ".github/ISSUE_TEMPLATE/falla.yml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": ".github/ISSUE_TEMPLATE/mejora.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": ".github/ISSUE_TEMPLATE/trabajo.yml",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": ".github/labeler.yml",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/dependencias.yml",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/pedido.yml",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "CODE_OF_CONDUCT.md",
+    "a": 77,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "SECURITY.md",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "docs/git/workflow.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/flujos-del-pedido.test.mjs",
+    "a": 304,
+    "d": 0
+   },
+   {
+    "f": "scripts/revisar-pedido.mjs",
+    "a": 250,
+    "d": 0
+   },
+   {
+    "f": "scripts/revisar-pedido.test.mjs",
+    "a": 306,
+    "d": 0
+   },
+   {
+    "f": "src/gobierno-repo.test.ts",
+    "a": 93,
+    "d": 4
+   }
+  ]
+ },
+ "41aa25904a42e567371100a3f452ade3f3fcaf67": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T11:12:18Z",
+  "message": "La carrera de Navidad suma su árbol, las luces de la tribuna y la nieve (#567)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/temporadas.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/escritura-exclusiones.json",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad-2d.ts",
+    "a": 175,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad-3d.ts",
+    "a": 257,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad.test.ts",
+    "a": 333,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad.ts",
+    "a": 162,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera.ts",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "16c1ab71c11a0b9169df4e8ac3d0926360590694": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T10:07:45Z",
+  "message": "La llave del aparato se ofrece aunque se toque Sellar apenas se entra (#565)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/sin-prueba-de-llave.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/llave/activada.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/llave/camino.test.ts",
+    "a": 80,
+    "d": 1
+   },
+   {
+    "f": "src/llave/camino.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/llave/carga.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/llave/carga.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/llave/dispositivo.ts",
+    "a": 34,
+    "d": 8
+   },
+   {
+    "f": "src/llave/en-el-build.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/llave/espera.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/ui/freeze-llave.test.ts",
+    "a": 216,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 117,
+    "d": 5
+   },
+   {
+    "f": "src/ui/llave-puerta.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 233,
+    "d": 20
+   },
+   {
+    "f": "src/ui/llave-temprana.test.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-temprana.ts",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-toque-rapido.test.ts",
+    "a": 582,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 6,
+    "d": 0
+   }
+  ]
+ },
+ "bad9d6d23f61343003b71e961152d3aa3dc7461c": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T08:01:55Z",
+  "message": "El portero reconoce las cuentas de antes y la sesión dura 30 días (#564)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/legal.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 54,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/portero-falso.mjs",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/llave/aislamiento.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/llave/carga.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/llave/cerrar-sesion.test.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/llave/contrato-portero.test.ts",
+    "a": 56,
+    "d": 5
+   },
+   {
+    "f": "src/llave/contrato-portero.ts",
+    "a": 76,
+    "d": 13
+   },
+   {
+    "f": "src/llave/portero-llave.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/llave/portero-llave.ts",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "src/llave/sesion.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/terminos-llave.test.ts",
+    "a": 10,
+    "d": 7
+   },
+   {
+    "f": "src/ui/salir-de-la-llave.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "terminos.html",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/probar-llave.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/admin.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 65,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/crear.test.ts",
+    "a": 82,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/llave/crear.ts",
+    "a": 34,
+    "d": 18
+   },
+   {
+    "f": "workers/patrocinio/src/llave/cuentas-de-antes.test.ts",
+    "a": 482,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/estado-llave.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/personas.test.ts",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/llave/personas.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/relleno-libro.ts",
+    "a": 142,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-identidad.test.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-identidad.ts",
+    "a": 75,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-unir.ts",
+    "a": 103,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sesion.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sesion.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/llave/tablas-llave.test.ts",
+    "a": 17,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/llave/tablas-llave.ts",
+    "a": 19,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/topes-llave.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/topes-llave.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/uniones-a-mano.ts",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/uniones.ts",
+    "a": 179,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pollar.ts",
+    "a": 21,
+    "d": 3
+   }
+  ]
+ },
+ "9d8660af929f5bdfe6533c3bcef7a920bdaaca8a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T07:16:11Z",
+  "message": "Subir vite a 8.3.7 y cerrar los avisos de seguridad de las herramientas (#563)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "package.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 182,
+    "d": 130
+   },
+   {
+    "f": "pnpm-workspace.yaml",
+    "a": 2,
+    "d": 0
+   }
+  ]
  }
 }
