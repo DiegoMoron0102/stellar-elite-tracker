@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-18T11:46:49+00:00",
+ "generado": "2026-12-18T17:07:29+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12667.52,
-   "per_capita": 12667.52,
-   "commits": 1899,
-   "pts_commits": 12308.52,
+   "total": 12687.88,
+   "per_capita": 12687.88,
+   "commits": 1903,
+   "pts_commits": 12328.88,
    "dias_activos": 70,
    "contribuidores": [
     "GuidoSV7",
@@ -416,7 +416,7 @@
    "2026-12-15": 10.0,
    "2026-12-16": 193.09999999999997,
    "2026-12-17": 10.0,
-   "2026-12-18": 43.81
+   "2026-12-18": 64.17
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -656,7 +656,7 @@
    "2026-12-15": 1,
    "2026-12-16": 23,
    "2026-12-17": 1,
-   "2026-12-18": 5
+   "2026-12-18": 9
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -770,6 +770,46 @@
   }
  },
  "commits": [
+  {
+   "sha": "f188601",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T16:43:22Z",
+   "msg": "La guía de UX suma que cada acción la logra cualquiera (#594)",
+   "pts": 3.0,
+   "nota": ""
+  },
+  {
+   "sha": "8c9a36f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T16:25:55Z",
+   "msg": "La guía de UX dice que el momento del sorteo no se interrumpe (#592)",
+   "pts": 6.36,
+   "nota": ""
+  },
+  {
+   "sha": "5f076fb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T16:04:01Z",
+   "msg": "La ficha del sorteo: una sola pantalla y una sola tecla (#579)",
+   "pts": 1.0,
+   "nota": "import masivo (247 archivos)"
+  },
+  {
+   "sha": "7436e64",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T11:56:50Z",
+   "msg": "El cupón y la compra se acreditan a la persona de la llave (#569)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "cd48acd",
    "team": "Tinkazo",

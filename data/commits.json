@@ -245038,5 +245038,1515 @@
     "d": 0
    }
   ]
+ },
+ "f1886010a5e9de58d0539404ec94c02f1ee0bf61": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T16:43:22Z",
+  "message": "La guía de UX suma que cada acción la logra cualquiera (#594)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "8c9a36f3ac6b4c8113f512fb23799862d07fc1b5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T16:25:55Z",
+  "message": "La guía de UX dice que el momento del sorteo no se interrumpe (#592)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 40,
+    "d": 0
+   }
+  ]
+ },
+ "5f076fb4745a3cbb60b148e8a0f9187c68899a18": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T16:04:01Z",
+  "message": "La ficha del sorteo: una sola pantalla y una sola tecla (#579)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "c.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "confirmar.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "costos.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "crear-campana.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/epics.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/evento.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/legal.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/marca.md",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 80,
+    "d": 31
+   },
+   {
+    "f": "equipos.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "evento.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "historia.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 229,
+    "d": 212
+   },
+   {
+    "f": "juegos.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "lista.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "marca.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "participar.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "precios.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-detalles.mjs",
+    "a": 18,
+    "d": 58
+   },
+   {
+    "f": "scripts/audit-espectador.mjs",
+    "a": 3,
+    "d": 9
+   },
+   {
+    "f": "scripts/audit-espera.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-flujo.mjs",
+    "a": 23,
+    "d": 44
+   },
+   {
+    "f": "scripts/audit-modos.mjs",
+    "a": 9,
+    "d": 71
+   },
+   {
+    "f": "scripts/audit-palabras-a-la-vista.mjs",
+    "a": 192,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-primer-sorteo.mjs",
+    "a": 13,
+    "d": 16
+   },
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 14,
+    "d": 18
+   },
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/flujo-lugares.mjs",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "scripts/lib/flujo-lugares.test.mjs",
+    "a": 19,
+    "d": 20
+   },
+   {
+    "f": "scripts/lib/linea-sellar.mjs",
+    "a": 0,
+    "d": 30
+   },
+   {
+    "f": "scripts/lib/modos/tope.mjs",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/modos/tope.test.mjs",
+    "a": 3,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/palabras-a-la-vista.mjs",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/palabras-a-la-vista.test.mjs",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/palabras-prohibidas.json",
+    "a": 0,
+    "d": 7
+   },
+   {
+    "f": "scripts/lib/textos-de-la-tecla.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/textos-de-la-tecla.test.mjs",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vigia-de-carga.test.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/medir-texto.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/probar-stand.mjs",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "seguridad.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "sorteo-para-meetup.html",
+    "a": 16,
+    "d": 17
+   },
+   {
+    "f": "sorteo-verificable.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-sin-pago.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/auditor-detalles.test.ts",
+    "a": 5,
+    "d": 11
+   },
+   {
+    "f": "src/auditor-interfaz.test.ts",
+    "a": 0,
+    "d": 63
+   },
+   {
+    "f": "src/campana/campana-sala-css.test.ts",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "src/campana/campana-sala.css",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "src/campana/campana.css",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear.css",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 21,
+    "d": 4
+   },
+   {
+    "f": "src/campana/direccion-del-panel.test.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "src/campana/direccion-del-panel.ts",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "src/campana/regla-de-hoy-textos.base.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/campana/textos-crear.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/entrada-en-pagina.test.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/entrada-en-pagina.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/equipos.css",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/equipos/textos.ts",
+    "a": 16,
+    "d": 14
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 758,
+    "d": 0
+   },
+   {
+    "f": "src/herramienta-carga.test.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/herramienta-carga.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "src/herramienta-estilos.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/herramienta.css",
+    "a": 175,
+    "d": 0
+   },
+   {
+    "f": "src/herramienta.test.ts",
+    "a": 93,
+    "d": 0
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "src/i18n.test.ts",
+    "a": 31,
+    "d": 27
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 297,
+    "d": 335
+   },
+   {
+    "f": "src/iconos.css",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/llave/espera.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/llave/espera.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/logo-textos.test.ts",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "src/main.ts",
+    "a": 19,
+    "d": 5
+   },
+   {
+    "f": "src/modos/amigo.test.ts",
+    "a": 6,
+    "d": 13
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/participaciones.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/portada-para-quien.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/portada-puertas.test.ts",
+    "a": 5,
+    "d": 8
+   },
+   {
+    "f": "src/sala/organizador.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/sala/organizador.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/cupo-oficial.ts",
+    "a": 29,
+    "d": 4
+   },
+   {
+    "f": "src/styles.css",
+    "a": 51,
+    "d": 223
+   },
+   {
+    "f": "src/ui/amigo-estilos.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/anchor.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/anchor.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ui/audit-modos-sala.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/aviso-teclas.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/aviso-teclas.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/boton-de-sellar.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/columnas.test.ts",
+    "a": 95,
+    "d": 0
+   },
+   {
+    "f": "src/ui/columnas.ts",
+    "a": 93,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compra-con-boton.test.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/ui/compra-demo.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compra-demo.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuadro-nombres.test.ts",
+    "a": 28,
+    "d": 45
+   },
+   {
+    "f": "src/ui/cuenta-grande.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-bienvenida.test.ts",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-sellada.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuidado-lista-cuadro.test.ts",
+    "a": 38,
+    "d": 34
+   },
+   {
+    "f": "src/ui/cuidado-lista.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cupo-marca-vencida.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.test.ts",
+    "a": 120,
+    "d": 61
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.ts",
+    "a": 94,
+    "d": 40
+   },
+   {
+    "f": "src/ui/cupon-enlace-entorno.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cupon-enlace.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-amigo.test.ts",
+    "a": 30,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw-grande-guardado.test.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/ui/draw-pasar-oficial.test.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw-portero-callado.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-repartida.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/draw-servicio.test.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw-sin-esperar.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw-ya-grabado.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 35,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 81,
+    "d": 24
+   },
+   {
+    "f": "src/ui/ensayo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 74,
+    "d": 75
+   },
+   {
+    "f": "src/ui/equipos-sala.ts",
+    "a": 68,
+    "d": 45
+   },
+   {
+    "f": "src/ui/espectador-enlace.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador.test.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espera-estilos.test.ts",
+    "a": 0,
+    "d": 6
+   },
+   {
+    "f": "src/ui/espera-panel.test.ts",
+    "a": 18,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espera.test.ts",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 38,
+    "d": 16
+   },
+   {
+    "f": "src/ui/estilos-lugares.test.ts",
+    "a": 0,
+    "d": 6
+   },
+   {
+    "f": "src/ui/ficha-enlaces.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ficha-estado-visible.test.ts",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ficha-toques.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 387,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ficha.ts",
+    "a": 173,
+    "d": 0
+   },
+   {
+    "f": "src/ui/foco-a-la-vista.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-espera-sin-reloj.test.ts",
+    "a": 26,
+    "d": 20
+   },
+   {
+    "f": "src/ui/freeze-hora-del-aparato.test.ts",
+    "a": 11,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze-llave.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/freeze-otra-red.test.ts",
+    "a": 4,
+    "d": 20
+   },
+   {
+    "f": "src/ui/freeze-pasar-oficial.test.ts",
+    "a": 14,
+    "d": 8
+   },
+   {
+    "f": "src/ui/freeze-proteger.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-sin-sorteos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 113,
+    "d": 63
+   },
+   {
+    "f": "src/ui/ganadores-orden.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ganadores.test.ts",
+    "a": 89,
+    "d": 33
+   },
+   {
+    "f": "src/ui/ganadores.ts",
+    "a": 73,
+    "d": 15
+   },
+   {
+    "f": "src/ui/history-vacio-oficial.test.ts",
+    "a": 3,
+    "d": 5
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/ui/hoja-poca-altura.test.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "src/ui/hoja.css",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/i18n.test.ts",
+    "a": 15,
+    "d": 27
+   },
+   {
+    "f": "src/ui/index-textos.test.ts",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "src/ui/lista-de-equipos.test.ts",
+    "a": 21,
+    "d": 29
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 39,
+    "d": 2
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/ui/llave-toque-rapido.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/logo-ui-opciones.test.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/ui/logo-ui.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/luma-ayuda.test.ts",
+    "a": 19,
+    "d": 13
+   },
+   {
+    "f": "src/ui/luma-ayuda.ts",
+    "a": 17,
+    "d": 1
+   },
+   {
+    "f": "src/ui/luma-dos-toques.test.ts",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "src/ui/modo-info.test.ts",
+    "a": 0,
+    "d": 310
+   },
+   {
+    "f": "src/ui/nombres-de-una-palabra.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/numero-tarda.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/numero-tarda.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/onboarding.ts",
+    "a": 0,
+    "d": 74
+   },
+   {
+    "f": "src/ui/orden-de-turnos.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/otro-nombre.test.ts",
+    "a": 11,
+    "d": 10
+   },
+   {
+    "f": "src/ui/pantalla-de-a-uno.test.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-qr-campana.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pantalla-qr-lado.test.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-stand.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 82,
+    "d": 43
+   },
+   {
+    "f": "src/ui/participaciones.test.ts",
+    "a": 32,
+    "d": 30
+   },
+   {
+    "f": "src/ui/participants-ganadores.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/participants.ts",
+    "a": 70,
+    "d": 40
+   },
+   {
+    "f": "src/ui/pasos.test.ts",
+    "a": 21,
+    "d": 22
+   },
+   {
+    "f": "src/ui/pasos.ts",
+    "a": 12,
+    "d": 5
+   },
+   {
+    "f": "src/ui/plan.test.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/ui/plegable.test.ts",
+    "a": 65,
+    "d": 72
+   },
+   {
+    "f": "src/ui/plegable.ts",
+    "a": 46,
+    "d": 35
+   },
+   {
+    "f": "src/ui/portada-terminos.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premio-plata.test.ts",
+    "a": 60,
+    "d": 28
+   },
+   {
+    "f": "src/ui/premio-plata.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/premio-publico.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premio-publico.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premios-campos.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premios-lugares-borrador.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premios.ts",
+    "a": 95,
+    "d": 9
+   },
+   {
+    "f": "src/ui/puerta-otro-modo.test.ts",
+    "a": 136,
+    "d": 45
+   },
+   {
+    "f": "src/ui/rec-leyenda.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/recomendar.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red-tecla-vuelve.test.ts",
+    "a": 133,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/ui/resultado-ganadores.test.ts",
+    "a": 17,
+    "d": 7
+   },
+   {
+    "f": "src/ui/resultado-ganadores.ts",
+    "a": 9,
+    "d": 7
+   },
+   {
+    "f": "src/ui/resultado-recorte.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/retomar-modo.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sala-cuenta.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sala-sellada-boton.test.ts",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sala.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/selector-de-juego.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sello-enseguida.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sello-tarde-aviso.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/siguiente-premio.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 23,
+    "d": 10
+   },
+   {
+    "f": "src/ui/sin-sello-textos.test.ts",
+    "a": 14,
+    "d": 6
+   },
+   {
+    "f": "src/ui/sin-sello-textos.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sin-sorteos-regalo.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sin-sorteos-ventana.test.ts",
+    "a": 31,
+    "d": 4
+   },
+   {
+    "f": "src/ui/sin-sorteos.ts",
+    "a": 34,
+    "d": 12
+   },
+   {
+    "f": "src/ui/stand-ganadores.test.ts",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "src/ui/stand-salen.test.ts",
+    "a": 14,
+    "d": 14
+   },
+   {
+    "f": "src/ui/stand.ts",
+    "a": 0,
+    "d": 6
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.test.ts",
+    "a": 182,
+    "d": 0
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.ts",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "src/ui/textos-de-siempre.test.ts",
+    "a": 14,
+    "d": 3
+   },
+   {
+    "f": "src/ui/textos-tecla.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos-amigo-privacidad.test.ts",
+    "a": 97,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos-pliegue.test.ts",
+    "a": 0,
+    "d": 82
+   },
+   {
+    "f": "src/ui/turnos-selector.test.ts",
+    "a": 89,
+    "d": 137
+   },
+   {
+    "f": "src/ui/turnos.test.ts",
+    "a": 48,
+    "d": 103
+   },
+   {
+    "f": "src/ui/turnos.ts",
+    "a": 114,
+    "d": 140
+   },
+   {
+    "f": "src/ui/tutorial-foco.test.ts",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "src/ui/tutorial.ts",
+    "a": 17,
+    "d": 7
+   },
+   {
+    "f": "src/ui/ventana-entrar-css.test.ts",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "src/ui/ver-sello.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ver-sello.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 84,
+    "d": 77
+   },
+   {
+    "f": "src/ui/ya-entraste-visible.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ya-entraste-visible.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/vigia-de-carga.js",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "vercel.json",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "verificar.html",
+    "a": 0,
+    "d": 1
+   }
+  ]
+ },
+ "7436e6434e3f2e892430e6b96e5fa95b7a20d6b9": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T11:56:50Z",
+  "message": "El cupón y la compra se acreditan a la persona de la llave (#569)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/portero-falso.mjs",
+    "a": 49,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/llave/aislamiento.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/llave/comprado.test.ts",
+    "a": 176,
+    "d": 0
+   },
+   {
+    "f": "src/llave/comprado.ts",
+    "a": 90,
+    "d": 0
+   },
+   {
+    "f": "src/llave/contrato-portero.test.ts",
+    "a": 25,
+    "d": 4
+   },
+   {
+    "f": "src/llave/contrato-portero.ts",
+    "a": 131,
+    "d": 5
+   },
+   {
+    "f": "src/llave/en-el-build.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/llave/modulo.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 42,
+    "d": 1
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/llave/portero-llave.ts",
+    "a": 29,
+    "d": 2
+   },
+   {
+    "f": "src/llave/sin-resolver.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/textos-con-cupon.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/account-sumar.test.ts",
+    "a": 87,
+    "d": 2
+   },
+   {
+    "f": "src/ui/account.ts",
+    "a": 93,
+    "d": 8
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-sumar.test.ts",
+    "a": 90,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 52,
+    "d": 12
+   },
+   {
+    "f": "src/ui/hoja.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-comprado.test.ts",
+    "a": 304,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-comprado.ts",
+    "a": 242,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 69,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 48,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 26,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.test.ts",
+    "a": 780,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.ts",
+    "a": 282,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.test.ts",
+    "a": 58,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.ts",
+    "a": 47,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/llave/mismo-correo.ts",
+    "a": 125,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/renta.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-identidad.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/tablas-llave.test.ts",
+    "a": 18,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/llave/tablas-llave.ts",
+    "a": 23,
+    "d": 9
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 94,
+    "d": 10
+   }
+  ]
  }
 }
