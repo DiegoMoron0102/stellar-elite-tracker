@@ -246548,5 +246548,485 @@
     "d": 10
    }
   ]
+ },
+ "6d9a405cdee89bdf0a7352ca567b66f94972e6de": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T19:56:10Z",
+  "message": "El portero avisa la bolsa cuando unir puede salir (#599)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado-objeto.test.ts",
+    "a": 145,
+    "d": 0
+   }
+  ]
+ },
+ "85cedcc316dc3baa52330e5f492ba113ef79ecf1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T19:47:00Z",
+  "message": "La prueba del cupón con la llave ya no falla de a ratos (#601)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 53,
+    "d": 9
+   }
+  ]
+ },
+ "e17d734fc39e0ad8ba02466502358434bd1e59a5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T19:24:47Z",
+  "message": "El anuncio de un premio en dólares no muestra cómo cobrar (#600)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-festejo.test.ts",
+    "a": 18,
+    "d": 6
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-reintento.test.ts",
+    "a": 115,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-repintado.test.ts",
+    "a": 114,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares.test.ts",
+    "a": 61,
+    "d": 5
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 18,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular.ts",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "src/campana/ganaste-dolares.test.ts",
+    "a": 144,
+    "d": 12
+   },
+   {
+    "f": "src/campana/ganaste-dolares.ts",
+    "a": 73,
+    "d": 3
+   },
+   {
+    "f": "src/campana/previa.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "37bfbf268626aaa997e4cfa9ed9fd8972e004608": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T18:50:01Z",
+  "message": "Anotar un equipo no pide entrar con Google ni una cuenta de Stellar (#597)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/prd.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "equipos.html",
+    "a": 14,
+    "d": 4
+   },
+   {
+    "f": "src/equipos-registro.ts",
+    "a": 23,
+    "d": 2
+   },
+   {
+    "f": "src/equipos/celular.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/enlace.ts",
+    "a": 33,
+    "d": 1
+   },
+   {
+    "f": "src/equipos/equipos.test.ts",
+    "a": 29,
+    "d": 2
+   },
+   {
+    "f": "src/equipos/estado.ts",
+    "a": 13,
+    "d": 6
+   },
+   {
+    "f": "src/equipos/modelo.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/registro.test.ts",
+    "a": 820,
+    "d": 14
+   },
+   {
+    "f": "src/equipos/registro.ts",
+    "a": 533,
+    "d": 32
+   },
+   {
+    "f": "src/equipos/textos.ts",
+    "a": 36,
+    "d": 2
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-heredadas.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.base.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/sala/equipos-sin-cuenta.test.ts",
+    "a": 257,
+    "d": 0
+   },
+   {
+    "f": "src/sala/equipos.ts",
+    "a": 27,
+    "d": 15
+   },
+   {
+    "f": "src/sala/registro-cliente.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/sala/sala.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/ui/equipos-sala.ts",
+    "a": 31,
+    "d": 14
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 49,
+    "d": 19
+   },
+   {
+    "f": "workers/sala/src/logica.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/pagina.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/registro.ts",
+    "a": 101,
+    "d": 14
+   }
+  ]
+ },
+ "cc16e0e158153ea18f8c3ec76dfbe253e9744f74": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-18T18:10:48Z",
+  "message": "Los sorteos de antes se usan con la llave, que se ofrece en Tu cuenta (#595)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/legal.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/portero-falso.mjs",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/llave/bolsa-unica.test.ts",
+    "a": 287,
+    "d": 0
+   },
+   {
+    "f": "src/llave/camino.ts",
+    "a": 39,
+    "d": 1
+   },
+   {
+    "f": "src/llave/comprado.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/llave/contrato-portero.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 202,
+    "d": 2
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 110,
+    "d": 6
+   },
+   {
+    "f": "src/llave/portero-llave.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "src/llave/textos.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/llave/unir-al-preparar.ts",
+    "a": 117,
+    "d": 0
+   },
+   {
+    "f": "src/llave/vista.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/llave/vista.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/terminos-llave.test.ts",
+    "a": 16,
+    "d": 6
+   },
+   {
+    "f": "src/ui/account-llave.test.ts",
+    "a": 54,
+    "d": 12
+   },
+   {
+    "f": "src/ui/account.ts",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "src/ui/bolsa-del-portero.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/ui/bolsa-del-portero.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-comprado.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 142,
+    "d": 5
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 134,
+    "d": 11
+   },
+   {
+    "f": "src/ui/llave-toque-rapido.test.ts",
+    "a": 58,
+    "d": 14
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/admin.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 55,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 193,
+    "d": 12
+   },
+   {
+    "f": "workers/patrocinio/src/llave/bolsa-por-persona.test.ts",
+    "a": 483,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.test.ts",
+    "a": 103,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/devolver-a-mano.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/devolver-a-mano.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/personas.ts",
+    "a": 34,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/llave/renta.test.ts",
+    "a": 60,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/renta.ts",
+    "a": 34,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-identidad.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-unir.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sellar.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 80,
+    "d": 13
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
  }
 }

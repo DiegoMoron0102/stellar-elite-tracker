@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-18T17:07:29+00:00",
+ "generado": "2026-12-18T21:26:39+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12687.88,
-   "per_capita": 12687.88,
-   "commits": 1903,
-   "pts_commits": 12328.88,
+   "total": 12733.13,
+   "per_capita": 12733.13,
+   "commits": 1908,
+   "pts_commits": 12374.13,
    "dias_activos": 70,
    "contribuidores": [
     "GuidoSV7",
@@ -416,7 +416,7 @@
    "2026-12-15": 10.0,
    "2026-12-16": 193.09999999999997,
    "2026-12-17": 10.0,
-   "2026-12-18": 64.17
+   "2026-12-18": 109.42
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -656,7 +656,7 @@
    "2026-12-15": 1,
    "2026-12-16": 23,
    "2026-12-17": 1,
-   "2026-12-18": 9
+   "2026-12-18": 14
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -770,6 +770,56 @@
   }
  },
  "commits": [
+  {
+   "sha": "6d9a405",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T19:56:10Z",
+   "msg": "El portero avisa la bolsa cuando unir puede salir (#599)",
+   "pts": 8.27,
+   "nota": ""
+  },
+  {
+   "sha": "85cedcc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T19:47:00Z",
+   "msg": "La prueba del cupón con la llave ya no falla de a ratos (#601)",
+   "pts": 6.98,
+   "nota": ""
+  },
+  {
+   "sha": "e17d734",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T19:24:47Z",
+   "msg": "El anuncio de un premio en dólares no muestra cómo cobrar (#600)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "37bfbf2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T18:50:01Z",
+   "msg": "Anotar un equipo no pide entrar con Google ni una cuenta de Stellar (#597)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "cc16e0e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-18T18:10:48Z",
+   "msg": "Los sorteos de antes se usan con la llave, que se ofrece en Tu cuenta (#595)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "f188601",
    "team": "Tinkazo",
