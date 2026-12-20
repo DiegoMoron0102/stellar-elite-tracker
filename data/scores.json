@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-20T02:53:05+00:00",
+ "generado": "2026-12-20T11:24:40+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12799.05,
-   "per_capita": 12799.05,
-   "commits": 1916,
-   "pts_commits": 12435.05,
-   "dias_activos": 71,
+   "total": 12854.47,
+   "per_capita": 12854.47,
+   "commits": 1922,
+   "pts_commits": 12485.47,
+   "dias_activos": 72,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -417,7 +417,8 @@
    "2026-12-16": 193.09999999999997,
    "2026-12-17": 10.0,
    "2026-12-18": 120.42,
-   "2026-12-19": 49.92
+   "2026-12-19": 49.92,
+   "2026-12-20": 50.42
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -658,7 +659,8 @@
    "2026-12-16": 23,
    "2026-12-17": 1,
    "2026-12-18": 16,
-   "2026-12-19": 6
+   "2026-12-19": 6,
+   "2026-12-20": 6
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -772,6 +774,66 @@
   }
  },
  "commits": [
+  {
+   "sha": "8aedc3c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T10:51:24Z",
+   "msg": "Cada premio, su momento: del último al primero y sin quienes ya ganaron (#643)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "35d365e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T10:42:36Z",
+   "msg": "Juegos en 3D siempre, sin interruptor, con salida automática a 2D (#642)",
+   "pts": 1.0,
+   "nota": "import masivo (61 archivos)"
+  },
+  {
+   "sha": "25b747e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T08:47:55Z",
+   "msg": "La ruleta en 3D: nombres que se leen y desde el segundo premio (#638)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "92f2e82",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T08:37:35Z",
+   "msg": "El celular de quien mira muestra los premios de a uno, como la sala (#636)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1c185d6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T08:29:14Z",
+   "msg": "Prueba tiene con qué sellar y grabar antes del toque (#635)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5fda46d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T06:40:53Z",
+   "msg": "Lo de Ganaste en dólares no queda corriendo con la página cerrada (#628)",
+   "pts": 9.42,
+   "nota": ""
+  },
   {
    "sha": "01725ec",
    "team": "Tinkazo",

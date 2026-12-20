@@ -248108,5 +248108,880 @@
     "d": 0
    }
   ]
+ },
+ "8aedc3c20a0895e8dc5ebd184c33e24038c98296": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T10:51:24Z",
+  "message": "Cada premio, su momento: del último al primero y sin quienes ya ganaron (#643)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage-cartel-premio.test.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage-cartel.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 35,
+    "d": 7
+   },
+   {
+    "f": "src/games/pixi/wheel-lugares.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/state.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-a-la-par.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-no-coincide.test.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 441,
+    "d": 19
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 204,
+    "d": 47
+   },
+   {
+    "f": "src/ui/espectador-de-a-uno.test.ts",
+    "a": 44,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador-regla.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 29,
+    "d": 15
+   },
+   {
+    "f": "src/ui/gamecard-lugar.test.ts",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "src/ui/gamecard-stand.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 25,
+    "d": 5
+   },
+   {
+    "f": "src/ui/orden-de-premios.test.ts",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "src/ui/orden-de-premios.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-de-a-uno.test.ts",
+    "a": 43,
+    "d": 7
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 21,
+    "d": 8
+   },
+   {
+    "f": "src/ui/resultado-ganadores.ts",
+    "a": 26,
+    "d": 10
+   },
+   {
+    "f": "src/ui/show-sin-ganadores.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show-sin-ganadores.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente-en-grande.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ver-de-nuevo.test.ts",
+    "a": 39,
+    "d": 0
+   }
+  ]
+ },
+ "35d365e9ede219914524cf57dae22757c72de379": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T10:42:36Z",
+  "message": "Juegos en 3D siempre, sin interruptor, con salida automática a 2D (#642)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 10,
+    "d": 6
+   },
+   {
+    "f": "index.html",
+    "a": 0,
+    "d": 4
+   },
+   {
+    "f": "scripts/audit-emocion.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-espectador.mjs",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-game.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-identidad.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-mezcla.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-politica.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-rigor.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-salida-2d.mjs",
+    "a": 341,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-sound.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 5,
+    "d": 18
+   },
+   {
+    "f": "scripts/lib/browser.mjs",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/sin-recuerdo-3d.test.mjs",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "scripts/medir-3d.mjs",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/engine.ts",
+    "a": 20,
+    "d": 13
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-mapa.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-un-cuadro.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d.ts",
+    "a": 36,
+    "d": 4
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad-2d.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-navidad.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera.ts",
+    "a": 52,
+    "d": 3
+   },
+   {
+    "f": "src/games/permite3d.test.ts",
+    "a": 146,
+    "d": 79
+   },
+   {
+    "f": "src/games/permite3d.ts",
+    "a": 59,
+    "d": 33
+   },
+   {
+    "f": "src/games/pixi/bolillas.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/games/pixi/foco-tres.test.ts",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "src/games/pixi/guajojo.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/sapo.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/toborochi.ts",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/trompo.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/README.md",
+    "a": 17,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/bolillas-3d.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/calidad.ts",
+    "a": 119,
+    "d": 13
+   },
+   {
+    "f": "src/games/tres/enchufe.test.ts",
+    "a": 140,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/enchufe.ts",
+    "a": 52,
+    "d": 6
+   },
+   {
+    "f": "src/games/tres/motor.ts",
+    "a": 28,
+    "d": 32
+   },
+   {
+    "f": "src/games/tres/ofrecidos.test.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/ofrecidos.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "src/games/tres/pinata-3d.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/salida-2d.test.ts",
+    "a": 250,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/salida-2d.ts",
+    "a": 194,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/salida-motivo.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/tipos.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/tres.test.ts",
+    "a": 183,
+    "d": 5
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 0,
+    "d": 8
+   },
+   {
+    "f": "src/main.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/state.ts",
+    "a": 0,
+    "d": 31
+   },
+   {
+    "f": "src/styles.css",
+    "a": 4,
+    "d": 8
+   },
+   {
+    "f": "src/ui/freeze-adelantado.test.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/ui/retomar-lineas.test.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/retomar-modo.test.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/stand-ganadores.test.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/ui/turnos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ver3d.ts",
+    "a": 0,
+    "d": 40
+   }
+  ]
+ },
+ "25b747e26783557b972cd7879fb14826146ffbbf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T08:47:55Z",
+  "message": "La ruleta en 3D: nombres que se leen y desde el segundo premio (#638)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/letra.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/letra.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 31,
+    "d": 10
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 39,
+    "d": 10
+   },
+   {
+    "f": "src/games/tres/wheel-3d.test.ts",
+    "a": 219,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/wheel-3d.ts",
+    "a": 459,
+    "d": 28
+   }
+  ]
+ },
+ "92f2e82e993bdea92788aa45ec64e9fad3d512fa": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T08:37:35Z",
+  "message": "El celular de quien mira muestra los premios de a uno, como la sala (#636)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-espectador.mjs",
+    "a": 62,
+    "d": 7
+   },
+   {
+    "f": "src/enlace-corto-cambia.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-corto.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/state.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/styles.css",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.test.ts",
+    "a": 75,
+    "d": 2
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.ts",
+    "a": 34,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw-a-la-par.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 22,
+    "d": 6
+   },
+   {
+    "f": "src/ui/espectador-de-a-uno.test.ts",
+    "a": 421,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador-enlace.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador-qr.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 236,
+    "d": 15
+   },
+   {
+    "f": "src/ui/espectadores-de-la-sala.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-qr-campana.test.ts",
+    "a": 90,
+    "d": 4
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 42,
+    "d": 4
+   },
+   {
+    "f": "src/ui/resultado-recorte.test.ts",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "1c185d671244fad61525382e1159ff56a71928c4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T08:29:14Z",
+  "message": "Prueba tiene con qué sellar y grabar antes del toque (#635)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/chequeo-red.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/stellar/recarga-de-prueba.test.ts",
+    "a": 138,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/recarga-de-prueba.ts",
+    "a": 102,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-lite.test.ts",
+    "a": 70,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/wallet-lite.ts",
+    "a": 47,
+    "d": 5
+   },
+   {
+    "f": "src/ui/anchor.test.ts",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": "src/ui/anchor.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/ui/red-acciones.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red-acciones.ts",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "src/ui/red-patrocinio.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 238,
+    "d": 5
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 186,
+    "d": 24
+   },
+   {
+    "f": "src/ui/saldo-de-prueba.test.ts",
+    "a": 258,
+    "d": 0
+   },
+   {
+    "f": "src/ui/saldo-de-prueba.ts",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 22,
+    "d": 7
+   }
+  ]
+ },
+ "5fda46d4c4f309d680f4041116c455fdaf6e398d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T06:40:53Z",
+  "message": "Lo de Ganaste en dólares no queda corriendo con la página cerrada (#628)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/celular-codigo.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-confirmar.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-cuenta.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-despues.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-cerrada.test.ts",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-festejo.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-reintento.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares-repintado.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-ganaste-dolares.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-ganaste.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-llave.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-marca.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-otra-sesion.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-otro-lado.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-proveedor.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-respuesta-vieja.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-sorteo.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-vuelta.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/demostracion.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/ganaste-dolares-pagina-cerrada.test.ts",
+    "a": 132,
+    "d": 0
+   },
+   {
+    "f": "src/campana/ganaste-dolares.ts",
+    "a": 14,
+    "d": 4
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/participar.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/vista-previa.test.ts",
+    "a": 3,
+    "d": 1
+   }
+  ]
  }
 }
