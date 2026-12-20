@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-20T11:24:40+00:00",
+ "generado": "2026-12-20T16:31:55+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12854.47,
-   "per_capita": 12854.47,
-   "commits": 1922,
-   "pts_commits": 12485.47,
+   "total": 12907.04,
+   "per_capita": 12907.04,
+   "commits": 1929,
+   "pts_commits": 12538.04,
    "dias_activos": 72,
    "contribuidores": [
     "GuidoSV7",
@@ -418,7 +418,7 @@
    "2026-12-17": 10.0,
    "2026-12-18": 120.42,
    "2026-12-19": 49.92,
-   "2026-12-20": 50.42
+   "2026-12-20": 102.99
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -660,7 +660,7 @@
    "2026-12-17": 1,
    "2026-12-18": 16,
    "2026-12-19": 6,
-   "2026-12-20": 6
+   "2026-12-20": 13
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -774,6 +774,76 @@
   }
  },
  "commits": [
+  {
+   "sha": "c78d55e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T16:11:04Z",
+   "msg": "El papel picado y los desplazamientos respetan el movimiento reducido (#660)",
+   "pts": 8.89,
+   "nota": ""
+  },
+  {
+   "sha": "0170a68",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T15:57:50Z",
+   "msg": "La espera antes del juego, animada: tres versiones para elegir (#658)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "01b130b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T14:05:34Z",
+   "msg": "El botón de Google sin recuadro blanco en el tema oscuro (#654)",
+   "pts": 6.13,
+   "nota": ""
+  },
+  {
+   "sha": "d5f6546",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T12:58:18Z",
+   "msg": "Auditores: el celular en su propia ventana y el anuncio de la carrera (#651)",
+   "pts": 6.55,
+   "nota": ""
+  },
+  {
+   "sha": "a3ce6b7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T12:46:01Z",
+   "msg": "La herramienta por momentos, detrás de su bandera (#649)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7dc08b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T12:19:41Z",
+   "msg": "El ingreso propio con Google y la llave al entrar, detrás de su bandera (#648)",
+   "pts": 1.0,
+   "nota": "import masivo (86 archivos)"
+  },
+  {
+   "sha": "1cb7a17",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T12:09:06Z",
+   "msg": "Quien ganó no vuelve a entrar sin querer al sorteo siguiente (#645)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "8aedc3c",
    "team": "Tinkazo",
