@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-20T16:31:55+00:00",
+ "generado": "2026-12-20T20:56:04+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 12907.04,
-   "per_capita": 12907.04,
-   "commits": 1929,
-   "pts_commits": 12538.04,
+   "total": 13014.73,
+   "per_capita": 13014.73,
+   "commits": 1940,
+   "pts_commits": 12645.73,
    "dias_activos": 72,
    "contribuidores": [
     "GuidoSV7",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2740.22,
-   "per_capita": 2740.22,
-   "commits": 355,
-   "pts_commits": 2497.22,
-   "dias_activos": 45,
+   "total": 2757.82,
+   "per_capita": 2757.82,
+   "commits": 358,
+   "pts_commits": 2509.82,
+   "dias_activos": 46,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -343,7 +343,8 @@
    "2026-12-04": 3.32,
    "2026-12-10": 28.38,
    "2026-12-13": 7.93,
-   "2026-12-15": 3.81
+   "2026-12-15": 3.81,
+   "2026-12-20": 12.6
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -418,7 +419,7 @@
    "2026-12-17": 10.0,
    "2026-12-18": 120.42,
    "2026-12-19": 49.92,
-   "2026-12-20": 102.99
+   "2026-12-20": 210.68
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -585,7 +586,8 @@
    "2026-12-04": 1,
    "2026-12-10": 3,
    "2026-12-13": 2,
-   "2026-12-15": 1
+   "2026-12-15": 1,
+   "2026-12-20": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -660,7 +662,7 @@
    "2026-12-17": 1,
    "2026-12-18": 16,
    "2026-12-19": 6,
-   "2026-12-20": 13
+   "2026-12-20": 24
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -774,6 +776,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "7b6dbb0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T20:42:52Z",
+   "msg": "La sala de equipos con el ingreso propio: Varial y Prueba a la vista (#680)",
+   "pts": 7.88,
+   "nota": ""
+  },
+  {
+   "sha": "359ab0b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T20:30:35Z",
+   "msg": "La guardia del momento ve más: preguntas, ofertas, desbloqueo y marcos (#678)",
+   "pts": 9.81,
+   "nota": ""
+  },
+  {
+   "sha": "e241ef6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T19:05:21Z",
+   "msg": "El viaje al juego: la espera como un paseo por Santa Cruz (#676)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "917a08c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T18:55:41Z",
+   "msg": "Abrir en el navegador en un toque desde Instagram, Facebook o TikTok (#672)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "621caf6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T18:46:43Z",
+   "msg": "Pagar premio no cambia la cuenta en pleno sorteo ni de persona (#671)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1d44369",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T18:38:30Z",
+   "msg": "La llave perdida se avisa antes de Sellar y sin pantalla encima (#670)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e5f1875",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T18:30:16Z",
+   "msg": "Nada adelanta al ganador de un premio que todavía no se mostró (#669)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d016b10",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-20T17:29:11Z",
+   "msg": "chore(contracts): update serde_json and the yanked crates so the audit passes (#295) (#519)",
+   "pts": 0.0,
+   "nota": "solo archivos generados"
+  },
+  {
+   "sha": "9884d49",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T17:15:58Z",
+   "msg": "El toque de Sellar usa lo leído con la página quieta y no espera (#666)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "c7c2c4e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T17:07:17Z",
+   "msg": "Quien ganó no vuelve a entrar: lo chico de Cambiar lista (#665)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "bf04fb7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T16:55:44Z",
+   "msg": "La vitrina de juegos: elegir el juego pasando cartas, como un nivel (#664)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9d735be",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-20T16:36:18Z",
+   "msg": "chore(docs-site): override five vulnerable build dependencies (#492) (#520)",
+   "pts": 4.32,
+   "nota": ""
+  },
+  {
+   "sha": "61b1d42",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-20T16:36:16Z",
+   "msg": "feat(cli): save the manifest's subcontract, and never drop one silently on update (#456) (#521)",
+   "pts": 8.28,
+   "nota": ""
+  },
+  {
+   "sha": "182e002",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T16:32:03Z",
+   "msg": "La pantalla de la llave pide Google antes del toque y no habla de listas (#661)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "c78d55e",
    "team": "Tinkazo",

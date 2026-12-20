@@ -249963,5 +249963,1305 @@
     "d": 0
    }
   ]
+ },
+ "d016b10e84a9e12fd5c3ff85842a0b4f0e259ee4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-20T17:29:11Z",
+  "message": "chore(contracts): update serde_json and the yanked crates so the audit passes (#295) (#519)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "contracts/Cargo.lock",
+    "a": 10,
+    "d": 10
+   }
+  ]
+ },
+ "9d735be4f4c617dee045586aaaf85464de36a654": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-20T16:36:18Z",
+  "message": "chore(docs-site): override five vulnerable build dependencies (#492) (#520)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/package-lock.json",
+    "a": 28,
+    "d": 33
+   },
+   {
+    "f": "docs-site/package.json",
+    "a": 8,
+    "d": 1
+   }
+  ]
+ },
+ "61b1d42f17b4dc99eb4d6b9e0a95183cfae6c167": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "XxHugheadxX",
+  "date": "2026-12-20T16:36:16Z",
+  "message": "feat(cli): save the manifest's subcontract, and never drop one silently on update (#456) (#521)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/cli/reference.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/package-lock.json",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 25,
+    "d": 10
+   },
+   {
+    "f": "puls3_cli_ts/src/manifest.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 76,
+    "d": 9
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 10,
+    "d": 0
+   }
+  ]
+ },
+ "7b6dbb0c7af0ed874b0c7d29016d2f42cca6dbfc": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T20:42:52Z",
+  "message": "La sala de equipos con el ingreso propio: Varial y Prueba a la vista (#680)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 93,
+    "d": 2
+   },
+   {
+    "f": "src/ui/equipos-sala.ts",
+    "a": 16,
+    "d": 6
+   }
+  ]
+ },
+ "359ab0ba5abc1c4bb5f5ec38b6a599e573f039b8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T20:30:35Z",
+  "message": "La guardia del momento ve más: preguntas, ofertas, desbloqueo y marcos (#678)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/auditoria-momento.d.mts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/auditoria-momento.mjs",
+    "a": 44,
+    "d": 14
+   },
+   {
+    "f": "scripts/lib/momento-reglas.d.mts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/momento-reglas.mjs",
+    "a": 23,
+    "d": 5
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-momento.ts",
+    "a": 90,
+    "d": 25
+   },
+   {
+    "f": "src/ui/momento-auditor.test.ts",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-guardia.test.ts",
+    "a": 159,
+    "d": 20
+   }
+  ]
+ },
+ "e241ef669bdacc6bb0c751ad5e0cdc9f1f04d4b7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T19:05:21Z",
+  "message": "El viaje al juego: la espera como un paseo por Santa Cruz (#676)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/marca.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "muestras/viaje.html",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-glosario.mjs",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/politica-de-guiones.mjs",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/muestra-viaje.ts",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "src/state.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 5,
+    "d": 14
+   },
+   {
+    "f": "src/ui/espectador-enlace-espera.test.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador-enlace.ts",
+    "a": 17,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espera-viva/dibujos.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/eleccion.test.ts",
+    "a": 35,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/eleccion.ts",
+    "a": 18,
+    "d": 6
+   },
+   {
+    "f": "src/ui/espera-viva/espera-viva.test.ts",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/index.ts",
+    "a": 55,
+    "d": 9
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/colores.test.ts",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/colores.ts",
+    "a": 292,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/datos.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/dibujo.ts",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/carreton.css",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/carreton.ts",
+    "a": 168,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/comparsa.css",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/comparsa.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/cordillera.css",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/cordillera.ts",
+    "a": 133,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/fiesta.css",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/fiesta.ts",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/index.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/kit.ts",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/patio.css",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/patio.ts",
+    "a": 109,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/toborochi.css",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/escenas/toborochi.ts",
+    "a": 167,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/index.ts",
+    "a": 324,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/parabas.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/ruta.test.ts",
+    "a": 255,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/ruta.ts",
+    "a": 163,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/textos.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/viaje.css",
+    "a": 233,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/viaje.test.ts",
+    "a": 348,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/viajera.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 13,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "917a08c250fec9e36dcd0689c82373c77b8b630d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T18:55:41Z",
+  "message": "Abrir en el navegador en un toque desde Instagram, Facebook o TikTok (#672)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ingreso-propio-inventario.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/campana/abrir-en-app.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/campana/campana.css",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/campana/carga.test.ts",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "src/campana/carga.ts",
+    "a": 11,
+    "d": 12
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 41,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular.test.ts",
+    "a": 39,
+    "d": 3
+   },
+   {
+    "f": "src/campana/conectar.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/pantallas-persona.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "src/campana/partes-del-celular.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/campana/participar.test.ts",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "src/campana/previa-no-baja.test.ts",
+    "a": 117,
+    "d": 0
+   },
+   {
+    "f": "src/campana/previa-sin-ayudante.test.ts",
+    "a": 127,
+    "d": 0
+   },
+   {
+    "f": "src/campana/previa.test.ts",
+    "a": 80,
+    "d": 14
+   },
+   {
+    "f": "src/campana/previa.ts",
+    "a": 36,
+    "d": 36
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/abrir-afuera.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/registro.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/equipos/registro.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/ingreso.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/textos.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/ingreso/ventana.test.ts",
+    "a": 58,
+    "d": 24
+   },
+   {
+    "f": "src/ingreso/ventana.ts",
+    "a": 33,
+    "d": 30
+   },
+   {
+    "f": "src/llave/fallos.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 117,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pantalla.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/llave/textos.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/llave/vista.test.ts",
+    "a": 23,
+    "d": 5
+   },
+   {
+    "f": "src/llave/vista.ts",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "src/participar.ts",
+    "a": 4,
+    "d": 6
+   },
+   {
+    "f": "src/styles.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/abrir-afuera-textos.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/ui/abrir-afuera-vuelve.test.ts",
+    "a": 171,
+    "d": 0
+   },
+   {
+    "f": "src/ui/abrir-afuera.test.ts",
+    "a": 310,
+    "d": 0
+   },
+   {
+    "f": "src/ui/abrir-afuera.ts",
+    "a": 364,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cupon-enlace.test.ts",
+    "a": 99,
+    "d": 3
+   },
+   {
+    "f": "src/ui/cupon-enlace.ts",
+    "a": 98,
+    "d": 14
+   },
+   {
+    "f": "src/ui/cupon-franja.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/practicar-en-prueba-ui.test.ts",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 21,
+    "d": 21
+   }
+  ]
+ },
+ "621caf6ff266bc3e803c983e2ed2c74f546cb10a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T18:46:43Z",
+  "message": "Pagar premio no cambia la cuenta en pleno sorteo ni de persona (#671)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ingreso-propio-inventario.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 12,
+    "d": 5
+   },
+   {
+    "f": "src/ingreso/portada.test.ts",
+    "a": 11,
+    "d": 4
+   },
+   {
+    "f": "src/ingreso/portada.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/textos.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-que-paga.ts",
+    "a": 40,
+    "d": 4
+   },
+   {
+    "f": "src/ui/history-antes.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ingreso-propio-proveedor.test.ts",
+    "a": 219,
+    "d": 4
+   },
+   {
+    "f": "src/ui/pagar-premio-frenado.test.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagar-premio.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/ui/pagos-resultado-propia.test.ts",
+    "a": 485,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagos-resultado.ts",
+    "a": 289,
+    "d": 44
+   },
+   {
+    "f": "src/ui/panel-ganadores.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 122,
+    "d": 14
+   }
+  ]
+ },
+ "1d4436995a715488eee33d7ffdcf9994aab4da37": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T18:38:30Z",
+  "message": "La llave perdida se avisa antes de Sellar y sin pantalla encima (#670)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ingreso-propio-inventario.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 136,
+    "d": 3
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 42,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/tecla.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/textos.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 22,
+    "d": 4
+   },
+   {
+    "f": "src/llave/sin-resolver.test.ts",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 54,
+    "d": 1
+   },
+   {
+    "f": "src/llave/textos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-momento.ts",
+    "a": 0,
+    "d": 3
+   },
+   {
+    "f": "src/ui/freeze-momento.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 56,
+    "d": 3
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 178,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momento-llave.test.ts",
+    "a": 161,
+    "d": 5
+   }
+  ]
+ },
+ "e5f1875caa70b8cf8406c92dfb5960e2d8fffdb0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T18:30:16Z",
+  "message": "Nada adelanta al ganador de un premio que todavía no se mostró (#669)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/audit-espectador.mjs",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/account-lugares-por-ver.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/account.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 129,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 23,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espectador-de-a-uno.test.ts",
+    "a": 2,
+    "d": 8
+   },
+   {
+    "f": "src/ui/espectador-enlace-version.test.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador-enlace.ts",
+    "a": 62,
+    "d": 10
+   },
+   {
+    "f": "src/ui/espectador-qr.test.ts",
+    "a": 47,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espectadores-de-la-sala.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history-lugares-por-ver.test.ts",
+    "a": 106,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 27,
+    "d": 7
+   },
+   {
+    "f": "src/ui/lugares-por-ver.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-qr-de-a-uno.test.ts",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 18,
+    "d": 2
+   }
+  ]
+ },
+ "9884d499415ea158f06c84b94959ac0d645971d1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T17:15:58Z",
+  "message": "El toque de Sellar usa lo leído con la página quieta y no espera (#666)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/stellar/chequeo-red.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/chequeo-red.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/hora-de-la-red.test.ts",
+    "a": 39,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/hora-de-la-red.ts",
+    "a": 33,
+    "d": 6
+   },
+   {
+    "f": "src/stellar/patrocinador.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/patrocinador.ts",
+    "a": 11,
+    "d": 4
+   },
+   {
+    "f": "src/ui/anchor-portero-sabido.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/ui/anchor.ts",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-quieta.test.ts",
+    "a": 441,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 216,
+    "d": 9
+   },
+   {
+    "f": "src/ui/freeze-cuenta-lista.test.ts",
+    "a": 108,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-premio.test.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 144,
+    "d": 4
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "src/ui/llave-toque-rapido.test.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "src/ui/logo-a-tiempo.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 295,
+    "d": 2
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 130,
+    "d": 37
+   }
+  ]
+ },
+ "c7c2c4e4b6e83f639ffc3ca816f16702497c09ec": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T17:07:17Z",
+  "message": "Quien ganó no vuelve a entrar: lo chico de Cambiar lista (#665)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "index.html",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "src/ui/cambiar-y-pegar.test.ts",
+    "a": 217,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw-cambiar-lista.test.ts",
+    "a": 87,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 18,
+    "d": 7
+   },
+   {
+    "f": "src/ui/i18n.test.ts",
+    "a": 23,
+    "d": 2
+   },
+   {
+    "f": "src/ui/lista-nueva.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/foco.ts",
+    "a": 20,
+    "d": 13
+   },
+   {
+    "f": "src/ui/momentos/momentos.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/tras-cambiar.test.ts",
+    "a": 134,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/ya-ganaron.test.ts",
+    "a": 203,
+    "d": 0
+   },
+   {
+    "f": "src/ui/participants.ts",
+    "a": 124,
+    "d": 7
+   },
+   {
+    "f": "src/ui/plegable.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sellar-orden.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/tras-cambiar.ts",
+    "a": 165,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ya-ganaron-vista.ts",
+    "a": 97,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ya-ganaron.test.ts",
+    "a": 17,
+    "d": 0
+   }
+  ]
+ },
+ "bf04fb7f169047afc035942eb1c7524c3a4bea3d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T16:55:44Z",
+  "message": "La vitrina de juegos: elegir el juego pasando cartas, como un nivel (#664)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/i18n.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 235,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.ts",
+    "a": 115,
+    "d": 2
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 40,
+    "d": 2
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/selector-de-juego.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina-sello.test.ts",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/bandera.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/bandera.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/textos.test.ts",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.css",
+    "a": 127,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.test.ts",
+    "a": 555,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.ts",
+    "a": 541,
+    "d": 0
+   }
+  ]
+ },
+ "182e00225175ffca16b52e8dcb1742fc5e572dd5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T16:32:03Z",
+  "message": "La pantalla de la llave pide Google antes del toque y no habla de listas (#661)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ingreso-propio-inventario.md",
+    "a": 11,
+    "d": 9
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 10,
+    "d": 9
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ingreso/sesion-de-crear.test.ts",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/sesion-propia.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 124,
+    "d": 5
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 43,
+    "d": 2
+   },
+   {
+    "f": "src/llave/textos.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/llave/vista.test.ts",
+    "a": 60,
+    "d": 3
+   },
+   {
+    "f": "src/llave/vista.ts",
+    "a": 43,
+    "d": 17
+   },
+   {
+    "f": "src/ui/freeze-propia-sin-grande.test.ts",
+    "a": 253,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "src/ui/participants.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/tecla-no-se-pisa.test.ts",
+    "a": 87,
+    "d": 0
+   }
+  ]
  }
 }
