@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-21T13:50:43+00:00",
+ "generado": "2026-12-21T23:55:28+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13070.29,
-   "per_capita": 13070.29,
-   "commits": 1946,
-   "pts_commits": 12701.29,
-   "dias_activos": 72,
+   "total": 13273.12,
+   "per_capita": 13273.12,
+   "commits": 1967,
+   "pts_commits": 12899.12,
+   "dias_activos": 73,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2778.18,
-   "per_capita": 2778.18,
-   "commits": 361,
-   "pts_commits": 2530.18,
-   "dias_activos": 46,
+   "total": 2787.35,
+   "per_capita": 2787.35,
+   "commits": 362,
+   "pts_commits": 2534.35,
+   "dias_activos": 47,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -344,7 +344,8 @@
    "2026-12-10": 28.38,
    "2026-12-13": 7.93,
    "2026-12-15": 3.81,
-   "2026-12-20": 32.96
+   "2026-12-20": 32.96,
+   "2026-12-21": 4.17
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -419,7 +420,8 @@
    "2026-12-17": 10.0,
    "2026-12-18": 120.42,
    "2026-12-19": 49.92,
-   "2026-12-20": 266.24
+   "2026-12-20": 266.24,
+   "2026-12-21": 197.82999999999998
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -587,7 +589,8 @@
    "2026-12-10": 3,
    "2026-12-13": 2,
    "2026-12-15": 1,
-   "2026-12-20": 6
+   "2026-12-20": 6,
+   "2026-12-21": 1
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -662,7 +665,8 @@
    "2026-12-17": 1,
    "2026-12-18": 16,
    "2026-12-19": 6,
-   "2026-12-20": 30
+   "2026-12-20": 30,
+   "2026-12-21": 21
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -776,6 +780,226 @@
   }
  },
  "commits": [
+  {
+   "sha": "df62623",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T23:23:27Z",
+   "msg": "Las esperas de las pruebas aguantan una máquina lenta (#743)",
+   "pts": 6.64,
+   "nota": ""
+  },
+  {
+   "sha": "b344f88",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T22:42:23Z",
+   "msg": "Un sorteo que quedó sin guardar se avisa y se guarda ahí mismo (#741)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1d2c600",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T21:22:04Z",
+   "msg": "Cancelar la llave ya no lleva a Pollar, y lo nuestro va primero (#738)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1c84c5a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T20:44:00Z",
+   "msg": "Las alertas de seguridad abiertas, primera parte (#736)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "05e99db",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-21T20:37:36Z",
+   "msg": "fix(repo): list the squashed commit in .git-blame-ignore-revs (#515) (#536)",
+   "pts": 4.17,
+   "nota": ""
+  },
+  {
+   "sha": "4f0831a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T20:28:11Z",
+   "msg": "Prueba no se traba cuando la red de prueba se llena (#735)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1aa34d5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T20:08:50Z",
+   "msg": "Siguiente premio con el control de presentación (#732)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8daef31",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T19:56:56Z",
+   "msg": "El contrato v3: tandas a pedido, en Rust y con sus pruebas (#731)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "65291b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T19:45:22Z",
+   "msg": "Pagar un paquete abre la app de pagos con un toque (#726)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "81aafd7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T19:24:37Z",
+   "msg": "Los cupones de antes y el celular que mira, sin perder nada (#724)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "71fe430",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T19:08:20Z",
+   "msg": "Rearmar sigue el camino con que se selló y los premios van por lugar (#723)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "33dff88",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T18:59:59Z",
+   "msg": "Salir cierra también la cuenta del proveedor (#722)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "47e20c5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T18:47:06Z",
+   "msg": "El protocolo v3 cierra lo abierto antes del contrato (#719)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "52dd3e6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T17:58:12Z",
+   "msg": "La noche completa a la vista: cada sorteo muestra sus tandas hermanas (#713)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "73e1380",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T17:00:00Z",
+   "msg": "Juegos en 3D: compartir, 30 cuadros y lo ya bajado, de verdad (#710)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "559d87c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T16:31:38Z",
+   "msg": "Abrir en el navegador dice la verdad y siempre deja otro camino (#708)",
+   "pts": 9.2,
+   "nota": ""
+  },
+  {
+   "sha": "f3f3b71",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T16:23:34Z",
+   "msg": "La guardia del momento mira cualquier texto nuevo y deja en paz al show (#706)",
+   "pts": 9.13,
+   "nota": ""
+  },
+  {
+   "sha": "744814d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T15:34:04Z",
+   "msg": "El saldo de Prueba se carga una vez y la pantalla dice la verdad (#704)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "fb45970",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T15:07:31Z",
+   "msg": "Terminar un sorteo sin guardar sin un botón que falle (#702)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "bd0f641",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T14:57:15Z",
+   "msg": "Pagar un premio con el monto bien leído y Avisarle que manda directo (#700)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d0ba153",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T14:17:59Z",
+   "msg": "Rótulos en una sola pasada y la palabra Sacar legible en la mesa (#698)",
+   "pts": 8.28,
+   "nota": ""
+  },
+  {
+   "sha": "42670ba",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-21T14:03:20Z",
+   "msg": "Una prueba del cupo ya no deja trabajo corriendo (#696)",
+   "pts": 4.58,
+   "nota": ""
+  },
   {
    "sha": "a787530",
    "team": "Puls3",
