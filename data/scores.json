@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-20T20:56:04+00:00",
+ "generado": "2026-12-21T03:11:24+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13014.73,
-   "per_capita": 13014.73,
-   "commits": 1940,
-   "pts_commits": 12645.73,
+   "total": 13070.29,
+   "per_capita": 13070.29,
+   "commits": 1946,
+   "pts_commits": 12701.29,
    "dias_activos": 72,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 2757.82,
-   "per_capita": 2757.82,
-   "commits": 358,
-   "pts_commits": 2509.82,
+   "total": 2778.18,
+   "per_capita": 2778.18,
+   "commits": 361,
+   "pts_commits": 2530.18,
    "dias_activos": 46,
    "contribuidores": [
     "Pericena",
@@ -344,7 +344,7 @@
    "2026-12-10": 28.38,
    "2026-12-13": 7.93,
    "2026-12-15": 3.81,
-   "2026-12-20": 12.6
+   "2026-12-20": 32.96
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -419,7 +419,7 @@
    "2026-12-17": 10.0,
    "2026-12-18": 120.42,
    "2026-12-19": 49.92,
-   "2026-12-20": 210.68
+   "2026-12-20": 266.24
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -587,7 +587,7 @@
    "2026-12-10": 3,
    "2026-12-13": 2,
    "2026-12-15": 1,
-   "2026-12-20": 3
+   "2026-12-20": 6
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -662,7 +662,7 @@
    "2026-12-17": 1,
    "2026-12-18": 16,
    "2026-12-19": 6,
-   "2026-12-20": 24
+   "2026-12-20": 30
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -776,6 +776,96 @@
   }
  },
  "commits": [
+  {
+   "sha": "a787530",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-20T22:47:17Z",
+   "msg": "chore(repo): shared code style, one formatter per language and ESLint (#515) (#516)",
+   "pts": 1.0,
+   "nota": "import masivo (290 archivos)"
+  },
+  {
+   "sha": "e94e4d7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T22:45:34Z",
+   "msg": "La vitrina: animaciones que se detienen y una sola regla por premio (#693)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d5bb25c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T22:24:42Z",
+   "msg": "La grabación en el anuncio: cuatro detalles que quedaron (#691)",
+   "pts": 9.63,
+   "nota": ""
+  },
+  {
+   "sha": "479561b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T22:09:35Z",
+   "msg": "Los mensajes que se mandan reemplazan sus marcas en una sola pasada (#688)",
+   "pts": 6.81,
+   "nota": ""
+  },
+  {
+   "sha": "ac3e9a5",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-20T22:01:48Z",
+   "msg": "ci(docs-site): check translations and build the site on every pull request (#492) (#512)",
+   "pts": 9.36,
+   "nota": ""
+  },
+  {
+   "sha": "b4c0124",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T21:58:14Z",
+   "msg": "La mesa por momentos: la hoja, la mesa y los botones con peso (#686)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e5e55b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T21:50:44Z",
+   "msg": "El protocolo v3 por escrito, con sus casos de prueba y su referencia (#684)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "c70b998",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-20T21:43:56Z",
+   "msg": "feat(docs-site): apply the brand theme and self-hosted fonts (#492) (#509)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "0c152d2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-20T21:38:04Z",
+   "msg": "Dos registros de equipos del mismo día no comparten los cupones (#682)",
+   "pts": 9.12,
+   "nota": ""
+  },
   {
    "sha": "7b6dbb0",
    "team": "Tinkazo",

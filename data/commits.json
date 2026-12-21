@@ -251263,5 +251263,2380 @@
     "d": 0
    }
   ]
+ },
+ "a7875303c353bb584a9d3a861f544f06c4ff8624": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-20T22:47:17Z",
+  "message": "chore(repo): shared code style, one formatter per language and ESLint (#515) (#516)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".dockerignore",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": ".editorconfig",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": ".git-blame-ignore-revs",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": ".gitattributes",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": ".githooks/pre-commit",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": ".github/scripts/issue-gate.js",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": ".github/scripts/issue-gate.test.js",
+    "a": 37,
+    "d": 6
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 36,
+    "d": 2
+   },
+   {
+    "f": ".gitignore",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": ".prettierignore",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": ".prettierrc.json",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": ".vscode/extensions.json",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": ".vscode/settings.json",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "AGENTS.md",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 94,
+    "d": 59
+   },
+   {
+    "f": "FrictionLog.md",
+    "a": 15,
+    "d": 15
+   },
+   {
+    "f": "README.md",
+    "a": 44,
+    "d": 44
+   },
+   {
+    "f": "assets/brand/fonts/README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "contracts/README.md",
+    "a": 25,
+    "d": 24
+   },
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 9,
+    "d": 4
+   },
+   {
+    "f": "docs-site/fonts.mjs",
+    "a": 26,
+    "d": 4
+   },
+   {
+    "f": "docs-site/packages.mjs",
+    "a": 18,
+    "d": 3
+   },
+   {
+    "f": "docs-site/plugins/reference-blocks.mjs",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "docs-site/plugins/repo-links.mjs",
+    "a": 2,
+    "d": 6
+   },
+   {
+    "f": "docs-site/scripts/build-fonts.mjs",
+    "a": 1,
+    "d": 4
+   },
+   {
+    "f": "docs-site/scripts/colors.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs-site/scripts/translations.mjs",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs-site/src/components/Icon.js",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs-site/src/pages/index.js",
+    "a": 28,
+    "d": 4
+   },
+   {
+    "f": "docs-site/src/theme/SearchBar/index.js",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "docs-site/test/content.test.mjs",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "docs-site/test/copy-text.test.mjs",
+    "a": 9,
+    "d": 24
+   },
+   {
+    "f": "docs-site/test/reference-blocks.test.mjs",
+    "a": 21,
+    "d": 5
+   },
+   {
+    "f": "docs-site/test/repo-links.test.mjs",
+    "a": 2,
+    "d": 8
+   },
+   {
+    "f": "docs-site/test/search.test.mjs",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "docs-site/test/theme-colors.test.mjs",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs-site/test/translations.test.mjs",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0001-system-architecture.md",
+    "a": 37,
+    "d": 37
+   },
+   {
+    "f": "docs/adr/0002-agent-registry-on-soroban.md",
+    "a": 24,
+    "d": 24
+   },
+   {
+    "f": "docs/adr/0003-payment-rail-and-custody.md",
+    "a": 17,
+    "d": 16
+   },
+   {
+    "f": "docs/adr/0004-agent-manifest-and-deployment.md",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "docs/adr/0005-align-agent-commerce-with-erc-8183-and-erc-8004.md",
+    "a": 58,
+    "d": 58
+   },
+   {
+    "f": "docs/adr/0006-integrations-and-agent-tools.md",
+    "a": 50,
+    "d": 50
+   },
+   {
+    "f": "docs/adr/0007-developer-sdk.md",
+    "a": 16,
+    "d": 15
+   },
+   {
+    "f": "docs/adr/0008-reputation-formula-off-chain.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "docs/adr/0010-npm-sdk-signs-with-a-developer-key.md",
+    "a": 32,
+    "d": 31
+   },
+   {
+    "f": "docs/adr/0011-budget-bearing-escrow-and-agent-subcontracting.md",
+    "a": 46,
+    "d": 46
+   },
+   {
+    "f": "docs/adr/0013-keep-rated-jobs-alive-on-chain.md",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "docs/adr/0014-installable-skills.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 184,
+    "d": 180
+   },
+   {
+    "f": "docs/architecture/c4.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/audits/2026-10-25-smart-contract-audit.md",
+    "a": 18,
+    "d": 18
+   },
+   {
+    "f": "docs/audits/identity-registry-stellar-8004-drop-in-review.md",
+    "a": 68,
+    "d": 68
+   },
+   {
+    "f": "docs/blueprints/docs-site.md",
+    "a": 161,
+    "d": 161
+   },
+   {
+    "f": "docs/blueprints/flows.md",
+    "a": 125,
+    "d": 122
+   },
+   {
+    "f": "docs/blueprints/screens.md",
+    "a": 141,
+    "d": 141
+   },
+   {
+    "f": "docs/brand/README.md",
+    "a": 29,
+    "d": 29
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 10,
+    "d": 8
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 48,
+    "d": 46
+   },
+   {
+    "f": "docs/cli/run-locally.md",
+    "a": 29,
+    "d": 29
+   },
+   {
+    "f": "docs/domain/hire-lifecycle.md",
+    "a": 23,
+    "d": 23
+   },
+   {
+    "f": "docs/domain/model.md",
+    "a": 52,
+    "d": 52
+   },
+   {
+    "f": "docs/domain/reputation.md",
+    "a": 25,
+    "d": 25
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 41,
+    "d": 39
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 26,
+    "d": 26
+   },
+   {
+    "f": "docs/operations/admin-multisig.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "docs/operations/escrow-rotation.md",
+    "a": 14,
+    "d": 13
+   },
+   {
+    "f": "docs/research/latam-b2b-market.md",
+    "a": 44,
+    "d": 44
+   },
+   {
+    "f": "docs/sdk/protocol.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "docs/sdk/quickstart.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "docs/sdk/sessions.md",
+    "a": 14,
+    "d": 14
+   },
+   {
+    "f": "docs/security/issue-199/01-current-implementation.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "docs/security/issue-199/02-requirements-analysis.md",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "docs/security/issue-199/03-vulnerability-reproduction.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "docs/security/issue-199/04-technical-design.md",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "docs/security/issue-199/05-implementation.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "docs/security/issue-199/06-test-results.md",
+    "a": 19,
+    "d": 19
+   },
+   {
+    "f": "docs/security/issue-199/07-security-review.md",
+    "a": 19,
+    "d": 19
+   },
+   {
+    "f": "docs/security/issue-199/08-final-report.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "docs/security/issue-199/README.md",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "docs/security/issue-201/01-issue-analysis.md",
+    "a": 15,
+    "d": 15
+   },
+   {
+    "f": "docs/security/issue-201/02-current-architecture.md",
+    "a": 26,
+    "d": 26
+   },
+   {
+    "f": "docs/security/issue-201/03-feedback-flow.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "docs/security/issue-201/04-contract-analysis.md",
+    "a": 35,
+    "d": 35
+   },
+   {
+    "f": "docs/security/issue-201/05-domain-and-backend-analysis.md",
+    "a": 22,
+    "d": 22
+   },
+   {
+    "f": "docs/security/issue-201/06-security-analysis.md",
+    "a": 20,
+    "d": 20
+   },
+   {
+    "f": "docs/security/issue-201/07-stellar-8004-compatibility.md",
+    "a": 23,
+    "d": 23
+   },
+   {
+    "f": "docs/security/issue-201/08-test-coverage.md",
+    "a": 21,
+    "d": 21
+   },
+   {
+    "f": "docs/security/issue-201/09-technical-proposal.md",
+    "a": 24,
+    "d": 24
+   },
+   {
+    "f": "docs/security/issue-201/10-final-report.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "docs/security/issue-201/11-implementation.md",
+    "a": 26,
+    "d": 26
+   },
+   {
+    "f": "docs/security/issue-201/README.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 19,
+    "d": 19
+   },
+   {
+    "f": "docs/sow-evidence.md",
+    "a": 46,
+    "d": 46
+   },
+   {
+    "f": "docs/spikes/agent-commerce-standards.md",
+    "a": 100,
+    "d": 100
+   },
+   {
+    "f": "docs/spikes/agent-definition.md",
+    "a": 33,
+    "d": 33
+   },
+   {
+    "f": "docs/spikes/erc8004-soroban.md",
+    "a": 27,
+    "d": 27
+   },
+   {
+    "f": "docs/spikes/flutter-stellar-wallet.md",
+    "a": 17,
+    "d": 14
+   },
+   {
+    "f": "docs/spikes/integrations.md",
+    "a": 40,
+    "d": 40
+   },
+   {
+    "f": "docs/spikes/nirium-audit.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "docs/spikes/payments-and-wallets.md",
+    "a": 25,
+    "d": 25
+   },
+   {
+    "f": "docs/spikes/x402-dart.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "docs/studio/builder-guide.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "docs/submission/serverpod.md",
+    "a": 86,
+    "d": 86
+   },
+   {
+    "f": "docs/testing/local-environment.md",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/verification/277-stuck-submit-refund.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "docs/verification/312-agent-hires-agent.md",
+    "a": 48,
+    "d": 48
+   },
+   {
+    "f": "docs/verification/334-agent-subcontracting.md",
+    "a": 31,
+    "d": 31
+   },
+   {
+    "f": "docs/verification/cli-quickstart.md",
+    "a": 14,
+    "d": 13
+   },
+   {
+    "f": "docs/verification/live-hire.md",
+    "a": 20,
+    "d": 20
+   },
+   {
+    "f": "docs/verification/onchain.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/verification/reputation.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "docs/vision.md",
+    "a": 11,
+    "d": 13
+   },
+   {
+    "f": "eslint.config.mjs",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/424-npm-sdk-checks.md",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "odd/tasks/515-code-style.md",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/agent-hires-agent.md",
+    "a": 25,
+    "d": 25
+   },
+   {
+    "f": "odd/tasks/agent-subcontracting.md",
+    "a": 322,
+    "d": 316
+   },
+   {
+    "f": "odd/tasks/brand-guidelines-page.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/e2e-custodied-agent.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/rating-archive-escrow-rotation.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/design.md",
+    "a": 61,
+    "d": 61
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/exploration.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/proposal.md",
+    "a": 27,
+    "d": 23
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/specs/escrow-relay/spec.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/specs/hire-payment/spec.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/specs/wallet-auth/spec.md",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/136-wallet-sessions/tasks.md",
+    "a": 25,
+    "d": 24
+   },
+   {
+    "f": "openspec/changes/17-agent-catalog-index/proposal.md",
+    "a": 14,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/17-agent-catalog-index/tasks.md",
+    "a": 23,
+    "d": 23
+   },
+   {
+    "f": "openspec/changes/34-agent-manifest/apply-progress.md",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "openspec/changes/34-agent-manifest/design.md",
+    "a": 52,
+    "d": 52
+   },
+   {
+    "f": "openspec/changes/34-agent-manifest/proposal.md",
+    "a": 18,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/34-agent-manifest/tasks.md",
+    "a": 16,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/34-agent-manifest/verify-report.md",
+    "a": 44,
+    "d": 37
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-address-testnet-deploy-pr-review/design.md",
+    "a": 31,
+    "d": 31
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-address-testnet-deploy-pr-review/proposal.md",
+    "a": 18,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-address-testnet-deploy-pr-review/specs/testnet-demo-seed/spec.md",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-address-testnet-deploy-pr-review/tasks.md",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-agent-escrow-payment/design.md",
+    "a": 26,
+    "d": 26
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-agent-escrow-payment/proposal.md",
+    "a": 18,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-agent-escrow-payment/specs/agent-escrow-administration/spec.md",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-agent-escrow-payment/specs/agent-escrow-lifecycle/spec.md",
+    "a": 107,
+    "d": 11
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-02-agent-escrow-payment/tasks.md",
+    "a": 15,
+    "d": 15
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-enforce-max-fee-bps/specs/agent-escrow-administration/spec.md",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/archive-report.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/design.md",
+    "a": 12,
+    "d": 8
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/exploration.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/proposal.md",
+    "a": 15,
+    "d": 10
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/specs/flutter-hire-escrow-flow/spec.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/tasks.md",
+    "a": 14,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-hire-escrow-flow/verify-report.md",
+    "a": 36,
+    "d": 28
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/archive-report.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/design.md",
+    "a": 27,
+    "d": 27
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/exploration.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/proposal.md",
+    "a": 17,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/specs/flutter-onchain-catalog/spec.md",
+    "a": 18,
+    "d": 18
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/tasks.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-flutter-onchain-catalog/verify-report.md",
+    "a": 78,
+    "d": 65
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/archive-report.md",
+    "a": 44,
+    "d": 39
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/design.md",
+    "a": 32,
+    "d": 32
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/proposal.md",
+    "a": 17,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/specs/onchain-evidence-docs/spec.md",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/specs/testnet-escrow-deployment/spec.md",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/tasks.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-readme-onchain-evidence/verify-report.md",
+    "a": 30,
+    "d": 21
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/archive-report.md",
+    "a": 27,
+    "d": 16
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/design.md",
+    "a": 26,
+    "d": 25
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/exploration.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/proposal.md",
+    "a": 18,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/tasks.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-agent-catalog-endpoint/verify-report.md",
+    "a": 79,
+    "d": 69
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-soroban-rpc-adapter/design.md",
+    "a": 31,
+    "d": 29
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-soroban-rpc-adapter/exploration.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-soroban-rpc-adapter/proposal.md",
+    "a": 18,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-soroban-rpc-adapter/tasks.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-04-fix-server-soroban-rpc-adapter/verify-report.md",
+    "a": 61,
+    "d": 50
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/archive-report.md",
+    "a": 10,
+    "d": 6
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/design.md",
+    "a": 25,
+    "d": 25
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/exploration.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/proposal.md",
+    "a": 18,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/specs/agent-escrow-lifecycle/spec.md",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/tasks.md",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-06-escrow-claimable-ttl-evaluator-guard/verify-report.md",
+    "a": 30,
+    "d": 23
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/apply-progress.md",
+    "a": 15,
+    "d": 15
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/archive-report.md",
+    "a": 20,
+    "d": 15
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/design.md",
+    "a": 41,
+    "d": 40
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/exploration.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/proposal.md",
+    "a": 17,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/tasks.md",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-08-issue-96-escrow-relay/verify-report.md",
+    "a": 115,
+    "d": 101
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-13-feedback-and-reputation/archive-report.md",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-13-feedback-and-reputation/design.md",
+    "a": 33,
+    "d": 33
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-13-feedback-and-reputation/proposal.md",
+    "a": 18,
+    "d": 14
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-13-feedback-and-reputation/tasks.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-13-feedback-and-reputation/verify-report.md",
+    "a": 63,
+    "d": 51
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-14-issue-179-feedback-e2e/design.md",
+    "a": 38,
+    "d": 38
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-14-issue-179-feedback-e2e/exploration.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-14-issue-179-feedback-e2e/proposal.md",
+    "a": 19,
+    "d": 15
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-14-issue-179-feedback-e2e/tasks.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-14-issue-179-feedback-e2e/verify-report.md",
+    "a": 40,
+    "d": 32
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-19-issue-101-tracker-correctness/design.md",
+    "a": 40,
+    "d": 39
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-19-issue-101-tracker-correctness/exploration.md",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-19-issue-101-tracker-correctness/proposal.md",
+    "a": 17,
+    "d": 13
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-19-issue-101-tracker-correctness/tasks.md",
+    "a": 15,
+    "d": 15
+   },
+   {
+    "f": "openspec/changes/archive/2026-10-19-issue-101-tracker-correctness/verify-report.md",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/agent-catalog-endpoint/spec.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/agent-escrow-administration/spec.md",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/agent-escrow-lifecycle/spec.md",
+    "a": 120,
+    "d": 12
+   },
+   {
+    "f": "openspec/specs/escrow-relay/spec.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/flutter-hire-escrow-flow/spec.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/flutter-onchain-catalog/spec.md",
+    "a": 18,
+    "d": 18
+   },
+   {
+    "f": "openspec/specs/hire-payment/spec.md",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/onchain-evidence-docs/spec.md",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/soroban-rpc-ledger-adapter/spec.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/testnet-escrow-deployment/spec.md",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "package-lock.json",
+    "a": 1400,
+    "d": 0
+   },
+   {
+    "f": "package.json",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 71,
+    "d": 20
+   },
+   {
+    "f": "puls3_cli_ts/src/keys.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/src/local_run.ts",
+    "a": 18,
+    "d": 6
+   },
+   {
+    "f": "puls3_cli_ts/src/manifest.ts",
+    "a": 31,
+    "d": 5
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 59,
+    "d": 14
+   },
+   {
+    "f": "puls3_cli_ts/test/keys.test.ts",
+    "a": 47,
+    "d": 9
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 47,
+    "d": 17
+   },
+   {
+    "f": "puls3_cli_ts/test/reference_doc.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/test/run.test.ts",
+    "a": 19,
+    "d": 7
+   },
+   {
+    "f": "puls3_cli_ts/test/support.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "puls3_domain/test/manifest_test.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/landing_screen.dart",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/studio_brief.dart",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/landing/landing_bento.dart",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/my_agents_list.dart",
+    "a": 9,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/test/screens/landing_screen_test.dart",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/studio/server_studio_gateway_test.dart",
+    "a": 20,
+    "d": 19
+   },
+   {
+    "f": "puls3_flutter/web/freighter_bridge.js",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 12,
+    "d": 4
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "puls3_sdk/lib/src/cli_session.dart",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk/test/cli_session_test.dart",
+    "a": 12,
+    "d": 9
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 46,
+    "d": 46
+   },
+   {
+    "f": "puls3_sdk_ts/examples/quickstart.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/src/guard.ts",
+    "a": 11,
+    "d": 24
+   },
+   {
+    "f": "puls3_sdk_ts/src/index.ts",
+    "a": 1,
+    "d": 6
+   },
+   {
+    "f": "puls3_sdk_ts/src/key_session.ts",
+    "a": 1,
+    "d": 6
+   },
+   {
+    "f": "puls3_sdk_ts/src/models.ts",
+    "a": 3,
+    "d": 11
+   },
+   {
+    "f": "puls3_sdk_ts/src/network.ts",
+    "a": 1,
+    "d": 4
+   },
+   {
+    "f": "puls3_sdk_ts/src/sdk.ts",
+    "a": 23,
+    "d": 63
+   },
+   {
+    "f": "puls3_sdk_ts/src/session.ts",
+    "a": 8,
+    "d": 22
+   },
+   {
+    "f": "puls3_sdk_ts/src/signer.ts",
+    "a": 2,
+    "d": 12
+   },
+   {
+    "f": "puls3_sdk_ts/src/transport.ts",
+    "a": 7,
+    "d": 31
+   },
+   {
+    "f": "puls3_sdk_ts/test/chain.ts",
+    "a": 8,
+    "d": 17
+   },
+   {
+    "f": "puls3_sdk_ts/test/chain_reader.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/test/flows.test.ts",
+    "a": 79,
+    "d": 48
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 171,
+    "d": 38
+   },
+   {
+    "f": "puls3_sdk_ts/test/real_envelopes.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/test/sdk.test.ts",
+    "a": 10,
+    "d": 16
+   },
+   {
+    "f": "puls3_sdk_ts/test/session.test.ts",
+    "a": 43,
+    "d": 18
+   },
+   {
+    "f": "puls3_sdk_ts/test/transport.test.ts",
+    "a": 3,
+    "d": 15
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 66,
+    "d": 65
+   },
+   {
+    "f": "puls3_server/lib/src/agent/agent_summary_reader.dart",
+    "a": 2,
+    "d": 6
+   },
+   {
+    "f": "puls3_server/lib/src/agent/indexed_agent_catalog_service.dart",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/agent/secret_cipher.dart",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/agent/serverpod_agent_index_repository.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/studio/serverpod_studio_agent_version_store.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/integration/agent_endpoint_index_test.dart",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/test/integration/agent_wallet_store_test.dart",
+    "a": 26,
+    "d": 24
+   },
+   {
+    "f": "puls3_server/test/unit/agent/catalog_indexer_test.dart",
+    "a": 88,
+    "d": 64
+   },
+   {
+    "f": "puls3_server/test/unit/agent/hidden_catalog_reader_test.dart",
+    "a": 14,
+    "d": 11
+   },
+   {
+    "f": "puls3_server/test/unit/agent/hireable_catalog_reader_test.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/unit/agent/indexed_agent_catalog_service_test.dart",
+    "a": 34,
+    "d": 29
+   },
+   {
+    "f": "puls3_server/test/unit/hire/hire_agent_lookup_test.dart",
+    "a": 13,
+    "d": 10
+   },
+   {
+    "f": "puls3_server/test/unit/hire/hire_service_create_test.dart",
+    "a": 29,
+    "d": 22
+   },
+   {
+    "f": "puls3_server/test/unit/hire/unverified_child_reconciler_test.dart",
+    "a": 44,
+    "d": 35
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/registry_events_test.dart",
+    "a": 16,
+    "d": 7
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/soroban_registry_event_reader_test.dart",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/xdr_invoke_encoder_test.dart",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/escrow_child_result_source_test.dart",
+    "a": 11,
+    "d": 8
+   },
+   {
+    "f": "scripts/code-style.mjs",
+    "a": 282,
+    "d": 0
+   },
+   {
+    "f": "scripts/install-hooks.mjs",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/blueprints.test.sh",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/tests/code-style.test.mjs",
+    "a": 159,
+    "d": 0
+   },
+   {
+    "f": "scripts/verify_reputation.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "spikes/flutter-stellar-wallet/web/freighter_bridge.js",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "spikes/x402-dart/README.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "spikes/x402-dart/reference/pay.mjs",
+    "a": 8,
+    "d": 8
+   }
+  ]
+ },
+ "ac3e9a51fb4b202752d82cc868270e095ca0ff1f": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-20T22:01:48Z",
+  "message": "ci(docs-site): check translations and build the site on every pull request (#492) (#512)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 27,
+    "d": 3
+   },
+   {
+    "f": "docs-site/README.md",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "docs-site/i18n/pending.json",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "docs-site/package.json",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs-site/packages.mjs",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "docs-site/plugins/reference-blocks.mjs",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs-site/scripts/colors.mjs",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "docs-site/scripts/translations.mjs",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "docs-site/sections.mjs",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/Navbar/MobileSidebar/Layout/index.js",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "docs-site/src/theme/SearchBar/index.js",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "docs-site/test/packages.test.mjs",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/reference-blocks.test.mjs",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs-site/test/theme-colors.test.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/translations.test.mjs",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/docs-site.md",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "scripts/docs-site-pages-build.sh",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/env-inventory.test.sh",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "c70b99814057d9c2d5c2f2110cf2e2894f580f27": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-20T21:43:56Z",
+  "message": "feat(docs-site): apply the brand theme and self-hosted fonts (#492) (#509)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/.gitignore",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 33,
+    "d": 2
+   },
+   {
+    "f": "docs-site/fonts.mjs",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/en/code.json",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/code.json",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-theme-classic/footer.json",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-theme-classic/navbar.json",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs-site/package-lock.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs-site/package.json",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "docs-site/packages.mjs",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "docs-site/plugins/github-alerts.mjs",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "docs-site/plugins/reference-blocks.mjs",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "docs-site/prism.mjs",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "docs-site/scripts/build-fonts.mjs",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "docs-site/scripts/build-llms.mjs",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "docs-site/scripts/colors.mjs",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "docs-site/scripts/fetch-fonts.mjs",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "docs-site/search.mjs",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "docs-site/sections.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs-site/src/components/CopyControl.js",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/Icon.js",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/PulseBackground.js",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/StatusChip.js",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/copyText.mjs",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/openSearch.js",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/components/useCopy.js",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/css/theme.css",
+    "a": 1047,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/pages/index.js",
+    "a": 119,
+    "d": 3
+   },
+   {
+    "f": "docs-site/src/theme/CodeBlock/Buttons/CopyButton/index.js",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/DocBreadcrumbs/index.js",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/DocItem/Content/index.js",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/Navbar/MobileSidebar/Layout/index.js",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/NotFound/Content/index.js",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/theme/SearchBar/index.js",
+    "a": 153,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/content.test.mjs",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/copy-text.test.mjs",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/plain-links.test.mjs",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/reference-blocks.test.mjs",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/search.test.mjs",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/theme-colors.test.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/docs-site.md",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "e94e4d77b8ac47ac814ab853eaf04b4e3aee196f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T22:45:34Z",
+  "message": "La vitrina: animaciones que se detienen y una sola regla por premio (#693)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/draw-tarjeta-de-un-lugar.test.ts",
+    "a": 119,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 43,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.ts",
+    "a": 15,
+    "d": 5
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/gamecard-varios.test.ts",
+    "a": 57,
+    "d": 3
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 30,
+    "d": 8
+   },
+   {
+    "f": "src/ui/premios-de-a-uno.test.ts",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premios-de-a-uno.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina-sello.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/vitrina/textos.test.ts",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.css",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.test.ts",
+    "a": 267,
+    "d": 6
+   },
+   {
+    "f": "src/ui/vitrina/vitrina.ts",
+    "a": 50,
+    "d": 18
+   }
+  ]
+ },
+ "d5bb25cc3b0292ae53dc705a9598ed845eb70954": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T22:24:42Z",
+  "message": "La grabación en el anuncio: cuatro detalles que quedaron (#691)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/logo-soltar.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/logo-soltar.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/ui/corona-de-la-sala.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 29,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espectador-a-la-par.test.ts",
+    "a": 86,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 26,
+    "d": 4
+   },
+   {
+    "f": "src/ui/espectadores-de-la-sala.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/grabacion-en-el-anuncio.test.ts",
+    "a": 60,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pantalla-qr-campana.test.ts",
+    "a": 17,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/ui/siguiente.test.ts",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/version-nueva.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/version-nueva.ts",
+    "a": 5,
+    "d": 6
+   }
+  ]
+ },
+ "479561b0233853e7d2f0a8bf0b7f8278b63099d0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T22:09:35Z",
+  "message": "Los mensajes que se mandan reemplazan sus marcas en una sola pasada (#688)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/regla-de-hoy-textos.base.json",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/evento-compartir.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/evento-compartir.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/ui/amigo-enlaces.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/amigo-enlaces.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "b4c01248dd5120e7b9b303ddb6887dd8e6e5de85": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T21:58:14Z",
+  "message": "La mesa por momentos: la hoja, la mesa y los botones con peso (#686)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/marca.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/avatar-tinta.test.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/avatar.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 164,
+    "d": 122
+   },
+   {
+    "f": "src/herramienta-estilos.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 45,
+    "d": 22
+   },
+   {
+    "f": "src/iconos-mesa.css",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/movimiento.css",
+    "a": 89,
+    "d": 0
+   },
+   {
+    "f": "src/ui/boton-de-sellar.ts",
+    "a": 5,
+    "d": 12
+   },
+   {
+    "f": "src/ui/columnas-escribir.test.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/ui/columnas.ts",
+    "a": 92,
+    "d": 6
+   },
+   {
+    "f": "src/ui/momentos/direccion.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momentos/foco.test.ts",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/ui/momentos/foco.ts",
+    "a": 30,
+    "d": 5
+   },
+   {
+    "f": "src/ui/momentos/guarda-del-salto.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/juego-y-modo.ts",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/lista-al-lado.ts",
+    "a": 0,
+    "d": 71
+   },
+   {
+    "f": "src/ui/momentos/lista.test.ts",
+    "a": 62,
+    "d": 10
+   },
+   {
+    "f": "src/ui/momentos/modo.ts",
+    "a": 0,
+    "d": 57
+   },
+   {
+    "f": "src/ui/momentos/momentos.test.ts",
+    "a": 391,
+    "d": 408
+   },
+   {
+    "f": "src/ui/momentos/momentos.ts",
+    "a": 543,
+    "d": 455
+   },
+   {
+    "f": "src/ui/momentos/mov-tecla.test.ts",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/mov-tecla.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/nada-mudo.test.ts",
+    "a": 36,
+    "d": 31
+   },
+   {
+    "f": "src/ui/momentos/opciones-y-vuelta.test.ts",
+    "a": 21,
+    "d": 11
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.test.ts",
+    "a": 475,
+    "d": 466
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.ts",
+    "a": 488,
+    "d": 242
+   },
+   {
+    "f": "src/ui/momentos/recargar-y-confirmar.test.ts",
+    "a": 37,
+    "d": 56
+   },
+   {
+    "f": "src/ui/momentos/regla.test.ts",
+    "a": 58,
+    "d": 91
+   },
+   {
+    "f": "src/ui/momentos/regla.ts",
+    "a": 55,
+    "d": 64
+   },
+   {
+    "f": "src/ui/momentos/sin-bandera.test.ts",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/tecla.test.ts",
+    "a": 11,
+    "d": 31
+   },
+   {
+    "f": "src/ui/momentos/todo-listo.ts",
+    "a": 12,
+    "d": 103
+   },
+   {
+    "f": "src/ui/momentos/ya-ganaron.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/movimiento-sin-azar.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/movimiento.test.ts",
+    "a": 443,
+    "d": 0
+   },
+   {
+    "f": "src/ui/movimiento.ts",
+    "a": 615,
+    "d": 0
+   },
+   {
+    "f": "src/ui/participants.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/toque.test.ts",
+    "a": 155,
+    "d": 0
+   },
+   {
+    "f": "src/ui/tras-cambiar.ts",
+    "a": 4,
+    "d": 5
+   },
+   {
+    "f": "src/ui/tutorial-momentos.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/tutorial.ts",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "e5e55b02fded888adcc6c1b6ed62c69221c8f1ce": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T21:50:44Z",
+  "message": "El protocolo v3 por escrito, con sus casos de prueba y su referencia (#684)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/labeler.yml",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/protocolo-v3.md",
+    "a": 473,
+    "d": 0
+   },
+   {
+    "f": "docs/vectors-v3.json",
+    "a": 8097,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/ausencias.ts",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/avisos.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/compat-v2.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/constantes.ts",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/direccion.ts",
+    "a": 87,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/evento.ts",
+    "a": 419,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/firma.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/index.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/lista.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/participaciones.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/ronda.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/seleccion.ts",
+    "a": 88,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/vectores.test.ts",
+    "a": 437,
+    "d": 0
+   }
+  ]
+ },
+ "0c152d238cabc2273cafc0e246319f9d48b2f38f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-20T21:38:04Z",
+  "message": "Dos registros de equipos del mismo día no comparten los cupones (#682)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/equipos/evento.test.ts",
+    "a": 27,
+    "d": 6
+   },
+   {
+    "f": "src/equipos/evento.ts",
+    "a": 23,
+    "d": 6
+   },
+   {
+    "f": "src/equipos/textos.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 145,
+    "d": 4
+   },
+   {
+    "f": "src/ui/equipos-sala.ts",
+    "a": 54,
+    "d": 9
+   }
+  ]
  }
 }
