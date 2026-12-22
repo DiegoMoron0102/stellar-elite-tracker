@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-22T13:13:15+00:00",
+ "generado": "2026-12-22T22:38:32+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13537.28,
-   "per_capita": 13537.28,
-   "commits": 2001,
-   "pts_commits": 13158.28,
+   "total": 13644.01,
+   "per_capita": 13644.01,
+   "commits": 2015,
+   "pts_commits": 13265.01,
    "dias_activos": 74,
    "contribuidores": [
     "GuidoSV7",
@@ -423,7 +423,7 @@
    "2026-12-19": 49.92,
    "2026-12-20": 266.24,
    "2026-12-21": 197.82999999999998,
-   "2026-12-22": 259.15999999999997
+   "2026-12-22": 365.88999999999993
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -670,7 +670,7 @@
    "2026-12-19": 6,
    "2026-12-20": 30,
    "2026-12-21": 21,
-   "2026-12-22": 34
+   "2026-12-22": 48
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -784,6 +784,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "ca92fd4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T20:34:43Z",
+   "msg": "El contrato v3 juega una noche entera en la red de prueba (#819)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6dd604f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T19:58:33Z",
+   "msg": "Un premio en camino que nunca salió se vuelve a mandar, con prueba (#818)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "b0b6774",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T19:23:15Z",
+   "msg": "El servicio de comisiones acota sus frenos y cada sello paga uno solo (#817)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "49b3e30",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T17:52:09Z",
+   "msg": "La aplicación arma, manda y comprueba eventos del contrato v3 (#816)",
+   "pts": 1.0,
+   "nota": "import masivo (82 archivos)"
+  },
+  {
+   "sha": "2fef710",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T17:13:31Z",
+   "msg": "Tocar Entrar siempre contesta, aunque falle internet o Google (#815)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9232ddc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T16:36:08Z",
+   "msg": "El contrato v3 se ensaya entero en una red de Stellar propia (#814)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "16ea670",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T16:24:17Z",
+   "msg": "La página del celular para anotarse, con la cara nueva y apagada (#811)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2ead6c8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T16:16:43Z",
+   "msg": "Los juegos se ven en 3D en todos los aparatos que pueden dibujarlo (#813)",
+   "pts": 1.0,
+   "nota": "import masivo (124 archivos)"
+  },
+  {
+   "sha": "f0e0ee9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T16:08:11Z",
+   "msg": "Otra compu reconoce tu llave, y cancelar nunca lleva a otro lado (#812)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a04b903",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T15:58:38Z",
+   "msg": "Las páginas públicas con la cara nueva, detrás de su variable (#808)",
+   "pts": 1.0,
+   "nota": "import masivo (76 archivos)"
+  },
+  {
+   "sha": "4dfde0e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T15:34:32Z",
+   "msg": "La cerca del corral deja adentro a todas las llamas (#807)",
+   "pts": 8.15,
+   "nota": ""
+  },
+  {
+   "sha": "a736bd4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T14:52:21Z",
+   "msg": "El saldo se revisa entero antes de tocar Sellar (#805)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "58e734c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T13:54:44Z",
+   "msg": "La sala atiende la cuenta que deja quien gana un premio en dólares (#803)",
+   "pts": 5.58,
+   "nota": ""
+  },
+  {
+   "sha": "dd74769",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T13:12:38Z",
+   "msg": "Guardar y finalizar un sorteo sin que la pantalla cambie de idea (#802)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "c587fed",
    "team": "Tinkazo",
