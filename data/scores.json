@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-22T04:53:45+00:00",
+ "generado": "2026-12-22T13:13:15+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13391.38,
-   "per_capita": 13391.38,
-   "commits": 1979,
-   "pts_commits": 13012.38,
+   "total": 13537.28,
+   "per_capita": 13537.28,
+   "commits": 2001,
+   "pts_commits": 13158.28,
    "dias_activos": 74,
    "contribuidores": [
     "GuidoSV7",
@@ -423,7 +423,7 @@
    "2026-12-19": 49.92,
    "2026-12-20": 266.24,
    "2026-12-21": 197.82999999999998,
-   "2026-12-22": 113.25999999999999
+   "2026-12-22": 259.15999999999997
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -670,7 +670,7 @@
    "2026-12-19": 6,
    "2026-12-20": 30,
    "2026-12-21": 21,
-   "2026-12-22": 12
+   "2026-12-22": 34
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -784,6 +784,226 @@
   }
  },
  "commits": [
+  {
+   "sha": "c587fed",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T12:51:12Z",
+   "msg": "El motor del video del sorteo, armado en el propio aparato (#801)",
+   "pts": 1.0,
+   "nota": "import masivo (57 archivos)"
+  },
+  {
+   "sha": "1fd8d5d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T12:34:07Z",
+   "msg": "El contrato v3, cerrado y listo para crear su versión (#800)",
+   "pts": 1.0,
+   "nota": "import masivo (121 archivos)"
+  },
+  {
+   "sha": "fac8ced",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T11:16:05Z",
+   "msg": "La cuenta de quien gana le llega sola a quien le manda el premio (#799)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "af7d06f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T11:04:48Z",
+   "msg": "La foto que se comparte muestra a quien ganó con su premio en alto (#798)",
+   "pts": 1.0,
+   "nota": "import masivo (138 archivos)"
+  },
+  {
+   "sha": "a62da93",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T10:55:46Z",
+   "msg": "La vitrina de juegos en 3D vivo, y el Toborochi de verdad (#797)",
+   "pts": 1.0,
+   "nota": "import masivo (73 archivos)"
+  },
+  {
+   "sha": "3505f0c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T10:45:55Z",
+   "msg": "El blog, con su primera guía: traer tu lista de Luma (#796)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8530e20",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T10:12:26Z",
+   "msg": "La espera es un viaje en micro por ocho lugares, con la gente adentro (#795)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "3a244ec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T10:00:30Z",
+   "msg": "La prueba de la portada en portugués ya no falla de a ratos (#794)",
+   "pts": 4.32,
+   "nota": ""
+  },
+  {
+   "sha": "cc5dd9f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T09:42:37Z",
+   "msg": "La mesa por momentos: nada se pierde y la tecla dice lo que falta (#791)",
+   "pts": 1.0,
+   "nota": "import masivo (60 archivos)"
+  },
+  {
+   "sha": "5118e34",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T09:22:08Z",
+   "msg": "Google encuentra mejor a Tinkazo, y la lista se sube en Excel (#790)",
+   "pts": 1.0,
+   "nota": "import masivo (66 archivos)"
+  },
+  {
+   "sha": "ca5e90b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T08:52:06Z",
+   "msg": "Los personajes finales, con brazos que saludan y festejan (#789)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7348892",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T07:48:09Z",
+   "msg": "Los dibujos de los premios y su catálogo, sin usarlos aún (#787)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ae2a120",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T07:37:43Z",
+   "msg": "Mis sorteos no nombra a quien ganó antes que la sala (#788)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "305efa5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T06:19:38Z",
+   "msg": "Un solo botón de idioma, y la portada en portugués (#783)",
+   "pts": 1.0,
+   "nota": "import masivo (57 archivos)"
+  },
+  {
+   "sha": "a329595",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T06:10:34Z",
+   "msg": "La ruleta se ve en 3D, con la cara de cada persona en su gajo (#785)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8a883f3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:52:39Z",
+   "msg": "Los juegos invitan a gritar juntos y dicen entre cuántos salió (#784)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d4fd60b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:42:37Z",
+   "msg": "Abrir en el navegador siempre contesta y deja una salida (#781)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "753eb6b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:32:53Z",
+   "msg": "El SDK de Stellar sube a la 17.5.0 (#779)",
+   "pts": 4.58,
+   "nota": ""
+  },
+  {
+   "sha": "5939c21",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:21:05Z",
+   "msg": "Comprar un paquete: el QR vuelve al bajar el zoom (#778)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e78ed60",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:12:28Z",
+   "msg": "Pagar un premio propone el monto solo sin dudas (#777)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "f7cd8ef",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T05:03:11Z",
+   "msg": "Lo chico de la noche a la vista, antes de prenderla (#776)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a5871da",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T04:54:01Z",
+   "msg": "El evento del contrato v3 y el plan de cada tanda, sin red (#774)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "bdae5ae",
    "team": "Tinkazo",
