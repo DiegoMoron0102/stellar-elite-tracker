@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-21T23:55:28+00:00",
+ "generado": "2026-12-22T04:53:45+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13273.12,
-   "per_capita": 13273.12,
-   "commits": 1967,
-   "pts_commits": 12899.12,
-   "dias_activos": 73,
+   "total": 13391.38,
+   "per_capita": 13391.38,
+   "commits": 1979,
+   "pts_commits": 13012.38,
+   "dias_activos": 74,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2787.35,
-   "per_capita": 2787.35,
-   "commits": 362,
-   "pts_commits": 2534.35,
-   "dias_activos": 47,
+   "total": 2804.32,
+   "per_capita": 2804.32,
+   "commits": 364,
+   "pts_commits": 2546.32,
+   "dias_activos": 48,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -345,7 +345,8 @@
    "2026-12-13": 7.93,
    "2026-12-15": 3.81,
    "2026-12-20": 32.96,
-   "2026-12-21": 4.17
+   "2026-12-21": 4.17,
+   "2026-12-22": 11.969999999999999
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -421,7 +422,8 @@
    "2026-12-18": 120.42,
    "2026-12-19": 49.92,
    "2026-12-20": 266.24,
-   "2026-12-21": 197.82999999999998
+   "2026-12-21": 197.82999999999998,
+   "2026-12-22": 113.25999999999999
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -590,7 +592,8 @@
    "2026-12-13": 2,
    "2026-12-15": 1,
    "2026-12-20": 6,
-   "2026-12-21": 1
+   "2026-12-21": 1,
+   "2026-12-22": 2
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -666,7 +669,8 @@
    "2026-12-18": 16,
    "2026-12-19": 6,
    "2026-12-20": 30,
-   "2026-12-21": 21
+   "2026-12-21": 21,
+   "2026-12-22": 12
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -780,6 +784,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "bdae5ae",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T04:44:13Z",
+   "msg": "Las alertas de seguridad abiertas, segunda parte (#772)",
+   "pts": 8.46,
+   "nota": ""
+  },
+  {
+   "sha": "4f287b4",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-22T04:36:03Z",
+   "msg": "fix(docs-site): match the footer, Studio command and compact bar to the wireframes (#492) (#541)",
+   "pts": 6.88,
+   "nota": ""
+  },
+  {
+   "sha": "9b65078",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "fercodes",
+   "date": "2026-12-22T04:36:00Z",
+   "msg": "docs(adr): record the ADR-0009 and ADR-0013 decisions and fix acceptance dates (#518) (#543)",
+   "pts": 5.09,
+   "nota": ""
+  },
+  {
+   "sha": "527be31",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T04:32:21Z",
+   "msg": "La capa que habla con el contrato v3, apagada y solo en Prueba (#771)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e2f9cba",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T04:14:32Z",
+   "msg": "El nombre con un toque, y el celular de quien mira más tranquilo (#769)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "afc1e5d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T04:07:09Z",
+   "msg": "El control de presentación baja la lista, y la guardia mira más (#770)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "bfec41f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T03:22:04Z",
+   "msg": "Cuando una red de Stellar se llena, el aviso llega en un solo issue (#768)",
+   "pts": 9.71,
+   "nota": ""
+  },
+  {
+   "sha": "5cdea3a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T03:07:33Z",
+   "msg": "Un ejemplo corto de azar verificable para quien arma contratos (#767)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "48e44e1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T02:53:56Z",
+   "msg": "La espera ya no mueve tarjetas sola más de 5 segundos (#766)",
+   "pts": 6.91,
+   "nota": ""
+  },
+  {
+   "sha": "1968639",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-22T02:44:11Z",
+   "msg": "La cabecera admite texto al 150 % y el auditor fija idioma y equipo (#614)",
+   "pts": 9.4,
+   "nota": ""
+  },
+  {
+   "sha": "082d330",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-22T02:32:14Z",
+   "msg": "La inscripción funciona sin métodos que faltan en Safari 15 (#609)",
+   "pts": 9.35,
+   "nota": ""
+  },
+  {
+   "sha": "8cd443d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T02:18:10Z",
+   "msg": "El módulo que dibuja el personaje de cada persona, sin usarlo aún (#765)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1a58abb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-22T02:07:16Z",
+   "msg": "El panel y la pantalla grande permiten copiar el enlace del QR (#613)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "051a121",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-22T01:57:35Z",
+   "msg": "Un premio de 60 letras con emojis entra entero en la campaña (#764)",
+   "pts": 9.43,
+   "nota": ""
+  },
   {
    "sha": "df62623",
    "team": "Tinkazo",

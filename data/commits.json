@@ -255768,5 +255768,960 @@
     "d": 1
    }
   ]
+ },
+ "4f287b48c75ac218c45408bd80da9d25f9cd8951": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-22T04:36:03Z",
+  "message": "fix(docs-site): match the footer, Studio command and compact bar to the wireframes (#492) (#541)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/css/theme.css",
+    "a": 49,
+    "d": 1
+   },
+   {
+    "f": "docs-site/src/pages/index.js",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "9b650782daa478668fa2e4f4cb72d8db14ddd419": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "fercodes",
+  "date": "2026-12-22T04:36:00Z",
+  "message": "docs(adr): record the ADR-0009 and ADR-0013 decisions and fix acceptance dates (#518) (#543)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0002-agent-registry-on-soroban.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0008-reputation-formula-off-chain.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0009-ratings-after-the-escrow-job-archives.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0012-one-rating-per-client.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0013-keep-rated-jobs-alive-on-chain.md",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "bdae5ae3c614b2e34890e97269c9a166495dbdf4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T04:44:13Z",
+  "message": "Las alertas de seguridad abiertas, segunda parte (#772)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 9,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/sitio-local.mjs",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sitio-local.test.mjs",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/modos/amigo.test.ts",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/modos/amigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/protocol/drand.test.ts",
+    "a": 10,
+    "d": 8
+   },
+   {
+    "f": "src/stellar/wallet-invitada.test.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/wallet-ui.test.ts",
+    "a": 5,
+    "d": 3
+   }
+  ]
+ },
+ "527be31bdaa5eeb49401defc0e9426f70728d64e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T04:32:21Z",
+  "message": "La capa que habla con el contrato v3, apagada y solo en Prueba (#771)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/deployments.json",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/v3/aparatos.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/argumentos.test.ts",
+    "a": 166,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/argumentos.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/avisos.test.ts",
+    "a": 191,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/avisos.ts",
+    "a": 189,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/bandera.test.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/bandera.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/codigo.ts",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/contrato.test.ts",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/contrato.ts",
+    "a": 140,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/errores.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/errores.ts",
+    "a": 95,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/fixtures/ensayo.json",
+    "a": 202,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/fixtures/escritura.json",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/forma.ts",
+    "a": 177,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/lecturas.test.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/lecturas.ts",
+    "a": 105,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/solo-la-v2.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/contrato-v3-aparte.test.ts",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "e2f9cbad255fbc3f1d70027ac2137ac97fd2aec8": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T04:14:32Z",
+  "message": "El nombre con un toque, y el celular de quien mira más tranquilo (#769)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/main.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.base.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/sala/pagina.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espectador-a-la-par.test.ts",
+    "a": 138,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador-cadena.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador-cadena.ts",
+    "a": 22,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espectador-de-a-uno.test.ts",
+    "a": 70,
+    "d": 8
+   },
+   {
+    "f": "src/ui/espectador.test.ts",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 151,
+    "d": 68
+   },
+   {
+    "f": "workers/sala/src/pagina.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "afc1e5d5bd486693064c696a52cf62ff2985d7bf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T04:07:09Z",
+  "message": "El control de presentación baja la lista, y la guardia mira más (#770)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/auditoria-momento.mjs",
+    "a": 92,
+    "d": 59
+   },
+   {
+    "f": "scripts/lib/momento-reglas.d.mts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/momento-reglas.mjs",
+    "a": 118,
+    "d": 1
+   },
+   {
+    "f": "src/momento-celular.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-momento.ts",
+    "a": 112,
+    "d": 89
+   },
+   {
+    "f": "src/ui/momento-auditor.test.ts",
+    "a": 104,
+    "d": 3
+   },
+   {
+    "f": "src/ui/momento-guardia.test.ts",
+    "a": 146,
+    "d": 13
+   },
+   {
+    "f": "src/ui/momento-llave.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momento-red.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momento-sello.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momento-sorteo.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momento-teclas.test.ts",
+    "a": 35,
+    "d": 2
+   },
+   {
+    "f": "src/ui/teclas-de-presentacion.test.ts",
+    "a": 72,
+    "d": 1
+   },
+   {
+    "f": "src/ui/teclas-de-presentacion.ts",
+    "a": 25,
+    "d": 2
+   }
+  ]
+ },
+ "bfec41f10b87303da674b61cda50c56e37e9f676": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T03:22:04Z",
+  "message": "Cuando una red de Stellar se llena, el aviso llega en un solo issue (#768)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/vigilar-red.yml",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "docs/deployments.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/ingreso-propio-inventario.md",
+    "a": 4,
+    "d": 5
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 47,
+    "d": 7
+   },
+   {
+    "f": "scripts/avisar-red.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/aviso-red-issue.mjs",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/aviso-red-issue.test.mjs",
+    "a": 191,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 5,
+    "d": 3
+   }
+  ]
+ },
+ "5cdea3a3d950df905550f78fcfe7338ca40a0a2a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T03:07:33Z",
+  "message": "Un ejemplo corto de azar verificable para quien arma contratos (#767)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "README.es.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "README.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/.gitignore",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/Cargo.lock",
+    "a": 2242,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/Cargo.toml",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/README.es.md",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/README.md",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/rustfmt.toml",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/signature.mjs",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/src/lib.rs",
+    "a": 198,
+    "d": 0
+   },
+   {
+    "f": "examples/drand-randomness/src/test.rs",
+    "a": 252,
+    "d": 0
+   }
+  ]
+ },
+ "48e44e1a74d3499101be19554ad51160ab167127": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T02:53:56Z",
+  "message": "La espera ya no mueve tarjetas sola más de 5 segundos (#766)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/espera-pase.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera.test.ts",
+    "a": 28,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 5,
+    "d": 7
+   }
+  ]
+ },
+ "19686398492dd821971b84f00c48a19142d86d9b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-22T02:44:11Z",
+  "message": "La cabecera admite texto al 150 % y el auditor fija idioma y equipo (#614)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 10,
+    "d": 19
+   },
+   {
+    "f": "scripts/lib/cabecera-fila.mjs",
+    "a": 36,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/cabecera-fila.test.mjs",
+    "a": 110,
+    "d": 2
+   },
+   {
+    "f": "src/portada-empresas-entrada.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/empresas-en-mas.test.ts",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "src/ui/empresas-en-mas.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/ui/menu.ts",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "082d33090448143d65e4e63738f6ecf9bff74144": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-22T02:32:14Z",
+  "message": "La inscripción funciona sin métodos que faltan en Safari 15 (#609)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 9,
+    "d": 8
+   },
+   {
+    "f": "src/compat-navegadores.test.ts",
+    "a": 81,
+    "d": 56
+   },
+   {
+    "f": "src/invisibles.test.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/invisibles.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/paginas-cobro.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/senal-con-plazo.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/alta-oferta.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/cofirma-regla.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/pago-portero.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/stellar/patrocinador.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/plazos-sin-timeout.test.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-lite.ts",
+    "a": 4,
+    "d": 12
+   },
+   {
+    "f": "workers/enlaces/src/conteo.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "workers/enlaces/src/errores.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "8cd443d030415f0fa2c573b73972e44b32b57ef2": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T02:18:10Z",
+  "message": "El módulo que dibuja el personaje de cada persona, sin usarlo aún (#765)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/personajes.md",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/peso-participar.mjs",
+    "a": 12,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/peso-participar.test.mjs",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/clave.test.ts",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/clave.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/color.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/color.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/detalles-del-dibujo.test.ts",
+    "a": 141,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/dibujo.test.ts",
+    "a": 175,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/dibujos.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/figuras.test.ts",
+    "a": 228,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/figuras.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/frontera.test.ts",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/lienzo.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/memoria.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/motor.ts",
+    "a": 149,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/piezas.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/semilla.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/svg.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/tonos.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/vectores.json",
+    "a": 46,
+    "d": 0
+   }
+  ]
+ },
+ "1a58abbbcc17c677b80a30b8f95890a9efa7307d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-22T02:07:16Z",
+  "message": "El panel y la pantalla grande permiten copiar el enlace del QR (#613)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/campana-sala-css.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/campana/campana-sala.css",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-enlace-qr.test.ts",
+    "a": 143,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-enlace-qr.ts",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-grande.test.ts",
+    "a": 113,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-grande.ts",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-personas.test.ts",
+    "a": 114,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 20,
+    "d": 0
+   }
+  ]
+ },
+ "051a12194904ba6cc22c2bd1f23173acb5d7185c": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-22T01:57:35Z",
+  "message": "Un premio de 60 letras con emojis entra entero en la campaña (#764)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturar-vistas.mjs",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-documentacion.test.mjs",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/armar-premio-en-mano.test.ts",
+    "a": 42,
+    "d": 33
+   },
+   {
+    "f": "src/campana/crear/armar.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/estado.ts",
+    "a": 5,
+    "d": 7
+   },
+   {
+    "f": "src/campana/crear/panel-persona-premio.test.ts",
+    "a": 11,
+    "d": 12
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 6,
+    "d": 7
+   },
+   {
+    "f": "src/invisibles.test.ts",
+    "a": 10,
+    "d": 18
+   },
+   {
+    "f": "src/invisibles.ts",
+    "a": 4,
+    "d": 16
+   },
+   {
+    "f": "src/sala/campana-firmar.test.ts",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "src/sala/validar-campana.ts",
+    "a": 5,
+    "d": 22
+   },
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 56,
+    "d": 24
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 5,
+    "d": 9
+   }
+  ]
  }
 }
