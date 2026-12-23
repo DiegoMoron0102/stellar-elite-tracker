@@ -264533,5 +264533,730 @@
     "d": 0
    }
   ]
+ },
+ "54413d115fed06904b55c440f275e4fbe0b4596f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T09:35:18Z",
+  "message": "Quien organiza siempre tiene desde dónde mandar el premio en dólares (#828)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 16,
+    "d": 13
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-persona.test.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/campana/crear/armar.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/campana/crear/bases-persona-dolares.test.ts",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/campana/crear/bases.ts",
+    "a": 18,
+    "d": 3
+   },
+   {
+    "f": "src/campana/crear/panel-con-google.test.ts",
+    "a": 66,
+    "d": 1
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 15,
+    "d": 6
+   },
+   {
+    "f": "src/campana/ganaste-dolares.test.ts",
+    "a": 4,
+    "d": 5
+   },
+   {
+    "f": "src/campana/ganaste-dolares.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/campana/textos-crear.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos-ganaste-dolares.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-codigos.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-mandar-real.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/campana-premio-cuenta.test.ts",
+    "a": 670,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-premio-cuenta.ts",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-premio-en-camino.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-premios.ts",
+    "a": 37,
+    "d": 7
+   },
+   {
+    "f": "src/ui/campana-sala-premios.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 259,
+    "d": 38
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-premio.test.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-que-paga.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/elegir-la-que-paga.test.ts",
+    "a": 285,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-usdc-premio.test.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-usdc.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 53,
+    "d": 14
+   },
+   {
+    "f": "workers/patrocinio/src/pollar.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "8d2b755e624541a2c2d996b951c409dde2eb3b21": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T08:23:14Z",
+  "message": "Salir cierra la cuenta en todas las pestañas sin cortar un sorteo (#827)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "scripts/check-lore.mjs",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/campana/limite.test.ts",
+    "a": 25,
+    "d": 5
+   },
+   {
+    "f": "src/campana/limite.ts",
+    "a": 11,
+    "d": 10
+   },
+   {
+    "f": "src/equipos/textos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/tecla.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/textos.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/pollar-guardado-kit.test.ts",
+    "a": 103,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/pollar-guardado.ts",
+    "a": 262,
+    "d": 26
+   },
+   {
+    "f": "src/stellar/pollar-ocupada.test.ts",
+    "a": 142,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/pollar-ocupada.ts",
+    "a": 131,
+    "d": 27
+   },
+   {
+    "f": "src/stellar/pollar-salir-pendiente.test.ts",
+    "a": 437,
+    "d": 14
+   },
+   {
+    "f": "src/stellar/wallet-pollar-soltar.test.ts",
+    "a": 289,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 98,
+    "d": 5
+   },
+   {
+    "f": "src/styles.css",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/caja-de-fondos.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real-cuenta.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.test.ts",
+    "a": 42,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-comision-real.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-mandar-real.test.ts",
+    "a": 32,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-deposito.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cobro.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cobro.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-chip.test.ts",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-chip.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-sumar.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 11,
+    "d": 7
+   },
+   {
+    "f": "src/ui/cuenta-tapada.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cupo-patrocinio.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-por-guardar.test.ts",
+    "a": 88,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-ya-grabado.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 51,
+    "d": 3
+   },
+   {
+    "f": "src/ui/equipos-sala.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/ui/equipos-sala.ts",
+    "a": 24,
+    "d": 12
+   },
+   {
+    "f": "src/ui/freeze-propia-sin-grande.test.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "src/ui/grabacion-en-curso.ts",
+    "a": 107,
+    "d": 1
+   },
+   {
+    "f": "src/ui/grabacion-en-el-anuncio.test.ts",
+    "a": 88,
+    "d": 0
+   },
+   {
+    "f": "src/ui/grabar-sorteo.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ui/history-cuenta-tapada.test.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ingreso-errores.test.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ingreso-errores.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ingreso-plan-b.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ingreso-plan-b.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momentos/momentos.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/ui/momentos/nada-mudo.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagar-premio-google.test.ts",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagar-premio.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagos-resultado-propia.test.ts",
+    "a": 63,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pagos-resultado.ts",
+    "a": 58,
+    "d": 8
+   },
+   {
+    "f": "src/ui/participants.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red-oficial.test.ts",
+    "a": 32,
+    "d": 3
+   },
+   {
+    "f": "src/ui/red-tecla-cerrada.test.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/ui/salir-cierra-el-proveedor.test.ts",
+    "a": 734,
+    "d": 3
+   },
+   {
+    "f": "src/ui/siguiente-foco.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/tecla-cerrada.test.ts",
+    "a": 237,
+    "d": 0
+   },
+   {
+    "f": "src/ui/tecla-cerrada.ts",
+    "a": 126,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos-amigo-repetido.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 196,
+    "d": 30
+   }
+  ]
+ },
+ "f94d18f8b0b4460aa8eb30fabde0a2ca2528f074": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T07:21:17Z",
+  "message": "Un evento del contrato nuevo cuenta como un solo sorteo (#826)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 47,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 15,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/configuracion.mjs",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/configuracion.test.mjs",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/correr.mjs",
+    "a": 19,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/probar-evento.mjs",
+    "a": 208,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 186,
+    "d": 16
+   },
+   {
+    "f": "workers/patrocinio/src/documentos-lectura.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3-prueba.ts",
+    "a": 141,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3-puerta.test.ts",
+    "a": 137,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3.test.ts",
+    "a": 796,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3.ts",
+    "a": 447,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 55,
+    "d": 11
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca-v3.test.ts",
+    "a": 135,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca-v3.ts",
+    "a": 204,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca.ts",
+    "a": 69,
+    "d": 20
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2-prueba.ts",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2.test.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/mainnet-al-preguntar.txt",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/mainnet.txt",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/testnet-al-preguntar.txt",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/testnet.txt",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 143,
+    "d": 22
+   },
+   {
+    "f": "workers/patrocinio/src/vigilancia.test.ts",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 9,
+    "d": 0
+   }
+  ]
+ },
+ "17880514dc0d1b767bc8400b7bc0d76c7d940890": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T05:26:45Z",
+  "message": "Queda guardado lo que cuesta un sorteo antes de la llave (#825)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/metricas/README.md",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "docs/metricas/linea-de-base-mainnet.json",
+    "a": 266,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/costos-cadena.mjs",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/linea-de-base.mjs",
+    "a": 231,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/linea-de-base.test.mjs",
+    "a": 323,
+    "d": 0
+   },
+   {
+    "f": "scripts/metricas-cadena.mjs",
+    "a": 33,
+    "d": 1
+   }
+  ]
  }
 }

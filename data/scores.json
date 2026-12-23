@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-23T04:03:32+00:00",
+ "generado": "2026-12-23T12:53:38+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13658.63,
-   "per_capita": 13658.63,
-   "commits": 2017,
-   "pts_commits": 13274.63,
+   "total": 13689.63,
+   "per_capita": 13689.63,
+   "commits": 2021,
+   "pts_commits": 13305.63,
    "dias_activos": 75,
    "contribuidores": [
     "GuidoSV7",
@@ -424,7 +424,7 @@
    "2026-12-20": 266.24,
    "2026-12-21": 197.82999999999998,
    "2026-12-22": 365.88999999999993,
-   "2026-12-23": 9.620000000000001
+   "2026-12-23": 40.620000000000005
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -672,7 +672,7 @@
    "2026-12-20": 30,
    "2026-12-21": 21,
    "2026-12-22": 48,
-   "2026-12-23": 2
+   "2026-12-23": 6
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -786,6 +786,46 @@
   }
  },
  "commits": [
+  {
+   "sha": "54413d1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T09:35:18Z",
+   "msg": "Quien organiza siempre tiene desde dónde mandar el premio en dólares (#828)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8d2b755",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T08:23:14Z",
+   "msg": "Salir cierra la cuenta en todas las pestañas sin cortar un sorteo (#827)",
+   "pts": 1.0,
+   "nota": "import masivo (71 archivos)"
+  },
+  {
+   "sha": "f94d18f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T07:21:17Z",
+   "msg": "Un evento del contrato nuevo cuenta como un solo sorteo (#826)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1788051",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T05:26:45Z",
+   "msg": "Queda guardado lo que cuesta un sorteo antes de la llave (#825)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "dd9e1a6",
    "team": "Tinkazo",
