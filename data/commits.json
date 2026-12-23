@@ -264458,5 +264458,80 @@
     "d": 40
    }
   ]
+ },
+ "dd9e1a65127e1e0e5c94314eed296667c1f1e1b3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T03:36:20Z",
+  "message": "La vigilancia de la red avisa solo cuando algo cambia (#823)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/deployments.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/umbrales-red.test.mjs",
+    "a": 14,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/vigilar-red.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/vigilar-red.test.mjs",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "scripts/vigilar-red.base.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/vigilar-red.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/red-umbrales.json",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "827f0ce35d917320a83ff06be2fb52fca0d84c50": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-23T02:34:23Z",
+  "message": "axios pasa a 1.21.1, sin el aviso de seguridad (#822)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "pnpm-workspace.yaml",
+    "a": 1,
+    "d": 0
+   }
+  ]
  }
 }

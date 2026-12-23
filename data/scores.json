@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-22T22:38:32+00:00",
+ "generado": "2026-12-23T04:03:32+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13644.01,
-   "per_capita": 13644.01,
-   "commits": 2015,
-   "pts_commits": 13265.01,
-   "dias_activos": 74,
+   "total": 13658.63,
+   "per_capita": 13658.63,
+   "commits": 2017,
+   "pts_commits": 13274.63,
+   "dias_activos": 75,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -423,7 +423,8 @@
    "2026-12-19": 49.92,
    "2026-12-20": 266.24,
    "2026-12-21": 197.82999999999998,
-   "2026-12-22": 365.88999999999993
+   "2026-12-22": 365.88999999999993,
+   "2026-12-23": 9.620000000000001
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -670,7 +671,8 @@
    "2026-12-19": 6,
    "2026-12-20": 30,
    "2026-12-21": 21,
-   "2026-12-22": 48
+   "2026-12-22": 48,
+   "2026-12-23": 2
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -784,6 +786,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "dd9e1a6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T03:36:20Z",
+   "msg": "La vigilancia de la red avisa solo cuando algo cambia (#823)",
+   "pts": 7.04,
+   "nota": ""
+  },
+  {
+   "sha": "827f0ce",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-23T02:34:23Z",
+   "msg": "axios pasa a 1.21.1, sin el aviso de seguridad (#822)",
+   "pts": 2.58,
+   "nota": ""
+  },
   {
    "sha": "ca92fd4",
    "team": "Tinkazo",
