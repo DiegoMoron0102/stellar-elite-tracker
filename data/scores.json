@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-24T12:57:56+00:00",
+ "generado": "2026-12-24T22:21:06+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13716.63,
-   "per_capita": 13716.63,
-   "commits": 2025,
-   "pts_commits": 13327.63,
+   "total": 13778.11,
+   "per_capita": 13778.11,
+   "commits": 2039,
+   "pts_commits": 13389.11,
    "dias_activos": 76,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 2890.55,
-   "per_capita": 2890.55,
-   "commits": 377,
-   "pts_commits": 2627.55,
+   "total": 2933.72,
+   "per_capita": 2933.72,
+   "commits": 385,
+   "pts_commits": 2670.72,
    "dias_activos": 49,
    "contribuidores": [
     "Pericena",
@@ -347,7 +347,7 @@
    "2026-12-20": 32.96,
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
-   "2026-12-24": 81.23
+   "2026-12-24": 124.39999999999999
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -426,7 +426,7 @@
    "2026-12-21": 197.82999999999998,
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
-   "2026-12-24": 22.0
+   "2026-12-24": 83.48
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -597,7 +597,7 @@
    "2026-12-20": 6,
    "2026-12-21": 1,
    "2026-12-22": 2,
-   "2026-12-24": 13
+   "2026-12-24": 21
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -676,7 +676,7 @@
    "2026-12-21": 21,
    "2026-12-22": 48,
    "2026-12-23": 6,
-   "2026-12-24": 4
+   "2026-12-24": 18
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -790,6 +790,226 @@
   }
  },
  "commits": [
+  {
+   "sha": "c8736cd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T22:01:12Z",
+   "msg": "chore(cli): release 0.2.0 on @puls3_org/sdk 0.3.0 (#531) (#604)",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "d779ede",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T21:58:21Z",
+   "msg": "feat(contracts): add a timelocked upgrade to the Identity Registry (#527) (#603)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "72ac37a",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T21:58:17Z",
+   "msg": "feat(contracts): add an adjustable maximum amount per job to the escrow (#555) (#559)",
+   "pts": 1.0,
+   "nota": "import masivo (188 archivos)"
+  },
+  {
+   "sha": "535e43f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T21:07:34Z",
+   "msg": "Mandar un premio y retirar tienen cada uno su costo (#880)",
+   "pts": 1.0,
+   "nota": "import masivo (92 archivos)"
+  },
+  {
+   "sha": "0cdf295",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T20:59:20Z",
+   "msg": "feat(sdk-ts): accept the rehearsal platform fee on testnet (#592) (#600)",
+   "pts": 6.09,
+   "nota": ""
+  },
+  {
+   "sha": "217a897",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T20:55:06Z",
+   "msg": "chore(sdk-ts): release 0.3.0 (#529) (#578)",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "17c8aad",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T20:50:14Z",
+   "msg": "fix(sdk-ts): accept either manifest hash key in register_full (#531) (#585)",
+   "pts": 5.91,
+   "nota": ""
+  },
+  {
+   "sha": "1ca44fe",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T20:37:27Z",
+   "msg": "El celular anda más fluido y la huella ya no sorprende (#879)",
+   "pts": 1.0,
+   "nota": "import masivo (160 archivos)"
+  },
+  {
+   "sha": "b437433",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T19:34:02Z",
+   "msg": "La portada baja 48 KB menos, dos guías nuevas y páginas más firmes (#878)",
+   "pts": 1.0,
+   "nota": "import masivo (134 archivos)"
+  },
+  {
+   "sha": "ac12339",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T19:13:37Z",
+   "msg": "Se entiende cómo sale cada persona en cuatro juegos (#877)",
+   "pts": 1.0,
+   "nota": "import masivo (70 archivos)"
+  },
+  {
+   "sha": "8ea0905",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T18:55:10Z",
+   "msg": "El cobro con QR de un banco y la cuenta de quien gana, sin prender (#876)",
+   "pts": 1.0,
+   "nota": "import masivo (60 archivos)"
+  },
+  {
+   "sha": "5052643",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T18:36:11Z",
+   "msg": "La música acompaña el sorteo de punta a punta (#875)",
+   "pts": 1.0,
+   "nota": "import masivo (62 archivos)"
+  },
+  {
+   "sha": "2e4b68c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T18:11:10Z",
+   "msg": "La página de precios en dos tarjetas, todavía apagada (#874)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7f5b0cd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T17:42:53Z",
+   "msg": "chore(infra): deploy the web app to the puls3 Cloudflare account (#579) (#580)",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "1687d47",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T17:42:49Z",
+   "msg": "chore(deps): override the vulnerable parse5 and axios versions (#560) (#561)",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "2fc6103",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T16:40:53Z",
+   "msg": "El fondo de la portada se ve nítido en cualquier compu (#870)",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "17884fa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T16:27:58Z",
+   "msg": "El video del sorteo, a la vista de todos (#869)",
+   "pts": 1.0,
+   "nota": "import masivo (85 archivos)"
+  },
+  {
+   "sha": "81cea18",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T15:28:30Z",
+   "msg": "El evento para tu gente pasa a 0,49 (#868)",
+   "pts": 9.78,
+   "nota": ""
+  },
+  {
+   "sha": "e28b967",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T15:16:41Z",
+   "msg": "Las cuentas de premio piden un evento pagado, todavía apagado (#867)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "cadd567",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T15:01:36Z",
+   "msg": "Ninguna página se queda dando vueltas (#866)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a8d2028",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T14:24:19Z",
+   "msg": "La gente de muestra de las páginas sale según su nombre (#865)",
+   "pts": 0.0,
+   "nota": "sin cambios de lineas"
+  },
+  {
+   "sha": "11956f3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T13:57:42Z",
+   "msg": "El personaje de cada persona sale según su nombre (#864)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "2a76cbe",
    "team": "Tinkazo",

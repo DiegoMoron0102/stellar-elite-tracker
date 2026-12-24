@@ -269658,5 +269658,5435 @@
     "d": 1
    }
   ]
+ },
+ "c8736cdeb1c743ea56e0e89713ce7e0dc56070dc": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T22:01:12Z",
+  "message": "chore(cli): release 0.2.0 on @puls3_org/sdk 0.3.0 (#531) (#604)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_cli_ts/package-lock.json",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "d779ede2696161dddbb56dc96f4ca9a546527116": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T21:58:21Z",
+  "message": "feat(contracts): add a timelocked upgrade to the Identity Registry (#527) (#603)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "contracts/Cargo.lock",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/README.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/identity-registry/Cargo.toml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/src/lib.rs",
+    "a": 142,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/identity-registry/src/test.rs",
+    "a": 327,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/execute_upgrade_refuses_without_owner_auth.1.json",
+    "a": 286,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/storage_format_is_pinned.1.json",
+    "a": 487,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_can_be_proposed_and_cancelled_with_events.1.json",
+    "a": 188,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_can_run_on_the_last_ledger_of_its_window.1.json",
+    "a": 284,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_functions_require_the_owner.1.json",
+    "a": 268,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_is_impossible_after_renouncing_ownership.1.json",
+    "a": 133,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_proposal_is_replaced_only_after_it_expires.1.json",
+    "a": 220,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/upgrade_waits_for_the_timelock_and_keeps_every_agent.1.json",
+    "a": 725,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0002-agent-registry-on-soroban.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0018-contract-upgrade-policy.md",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "docs/audits/identity-registry-stellar-8004-drop-in-review.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/verification/527-identity-registry-upgrade.md",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "odd/tasks/identity-registry-upgrade.md",
+    "a": 33,
+    "d": 0
+   }
+  ]
+ },
+ "72ac37a5cd84517b4bcf3d8535cd6bf200233ea8": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T21:58:17Z",
+  "message": "feat(contracts): add an adjustable maximum amount per job to the escrow (#555) (#559)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "contracts/contracts/escrow/src/lib.rs",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/src/test.rs",
+    "a": 163,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/src/test/subcontract.rs",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_claimable_entry_is_bumped_and_kept_alive.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_provider_transfer_still_pays_the_treasury.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_treasury_transfer_still_pays_the_provider.1.json",
+    "a": 221,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_withdraw_reverts_and_the_balance_stays_claimable.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_fee_raised_before_fund_cannot_divert_the_budget.1.json",
+    "a": 145,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_funded_job_at_the_longest_deadline_is_still_live_to_refund.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_job_too_late_to_submit_stays_refundable.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_later_fee_change_keeps_earlier_snapshots.1.json",
+    "a": 153,
+    "d": 9
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_live_proposal_must_be_cancelled_before_another.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_proposed_registry_waits_for_the_timelock.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_registry_change_expires_and_can_then_be_proposed_again.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_submitted_job_past_expiry_settles_by_release_not_refund.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_token_has_no_maximum_until_the_admin_sets_one.1.json",
+    "a": 878,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_change_does_not_move_a_stored_deadline.1.json",
+    "a": 79,
+    "d": 7
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_lowered_after_funding_does_not_shorten_the_approval.1.json",
+    "a": 77,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_raised_after_funding_does_not_block_submit.1.json",
+    "a": 77,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_working_payout_is_never_deferred.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_allows_and_removes_a_token.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_enables_a_fee_and_emits_fee_config_updated.1.json",
+    "a": 144,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_handover_moves_authority.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_sets_the_treasury.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_updates_limits_and_emits_limits_updated.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/agent_without_wallet_is_rejected.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/allow_list_entries_are_bumped_when_they_are_used.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/an_allowed_token_without_a_maximum_cannot_be_funded.1.json",
+    "a": 1365,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/both_failure_layers_fall_back_to_the_claimable_balance.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/both_failure_layers_fall_back_to_the_claimable_balance.2.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/budget_must_be_positive.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/cancelling_an_open_job_moves_no_funds_even_with_a_fee.1.json",
+    "a": 146,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_needs_no_authorization_and_pays_only_the_client.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_refuses_open_jobs_and_double_refunds.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_returns_the_budget_to_the_client_after_expiry.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_returns_the_full_budget_even_with_a_fee.1.json",
+    "a": 146,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_works_exactly_at_expiry_and_not_before.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/client_cancels_an_open_job_without_moving_funds.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/client_cannot_be_the_provider.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_at_max_fee_bps_splits_between_provider_and_treasury.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_defers_the_payout_when_the_provider_cannot_receive.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_requires_a_submitted_job.1.json",
+    "a": 77,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_still_works_after_the_approval_deadline.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_with_a_fee_splits_between_provider_and_treasury.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_with_zero_fee_pays_the_provider_in_full.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_stores_explicit_config.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/create_job_requires_client_authorization.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/create_job_stores_an_open_job_and_emits_job_created.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/deadline_uses_the_submission_time.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/deferred_payouts_accumulate_per_recipient_and_token.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/description_limit_is_256_bytes.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_cannot_be_the_provider.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_equal_to_client_is_accepted.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_rejects_a_funded_job_with_a_full_refund.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_rejects_a_submitted_job_in_the_window_without_a_fee.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/every_setter_needs_the_admin_signature.1.json",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/every_setter_rejects_a_non_admin.1.json",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/expiry_bounds_are_enforced.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_claimable_ttl_for_an_unknown_entry_only_bumps_the_instance.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_claimable_ttl_restores_a_decayed_entry.1.json",
+    "a": 224,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_for_an_unknown_job_only_bumps_the_instance.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_keeps_a_long_funded_job_alive.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_keeps_terminal_jobs_readable.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/failed_create_emits_no_event.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/failed_transitions_emit_no_event.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fee_setter_validates_bps_and_treasury.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_accepts_a_fee_at_or_below_the_clients_maximum.1.json",
+    "a": 148,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_accepts_the_maximum_and_refuses_one_unit_more.1.json",
+    "a": 1275,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_after_expiry_is_refused.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_fails_cleanly_on_insufficient_balance.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_needs_the_client_auth_including_the_token_transfer.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_pulls_the_budget_and_emits_job_funded.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_rejects_a_budget_mismatch.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_rejects_a_fee_above_the_clients_maximum.1.json",
+    "a": 145,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_requires_the_token_to_still_be_allow_listed.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_snapshots_the_fee_in_force_at_fund_time.1.json",
+    "a": 146,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_twice_is_an_invalid_state.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_unknown_job_is_not_found.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/funded_jobs_settle_after_the_token_is_removed_from_the_allow_list.1.json",
+    "a": 86,
+    "d": 14
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/in_flight_jobs_settle_with_no_registry_call.1.json",
+    "a": 91,
+    "d": 19
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/job_ids_are_sequential_and_counted.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/limits_are_validated_against_each_other.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/live_funded_job_is_not_expired_but_an_expired_one_is.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/lowering_max_expiry_affects_only_new_jobs.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/lowering_the_maximum_does_not_affect_funded_jobs.1.json",
+    "a": 1644,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/new_jobs_resolve_the_wallet_from_the_rebound_registry.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/no_limit_allows_a_job_above_the_first_maximum.1.json",
+    "a": 1314,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/nobody_can_withdraw_for_another_recipient.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/non_admin_cannot_change_the_allow_list.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/non_empty_hook_is_rejected_and_nothing_is_stored.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/nothing_to_cancel_or_execute_without_a_proposal.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_client_can_fund.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_client_can_reject_an_open_job.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_evaluator_can_complete.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_evaluator_can_reject_a_funded_job.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_stored_provider_can_submit.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/payee_is_frozen_after_a_registry_wallet_change.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/proposing_the_current_admin_cancels_the_transfer.1.json",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_and_treasury_payouts_are_independent.1.json",
+    "a": 219,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_cannot_reject_a_submitted_job.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_must_match_registry_wallet.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_submits_a_funded_job.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rebinding_the_registry_emits_an_event_and_updates_the_getter.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/refund_paths_conserve_funds.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/reject_after_the_window_is_closed.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/reject_is_final_for_terminal_jobs.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejected_is_final_for_every_function.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejected_job_is_never_reported_expired.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejecting_a_funded_job_refunds_in_full_even_with_a_fee.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejecting_a_submitted_job_leaves_the_contract_empty_even_with_a_fee.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_defers_the_payout_when_the_provider_cannot_receive.1.json",
+    "a": 219,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_is_permissionless_and_pays_fee_and_provider_only.1.json",
+    "a": 147,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_requires_a_submitted_job.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_works_exactly_at_the_deadline_and_not_before.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/set_admin_is_two_step_and_a_typo_loses_nothing.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/set_treasury_does_not_redirect_a_funded_job.1.json",
+    "a": 153,
+    "d": 9
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/silence_pays_the_provider_after_the_deadline.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/state_changing_calls_need_their_caller_signature.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_cannot_exceed_the_remaining_reserve.1.json",
+    "a": 78,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_fee_cannot_exceed_the_parent_snapshot.1.json",
+    "a": 149,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_must_expire_before_its_parent_with_room_to_resume.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_rejected_after_submission_returns_to_the_reserve.1.json",
+    "a": 79,
+    "d": 7
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_completed_child_pays_b_and_stays_paid_when_the_parent_is_rejected.1.json",
+    "a": 80,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_full_tree_conserves_funds_and_keeps_the_reserve_invariants.1.json",
+    "a": 160,
+    "d": 16
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_grandchild_return_skips_a_closed_intermediate_parent.1.json",
+    "a": 80,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_rejected_child_returns_to_the_parent_reserve.1.json",
+    "a": 80,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_released_child_pays_b.1.json",
+    "a": 77,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_window_change_keeps_each_job_on_the_window_it_was_funded_with.1.json",
+    "a": 82,
+    "d": 10
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/an_expired_child_returns_to_the_parent_reserve.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/an_unreceivable_reserve_refund_is_deferred_not_blocking.1.json",
+    "a": 219,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/child_amounts_must_be_valid.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_draws_from_the_parent_reserve.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_requires_the_parent_provider_signature.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/depth_is_limited_to_two.1.json",
+    "a": 80,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_is_fund_with_reserve_zero.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_with_reserve_pulls_budget_plus_reserve_in_one_call.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_with_reserve_refuses_a_negative_reserve_and_keeps_fund_checks.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/lowering_the_maximum_does_not_block_a_child_job.1.json",
+    "a": 1670,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/no_agent_appears_twice_in_an_ancestor_chain.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/only_the_parent_provider_can_create_a_child.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_claim_refund_refunds_budget_and_unspent_reserve.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_complete_pays_a_and_refunds_the_unspent_reserve.1.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_reject_refunds_budget_and_unspent_reserve_and_later_returns_go_to_the_client.1.json",
+    "a": 78,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_child_evaluator_cannot_be_its_provider.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_parent_cannot_submit_while_a_child_is_open.1.json",
+    "a": 79,
+    "d": 7
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_parent_must_be_funded_and_live.1.json",
+    "a": 80,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_provider_must_be_the_agents_registry_wallet.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_reserve_fields_survive_ttl_and_the_parent_ttl_is_bumped.1.json",
+    "a": 76,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_after_expiry_is_refused.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_must_leave_room_for_the_approval_window.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_requires_a_funded_job.1.json",
+    "a": 77,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_admin_cannot_raise_max_expiry_past_the_ceiling.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_client_cannot_reclaim_a_job_whose_payout_was_deferred.1.json",
+    "a": 219,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_client_cannot_reclaim_a_submitted_job_past_expiry.1.json",
+    "a": 75,
+    "d": 3
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.1.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.2.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.3.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.4.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.5.json",
+    "a": 150,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_maximum_counts_budget_plus_reserve.1.json",
+    "a": 1277,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_maximum_must_be_positive.1.json",
+    "a": 806,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_treasury_snapshot_is_removed_when_the_job_ends.1.json",
+    "a": 149,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_window_snapshot_is_removed_once_the_job_no_longer_needs_it.1.json",
+    "a": 78,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/third_party_evaluator_is_stored.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/token_must_be_allow_listed.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/transitions_bump_the_job_and_instance_ttl.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unfunded_expiry_is_derived_not_stored.1.json",
+    "a": 73,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unknown_agent_is_rejected.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unknown_job_is_reported_by_views.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/version_matches_crate_version.1.json",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_needs_the_callers_signature.1.json",
+    "a": 220,
+    "d": 4
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_pays_the_deferred_amount_once_the_provider_can_receive.1.json",
+    "a": 222,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_twice_is_refused.1.json",
+    "a": 222,
+    "d": 6
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_without_a_balance_is_refused.1.json",
+    "a": 216,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_works_after_the_token_leaves_the_allow_list.1.json",
+    "a": 224,
+    "d": 8
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/zero_maximum_accepts_a_zero_fee.1.json",
+    "a": 74,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/admin-multisig.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/escrow-rotation.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/security/escrow-invariants.md",
+    "a": 33,
+    "d": 26
+   },
+   {
+    "f": "openspec/specs/agent-escrow-administration/spec.md",
+    "a": 26,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/agent-escrow-lifecycle/spec.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/testnet-escrow-deployment/spec.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/deploy-escrow-testnet.sh",
+    "a": 33,
+    "d": 4
+   },
+   {
+    "f": "scripts/setup-local-soroban.sh",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/escrow-deploy.test.sh",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/local-soroban.test.sh",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "0cdf29526eb7ec3571c2a018e6aeb4d62c42e09c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T20:59:20Z",
+  "message": "feat(sdk-ts): accept the rehearsal platform fee on testnet (#592) (#600)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/src/guard.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/src/network.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 11,
+    "d": 3
+   }
+  ]
+ },
+ "217a897710dfa68d4eb87eb74cc6daf3eef92424": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T20:55:06Z",
+  "message": "chore(sdk-ts): release 0.3.0 (#529) (#578)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/package-lock.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/package.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "17c8aade9e045829b063a7cb9a67bb01b1ef45c8": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T20:50:14Z",
+  "message": "fix(sdk-ts): accept either manifest hash key in register_full (#531) (#585)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/src/guard.ts",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/test/chain.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 6,
+    "d": 1
+   }
+  ]
+ },
+ "7f5b0cd14d73aba97d61895db86b630ef89ce5ad": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T17:42:53Z",
+  "message": "chore(infra): deploy the web app to the puls3 Cloudflare account (#579) (#580)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/deploy-web.yml",
+    "a": 106,
+    "d": 0
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "docs/operations/cloudflare-handover.md",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "tool/wrangler/package-lock.json",
+    "a": 1712,
+    "d": 0
+   },
+   {
+    "f": "tool/wrangler/package.json",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "1687d4743fb6e6c68b2ffd2c13ced48d808ef25e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T17:42:49Z",
+  "message": "chore(deps): override the vulnerable parse5 and axios versions (#560) (#561)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/package-lock.json",
+    "a": 64,
+    "d": 46
+   },
+   {
+    "f": "docs-site/package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "spikes/x402-dart/reference/package-lock.json",
+    "a": 5,
+    "d": 15
+   },
+   {
+    "f": "spikes/x402-dart/reference/package.json",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "535e43f4fef2539fcd0b842d6e523d1eaf18cc3f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T21:07:34Z",
+  "message": "Mandar un premio y retirar tienen cada uno su costo (#880)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 34,
+    "d": 11
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/campana-comision-aforo.test.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/campana-comision.mjs",
+    "a": 50,
+    "d": 18
+   },
+   {
+    "f": "scripts/campana-comision.test.mjs",
+    "a": 102,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/campana/celular-falso.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/campana/comision-cuenta.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/campana/comision-panel.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/campana/comision-panel.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/campana/conectar.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/campana/demostracion.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/evento-paridad.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/campana/vista-previa.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/comision-en-textos.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/comision-texto-cobro.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/comision-texto.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/comision-texto.ts",
+    "a": 7,
+    "d": 32
+   },
+   {
+    "f": "src/costo-del-envio.test.ts",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "src/costo-del-envio.ts",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "src/costo-del-retiro-portada.ts",
+    "a": 33,
+    "d": 10
+   },
+   {
+    "f": "src/costo-del-retiro.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/costo-del-retiro.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/crear-campana.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "src/evento-en-la-pagina.test.ts",
+    "a": 0,
+    "d": 56
+   },
+   {
+    "f": "src/evento-en-la-pagina.ts",
+    "a": 0,
+    "d": 13
+   },
+   {
+    "f": "src/evento-texto.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/evento-texto.ts",
+    "a": 3,
+    "d": 38
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/idiomas/pt.ts",
+    "a": 13,
+    "d": 3
+   },
+   {
+    "f": "src/numeros-en-las-paginas-build.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/numeros-en-las-paginas-build.ts",
+    "a": 16,
+    "d": 7
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 5,
+    "d": 15
+   },
+   {
+    "f": "src/plata-de-la-pagina.ts",
+    "a": 84,
+    "d": 0
+   },
+   {
+    "f": "src/plata-en-la-pagina.test.ts",
+    "a": 200,
+    "d": 0
+   },
+   {
+    "f": "src/plata-en-la-pagina.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/precios-tarjetas.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/activar-costos.test.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/sala/pago-apartado.test.ts",
+    "a": 71,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/en-el-build.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/lectura.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/paginas/precios.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/precios-nueva.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/comision-config.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/costo-vigente.test.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/costo-vigente.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/costos-config.test.ts",
+    "a": 135,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/costos-config.ts",
+    "a": 128,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/empresa-config.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/empresa-config.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/pago-portero.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/pago-portero.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/premios-build.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/retiro-config.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/retiro-config.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/venta-piloto.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-pago-premio.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-retiro.test.ts",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 15,
+    "d": 10
+   },
+   {
+    "f": "src/textos-html.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-comision-real.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.ts",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 10,
+    "d": 6
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 29,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "src/ui/mandar-usdc-premio.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mandar-usdc-retiro.test.ts",
+    "a": 78,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mandar-usdc-sala.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-usdc.ts",
+    "a": 61,
+    "d": 18
+   },
+   {
+    "f": "src/ui/pagar-premio-billetera.test.ts",
+    "a": 56,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pagar-premio-frenado.test.ts",
+    "a": 141,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagar-premio.ts",
+    "a": 75,
+    "d": 14
+   },
+   {
+    "f": "src/ui/pagos-textos.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 29,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 32,
+    "d": 14
+   },
+   {
+    "f": "workers/patrocinio/src/dos-costos-tabla.test.ts",
+    "a": 222,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-lista.ts",
+    "a": 19,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-servicio.test.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-servicio.ts",
+    "a": 46,
+    "d": 12
+   },
+   {
+    "f": "workers/patrocinio/src/precios-de-la-pagina.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 43,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/src/pago-armado.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 7,
+    "d": 2
+   }
+  ]
+ },
+ "1ca44fe61805cb7fbaad0e3adaa08a051bc0ed16": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T20:37:27Z",
+  "message": "El celular anda más fluido y la huella ya no sorprende (#879)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 43,
+    "d": 4
+   },
+   {
+    "f": ".github/workflows/vigilar-renta.yml",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": ".gitignore",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "scripts/check-renta.mjs",
+    "a": 17,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 14,
+    "d": 9
+   },
+   {
+    "f": "scripts/lib/contador-gl.mjs",
+    "a": 300,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/portero-falso.mjs",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/renta.d.mts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/renta.mjs",
+    "a": 37,
+    "d": 10
+   },
+   {
+    "f": "scripts/lib/renta.test.mjs",
+    "a": 41,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/revision-portero.mjs",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/revision-portero.test.mjs",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/topes-celular.json",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/topes-celular.mjs",
+    "a": 88,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/topes-celular.test.mjs",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "scripts/permiso-en-testnet.mjs",
+    "a": 133,
+    "d": 0
+   },
+   {
+    "f": "scripts/probar-celular.mjs",
+    "a": 175,
+    "d": 0
+   },
+   {
+    "f": "scripts/probar-espera.mjs",
+    "a": 102,
+    "d": 0
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "src/games/largadas/carrera.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/games/largadas/guajojo.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/games/largadas/largadas.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/games/largadas/ruleta.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/largadas/sapo.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/games/largadas/tipos.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d.ts",
+    "a": 15,
+    "d": 7
+   },
+   {
+    "f": "src/games/llamas/carrera-salida-vista.test.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-salida-vista.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/foto-de-llegada-3d.test.ts",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/foto-de-llegada-3d.ts",
+    "a": 11,
+    "d": 14
+   },
+   {
+    "f": "src/games/mide-la-pantalla.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/games/mide-la-pantalla.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 43,
+    "d": 15
+   },
+   {
+    "f": "src/games/previa.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/games/previa.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/armado.test.ts",
+    "a": 148,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/armado.ts",
+    "a": 146,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/bolillas-3d.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/caja.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/caja.ts",
+    "a": 14,
+    "d": 5
+   },
+   {
+    "f": "src/games/tres/gente/vinilo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/motor.ts",
+    "a": 14,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/sapo-3d-escena.test.ts",
+    "a": 31,
+    "d": 7
+   },
+   {
+    "f": "src/games/tres/sapo-3d.ts",
+    "a": 14,
+    "d": 13
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-armado.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/toborochi-3d.ts",
+    "a": 4,
+    "d": 8
+   },
+   {
+    "f": "src/games/tres/trompo-3d.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/has-acotado.test.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/llave/aislamiento.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/llave/ayuda-de-pruebas.ts",
+    "a": 24,
+    "d": 1
+   },
+   {
+    "f": "src/llave/contrato-portero.test.ts",
+    "a": 18,
+    "d": 7
+   },
+   {
+    "f": "src/llave/contrato-portero.ts",
+    "a": 70,
+    "d": 11
+   },
+   {
+    "f": "src/llave/control-vivo.ts",
+    "a": 49,
+    "d": 8
+   },
+   {
+    "f": "src/llave/desbloqueo.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/llave/en-el-build.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/llave/espera.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/llave/fallos.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/llave/fila-de-prueba.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/llave/fila-principal.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/llave/firma.ts",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 722,
+    "d": 6
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 328,
+    "d": 16
+   },
+   {
+    "f": "src/llave/pantalla.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/llave/permiso-aparato.test.ts",
+    "a": 109,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-aparato.ts",
+    "a": 153,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-pagina.ts",
+    "a": 474,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-sello.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-textos.test.ts",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-textos.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso-vista.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso.test.ts",
+    "a": 283,
+    "d": 0
+   },
+   {
+    "f": "src/llave/permiso.ts",
+    "a": 278,
+    "d": 0
+   },
+   {
+    "f": "src/llave/portero-llave.ts",
+    "a": 22,
+    "d": 6
+   },
+   {
+    "f": "src/llave/red-base.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/llave/revision.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/llave/rpc-llave.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/llave/sello-sin-sesion.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/llave/textos.ts",
+    "a": 26,
+    "d": 14
+   },
+   {
+    "f": "src/llave/vista.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/llave/vista.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/crear.css",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/styles.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/terminos-llave.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/aparatos.css",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compra-qr.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/index.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/lugares.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/micro/micro.css",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/paso.test.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/micro/paso.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/viaje/viaje.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/freeze-llave.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-momento.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-propia-sin-grande.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/ui/huella-despues.ts",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "src/ui/huella.css",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "src/ui/huella.test.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/ui/huella.ts",
+    "a": 195,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 473,
+    "d": 10
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 270,
+    "d": 7
+   },
+   {
+    "f": "src/ui/llave-toque-rapido.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momento-llave.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 10,
+    "d": 12
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 18,
+    "d": 10
+   },
+   {
+    "f": "src/ui/mundo/parada.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/textos.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/ventana.ts",
+    "a": 2,
+    "d": 6
+   },
+   {
+    "f": "src/ui/recien-llegada.test.ts",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "src/ui/recien-llegada.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/ui/salir-de-la-llave.ts",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "src/ui/siguiente-huella.test.ts",
+    "a": 87,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente-huella.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 15,
+    "d": 20
+   },
+   {
+    "f": "src/ui/solo-si-cambia.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/ui/solo-si-cambia.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ventanas/contenido.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/vitrina/cuando.test.ts",
+    "a": 49,
+    "d": 2
+   },
+   {
+    "f": "src/ui/vitrina/cuando.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/en-vivo.test.ts",
+    "a": 306,
+    "d": 6
+   },
+   {
+    "f": "src/ui/vitrina/en-vivo.ts",
+    "a": 141,
+    "d": 23
+   },
+   {
+    "f": "src/ui/vitrina/quieta.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 13,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/config-llave.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/config-llave.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/control-vivo.test.ts",
+    "a": 30,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/control-vivo.ts",
+    "a": 49,
+    "d": 8
+   },
+   {
+    "f": "workers/patrocinio/src/llave/estado-llave.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.test.ts",
+    "a": 42,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/llave/index-llave.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/lista-blanca-sello.ts",
+    "a": 36,
+    "d": 11
+   },
+   {
+    "f": "workers/patrocinio/src/llave/permiso-prendido.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/permiso.test.ts",
+    "a": 366,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/permiso.ts",
+    "a": 467,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/renta.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/selladoras.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sellar-montaje-prueba.ts",
+    "a": 12,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sellar-prueba.ts",
+    "a": 102,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/llave/sellar.ts",
+    "a": 68,
+    "d": 12
+   },
+   {
+    "f": "workers/patrocinio/src/llave/topes-llave.test.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/topes-llave.ts",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/wrangler-llave.test.ts",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 4,
+    "d": 0
+   }
+  ]
+ },
+ "b437433296a0eab69b583afea049c98b3ae8ab5a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T19:34:02Z",
+  "message": "La portada baja 48 KB menos, dos guías nuevas y páginas más firmes (#878)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/avisar-buscadores.yml",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "blog/amigo-secreto.html",
+    "a": 347,
+    "d": 0
+   },
+   {
+    "f": "blog/index.html",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "blog/luma.html",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "blog/whatsapp.html",
+    "a": 310,
+    "d": 0
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/blog.md",
+    "a": 71,
+    "d": 3
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "marca.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "public/blog/amigo-secreto-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/amigo-secreto-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/amigo-secreto-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/amigo-secreto-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/amigo-secreto.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/blog-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/blog-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/blog.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/guia-luma-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/guia-luma.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/bolillas-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/sapo-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/trompo-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/wheel-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/juegos/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/live-draw-on-a-phone-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/live-draw-on-a-phone.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/papelitos-amigo-secreto.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/secret-santa-paper-slips.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-en-vivo-en-el-celular-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-en-vivo-en-el-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/whatsapp-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/whatsapp-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/whatsapp-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/whatsapp-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/whatsapp.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/candado.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/canica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/papelito.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/tijera.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/descargas/papelitos-amigo-secreto.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/descargas/secret-santa-paper-slips.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/robots.txt",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "public/tinkazo-avisa-a-los-buscadores-2026.txt",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/avisar-buscadores.mjs",
+    "a": 127,
+    "d": 0
+   },
+   {
+    "f": "scripts/avisar-buscadores.test.mjs",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-paginas.mjs",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "scripts/fotos-del-blog.mjs",
+    "a": 32,
+    "d": 11
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/direcciones-del-sitio.mjs",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/direcciones-sin-vueltas.test.mjs",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/politica-de-guiones.mjs",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vigia-de-carga.test.mjs",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/blog/blog.css",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/blog/blog.test.ts",
+    "a": 160,
+    "d": 21
+   },
+   {
+    "f": "src/blog/blog.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/blog/cara-nueva.css",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "src/blog/cara-nueva.test.ts",
+    "a": 16,
+    "d": 9
+   },
+   {
+    "f": "src/blog/cara-nueva.ts",
+    "a": 9,
+    "d": 13
+   },
+   {
+    "f": "src/blog/copiar.test.ts",
+    "a": 125,
+    "d": 0
+   },
+   {
+    "f": "src/blog/copiar.ts",
+    "a": 143,
+    "d": 0
+   },
+   {
+    "f": "src/blog/cosas/dibujos.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/blog/cosas/huellas.json",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/blog/en-el-build.ts",
+    "a": 190,
+    "d": 37
+   },
+   {
+    "f": "src/blog/en-su-idioma.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/blog/papelitos.test.ts",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "src/blog/papelitos.ts",
+    "a": 269,
+    "d": 0
+   },
+   {
+    "f": "src/blog/piezas.css",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "src/campana/palabras.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/participar.test.ts",
+    "a": 11,
+    "d": 9
+   },
+   {
+    "f": "src/campana/piezas.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/campana/previa.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/campana/previa.ts",
+    "a": 3,
+    "d": 5
+   },
+   {
+    "f": "src/campana/regla-de-hoy-textos.base.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/campana/textos-crear.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/textos.ts",
+    "a": 4,
+    "d": 5
+   },
+   {
+    "f": "src/enlace-corto.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-corto.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/evento-dicho-en-las-paginas.ts",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/evento-en-las-paginas.test.ts",
+    "a": 13,
+    "d": 6
+   },
+   {
+    "f": "src/games/tres/cosas/moldes.ts",
+    "a": 43,
+    "d": 1
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 14,
+    "d": 12
+   },
+   {
+    "f": "src/idioma-botones.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/idioma-de-la-direccion.test.ts",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "src/idioma.ts",
+    "a": 22,
+    "d": 4
+   },
+   {
+    "f": "src/idiomas/pt.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/cuenta.test.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/cuenta.ts",
+    "a": 29,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 189,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 39,
+    "d": 5
+   },
+   {
+    "f": "src/llave/vista.ts",
+    "a": 24,
+    "d": 1
+   },
+   {
+    "f": "src/logo-textos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/modos/bandera.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/modos/bandera.ts",
+    "a": 6,
+    "d": 9
+   },
+   {
+    "f": "src/n.test.ts",
+    "a": 60,
+    "d": 1
+   },
+   {
+    "f": "src/n.ts",
+    "a": 10,
+    "d": 8
+   },
+   {
+    "f": "src/nombre/puertas.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/pagina.test.ts",
+    "a": 11,
+    "d": 4
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/paginas-dicen-lo-de-hoy.test.ts",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "src/pedir-eventos-en-el-build.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/pedir-eventos.test.ts",
+    "a": 286,
+    "d": 0
+   },
+   {
+    "f": "src/pedir-eventos.ts",
+    "a": 174,
+    "d": 0
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/en-el-build.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/lectura.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/piezas.css",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": "src/terminos-llave.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/textos-de-la-herramienta-en-el-build.test.ts",
+    "a": 127,
+    "d": 0
+   },
+   {
+    "f": "src/textos-de-la-herramienta-en-el-build.ts",
+    "a": 167,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-regalo.test.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-sumar.test.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/luma-ayuda.test.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/ui/luma-ayuda.ts",
+    "a": 38,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sin-sorteos-ventana.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sorteo-sin-terminar.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-sorteos.test.ts",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-sorteos.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/traer-archivo.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos-selector.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos.ts",
+    "a": 20,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ventanas/vestir.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/vigia-de-carga.js",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "terminos.html",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "vercel.json",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 56,
+    "d": 8
+   }
+  ]
+ },
+ "ac1233921e906220d9c74fd7786410d6041244b6": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T19:13:37Z",
+  "message": "Se entiende cómo sale cada persona en cuatro juegos (#877)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/carrera.md",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "docs/juegos/guajojo.md",
+    "a": 28,
+    "d": 6
+   },
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/toborochi.md",
+    "a": 18,
+    "d": 3
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-jinetes.test.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-jinetes.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-mapa.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d-sale.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-3d.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-fichas-3d.test.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-fichas-3d.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/games/llamas/carrera-huella.json",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "src/games/llamas/carrera-luz.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-luz.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/carrera-picnic.test.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-picnic.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/carrera-salida-cable.test.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-salida-vista.test.ts",
+    "a": 137,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-salida-vista.ts",
+    "a": 301,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-salida.test.ts",
+    "a": 279,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-salida.ts",
+    "a": 292,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-show.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-show.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-textos.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/carrera.ts",
+    "a": 89,
+    "d": 21
+   },
+   {
+    "f": "src/games/mundo/cuadro-barato.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/games/mundo/de-los-juegos.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/pixi/guajojo-entrada.ts",
+    "a": 16,
+    "d": 3
+   },
+   {
+    "f": "src/games/pixi/guajojo-fichas.test.ts",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/guajojo-fichas.ts",
+    "a": 172,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/guajojo-nombres.test.ts",
+    "a": 31,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/guajojo-nombres.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/guajojo-plan.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/games/pixi/guajojo-salida.test.ts",
+    "a": 347,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/guajojo-salida.ts",
+    "a": 344,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/guajojo-textos.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/guajojo.ts",
+    "a": 168,
+    "d": 53
+   },
+   {
+    "f": "src/games/pixi/kit/anfitrion.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/kit/crear-golpe.test.ts",
+    "a": 15,
+    "d": 4
+   },
+   {
+    "f": "src/games/pixi/kit/crear.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/kit/marcador-vista.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/kit/tipos.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/toborochi-salida.test.ts",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/toborochi-salida.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/toborochi.ts",
+    "a": 18,
+    "d": 5
+   },
+   {
+    "f": "src/games/pixi/wheel-camera-guard.test.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/wheel-cartelitos.test.ts",
+    "a": 36,
+    "d": 6
+   },
+   {
+    "f": "src/games/pixi/wheel-cartelitos.ts",
+    "a": 36,
+    "d": 6
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.test.ts",
+    "a": 88,
+    "d": 8
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.ts",
+    "a": 64,
+    "d": 5
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 38,
+    "d": 11
+   },
+   {
+    "f": "src/games/tres/etiquetas-pixi.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-agua.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-ave.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-escena.test.ts",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-gente.ts",
+    "a": 40,
+    "d": 9
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-mapa.ts",
+    "a": 47,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-monte.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/guajojo-3d-vista.test.ts",
+    "a": 93,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/guajojo-3d.test.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/guajojo-3d.ts",
+    "a": 160,
+    "d": 53
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-armado.test.ts",
+    "a": 29,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-gente.test.ts",
+    "a": 71,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-gente.ts",
+    "a": 73,
+    "d": 15
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-mapa.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/toborochi-3d.ts",
+    "a": 37,
+    "d": 4
+   },
+   {
+    "f": "src/games/tres/wheel-3d-gente.ts",
+    "a": 9,
+    "d": 5
+   },
+   {
+    "f": "src/games/tres/wheel-3d-kermes.test.ts",
+    "a": 20,
+    "d": 2
+   },
+   {
+    "f": "src/video/finales.test.ts",
+    "a": 11,
+    "d": 4
+   }
+  ]
+ },
+ "8ea09058941bb9636dc3119d902d6c3ac4cd36de": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T18:55:10Z",
+  "message": "El cobro con QR de un banco y la cuenta de quien gana, sin prender (#876)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "docs/vectores-dinero.json",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "scripts/ensayo-dinero.mjs",
+    "a": 435,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/ayuda-de-pruebas.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/casa.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/formas.ts",
+    "a": 329,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/leer.test.ts",
+    "a": 442,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/leer.ts",
+    "a": 264,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/llave.test.ts",
+    "a": 126,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/llave.ts",
+    "a": 86,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/papeles.test.ts",
+    "a": 375,
+    "d": 0
+   },
+   {
+    "f": "src/dinero/papeles.ts",
+    "a": 235,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/.gitignore",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/README.md",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/armar.mjs",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/aparato.test.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/aparato.ts",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/entrada.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/estilo.css",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/lugar.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/marcas.test.ts",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/marcas.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/navegador-falso.ts",
+    "a": 74,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/pagina.html",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/pantalla.test.ts",
+    "a": 285,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/pantalla.ts",
+    "a": 244,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/prueba.test.ts",
+    "a": 180,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/prueba.ts",
+    "a": 255,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/resultado.ts",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/textos.test.ts",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/textos.ts",
+    "a": 203,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/pagina/tsconfig.json",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/src/armado.d.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/src/index.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/src/servir.test.ts",
+    "a": 136,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/src/servir.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/tsconfig.json",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "workers/dinero/wrangler.toml",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/cuerpo.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 108,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-lista-dinero.test.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/config-qr.test.ts",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/config-qr.ts",
+    "a": 145,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/correo-qr.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/falso.ts",
+    "a": 126,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/libro-qr.ts",
+    "a": 344,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/montaje-prueba.ts",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/puerta-qr.test.ts",
+    "a": 388,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/puerta-qr.ts",
+    "a": 174,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/qr-banco.test.ts",
+    "a": 778,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/qr-banco.ts",
+    "a": 639,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/quien-qr.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/servicio-qr.test.ts",
+    "a": 76,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/qr-banco/servicio-qr.ts",
+    "a": 161,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 8,
+    "d": 0
+   }
+  ]
+ },
+ "5052643ea0824c02da678746f0a96b6c38640401": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T18:36:11Z",
+  "message": "La música acompaña el sorteo de punta a punta (#875)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/games/mundo/index.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/games/mundo/mundo.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/kit/guion.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/kit/guion.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/sapo-coro.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/sapo.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/iconos.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/celular.test.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/celular.ts",
+    "a": 20,
+    "d": 8
+   },
+   {
+    "f": "src/juntos/mundo/cara.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/cara.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/noche.test.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/mundo/noche.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/music-pistas.test.ts",
+    "a": 67,
+    "d": 1
+   },
+   {
+    "f": "src/music.ts",
+    "a": 161,
+    "d": 11
+   },
+   {
+    "f": "src/musica/acompanar.test.ts",
+    "a": 813,
+    "d": 0
+   },
+   {
+    "f": "src/musica/acompanar.ts",
+    "a": 432,
+    "d": 0
+   },
+   {
+    "f": "src/musica/al-tocar.test.ts",
+    "a": 145,
+    "d": 0
+   },
+   {
+    "f": "src/musica/al-tocar.ts",
+    "a": 77,
+    "d": 0
+   },
+   {
+    "f": "src/musica/cama.test.ts",
+    "a": 205,
+    "d": 0
+   },
+   {
+    "f": "src/musica/cama.ts",
+    "a": 308,
+    "d": 0
+   },
+   {
+    "f": "src/musica/grabar.ts",
+    "a": 199,
+    "d": 0
+   },
+   {
+    "f": "src/musica/pieza.test.ts",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "src/musica/pieza.ts",
+    "a": 234,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/audio-falso.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/pistas-enganche.ts",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "src/sonidos/pistas.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/sound.test.ts",
+    "a": 89,
+    "d": 18
+   },
+   {
+    "f": "src/sound.ts",
+    "a": 71,
+    "d": 24
+   },
+   {
+    "f": "src/styles.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-escena-en-grande.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-numero-tarda.test.ts",
+    "a": 33,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 20,
+    "d": 7
+   },
+   {
+    "f": "src/ui/espectador-espera-viva.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva-pantalla.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/compas.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/micro/index.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/micro.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/paso.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/micro/pulso.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/micro/pulso.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/gamecard-lugar.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/logo-a-tiempo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/modo-ui.ts",
+    "a": 4,
+    "d": 11
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 3,
+    "d": 5
+   },
+   {
+    "f": "src/ui/mundo/stand.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sellando.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show-espectador.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/momentos.ts",
+    "a": 35,
+    "d": 5
+   },
+   {
+    "f": "src/ui/show/que-sigue.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 2,
+    "d": 5
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 52,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sonido-a-mano.test.ts",
+    "a": 136,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sonido-a-mano.ts",
+    "a": 70,
+    "d": 0
+   }
+  ]
+ },
+ "2e4b68cd7dbc1a4364fc82bc21b82059b3ecc6f7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T18:11:10Z",
+  "message": "La página de precios en dos tarjetas, todavía apagada (#874)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/banderas.mjs",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/banderas.test.mjs",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "src/main.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/en-el-build.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/precios-nueva.ts",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/precios-nueva-textos.ts",
+    "a": 196,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/precios-nueva.css",
+    "a": 156,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/precios-nueva.test.ts",
+    "a": 259,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/comision-config.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/empresa-config.test.ts",
+    "a": 142,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/empresa-config.ts",
+    "a": 159,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/venta-piloto.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-premio-chico.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-sumar.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sumar-desde-un-enlace.test.ts",
+    "a": 326,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-desde-un-enlace.ts",
+    "a": 238,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-en-prueba.test.ts",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ya-se-ofrecio.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/precios-de-la-pagina.test.ts",
+    "a": 30,
+    "d": 0
+   }
+  ]
+ },
+ "2fc6103dc54615bc41ec50ff3b50e1de55441503": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T16:40:53Z",
+  "message": "El fondo de la portada se ve nítido en cualquier compu (#870)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/sitio/piezas.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/tema-forzado.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/escenario.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/piezas.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "17884fa9fe400baa3dc628ef148eca2d9364fef1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T16:27:58Z",
+  "message": "El video del sorteo, a la vista de todos (#869)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/video.md",
+    "a": 15,
+    "d": 10
+   },
+   {
+    "f": "scripts/lib/escritura-exclusiones.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/ver-video.mjs",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 16,
+    "d": 11
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 11,
+    "d": 6
+   },
+   {
+    "f": "src/campana/partes-del-celular.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/carga-con-salida.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/confianza-fecha.test.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/evento-desde.test.ts",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/flags.test.ts",
+    "a": 10,
+    "d": 20
+   },
+   {
+    "f": "src/flags.ts",
+    "a": 7,
+    "d": 10
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/main.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/nombre/evento-y-campana.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 40,
+    "d": 12
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 25,
+    "d": 13
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/history-no-coincide.test.ts",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 29,
+    "d": 7
+   },
+   {
+    "f": "src/ui/pantalla-compartir.css",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-compartir.test.ts",
+    "a": 53,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pantalla-compartir.ts",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "src/ui/show/quien-falta.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 3,
+    "d": 36
+   },
+   {
+    "f": "src/ui/show/video-al-lado.test.ts",
+    "a": 89,
+    "d": 24
+   },
+   {
+    "f": "src/ui/video/arranque.ts",
+    "a": 8,
+    "d": 20
+   },
+   {
+    "f": "src/ui/video/boton.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/burbuja.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/video/datos.ts",
+    "a": 4,
+    "d": 7
+   },
+   {
+    "f": "src/ui/video/en-el-show.css",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/en-el-show.test.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/en-el-show.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/en-las-paginas.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/enganches.test.ts",
+    "a": 40,
+    "d": 4
+   },
+   {
+    "f": "src/ui/video/fabrica.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/fabrica.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/video/ico-video.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/lo-comprobado.test.ts",
+    "a": 115,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/lugar.css",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/lugar.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/modulo.ts",
+    "a": 2,
+    "d": 27
+   },
+   {
+    "f": "src/ui/video/oir-el-arranque.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/panel.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/panel.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "src/ui/video/puerta.ts",
+    "a": 38,
+    "d": 7
+   },
+   {
+    "f": "src/ui/video/se-puede.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/sonido-del-toque.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/video/textos.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/ver.css",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/ver.test.ts",
+    "a": 248,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/ver.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/video.css",
+    "a": 5,
+    "d": 25
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 38,
+    "d": 4
+   },
+   {
+    "f": "src/video-camino.ts",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "src/video-desde.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/video/camara.test.ts",
+    "a": 27,
+    "d": 2
+   },
+   {
+    "f": "src/video/camara.ts",
+    "a": 44,
+    "d": 5
+   },
+   {
+    "f": "src/video/codificar.ts",
+    "a": 2,
+    "d": 49
+   },
+   {
+    "f": "src/video/en-el-build.test.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/video/en-el-build.ts",
+    "a": 9,
+    "d": 4
+   },
+   {
+    "f": "src/video/encuadre.test.ts",
+    "a": 150,
+    "d": 0
+   },
+   {
+    "f": "src/video/escena-foto.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/video/escena-gana.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/video/escena-gancho.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/video/escenas.test.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/video/index.test.ts",
+    "a": 59,
+    "d": 5
+   },
+   {
+    "f": "src/video/index.ts",
+    "a": 65,
+    "d": 22
+   },
+   {
+    "f": "src/video/letra.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/video/letra.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/video/lienzo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/video/sonido.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/video/sonido.ts",
+    "a": 16,
+    "d": 6
+   },
+   {
+    "f": "src/video/textos.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/video/tipos.ts",
+    "a": 1,
+    "d": 19
+   },
+   {
+    "f": "src/video/tomas.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/video/tomas.ts",
+    "a": 29,
+    "d": 19
+   },
+   {
+    "f": "src/video/trato.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "81cea184cefc147e6e114709df7fe5077e9a5841": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T15:28:30Z",
+  "message": "El evento para tu gente pasa a 0,49 (#868)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 16,
+    "d": 13
+   },
+   {
+    "f": "src/precio-del-evento.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/compra-demo.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pago-paquete.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cambio-de-precio.test.ts",
+    "a": 156,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.test.ts",
+    "a": 11,
+    "d": 10
+   },
+   {
+    "f": "workers/patrocinio/src/precio-de-hoy-prueba.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/venta-por-unidad.test.ts",
+    "a": 48,
+    "d": 44
+   },
+   {
+    "f": "workers/patrocinio/src/vigilante-cobros.test.ts",
+    "a": 17,
+    "d": 13
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "e28b967ed61543dfa33c1698648e2d5186ee5f25": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T15:16:41Z",
+  "message": "Las cuentas de premio piden un evento pagado, todavía apagado (#867)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/errores/motivos.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/alta-api.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/alta-premio.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-altas.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-altas.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/altas-pagadas.test.ts",
+    "a": 453,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas-pagadas.ts",
+    "a": 213,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas-premio.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/config.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 18,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/index.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 18,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 65,
+    "d": 8
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 8,
+    "d": 0
+   }
+  ]
+ },
+ "cadd5671ea2eb53dcd44c83f457ceaa0b0c90d1e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T15:01:36Z",
+  "message": "Ninguna página se queda dando vueltas (#866)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-vueltas.mjs",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/direcciones-del-sitio.mjs",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/direcciones-sin-vueltas.test.mjs",
+    "a": 163,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vueltas.mjs",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vueltas.test.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/c.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/n.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/n.ts",
+    "a": 11,
+    "d": 5
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "src/sin-vueltas.test.ts",
+    "a": 188,
+    "d": 0
+   },
+   {
+    "f": "src/sin-vueltas.ts",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "a8d2028e0f44ae2b82a15897c524b723e4bf689d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T14:24:19Z",
+  "message": "La gente de muestra de las páginas sale según su nombre (#865)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "public/gente/beto-rojas-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-maya.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-paula-saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-paula.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-rosa-gana.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-rosa.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-sara.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-yola-saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-yola.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/carla-vargas-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/diego-cruz-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/elena-condori-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/grupo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/hugo-choque-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/lucia-paredes-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/nora-flores-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/nora-salazar-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/omar-ortiz-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/paola-torrez-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/rosa-poma-levanta.webp",
+    "a": 0,
+    "d": 0
+   }
+  ]
+ },
+ "11956f3e0ca09a02f5dd966d42010527528f770b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T13:57:42Z",
+  "message": "El personaje de cada persona sale según su nombre (#864)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/personajes.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/aprender-nombres.mjs",
+    "a": 220,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/contornos-piezas.mjs",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/nombres-de-aca.mjs",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/nombres-de-aca.test.mjs",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/campana/cara/cara.test.ts",
+    "a": 20,
+    "d": 4
+   },
+   {
+    "f": "src/campana/cara/cara.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/equipos/equipos-vestida.css",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/games/largadas/largadas.test.ts",
+    "a": 3,
+    "d": 4
+   },
+   {
+    "f": "src/games/llamas/carrera-nada-toca.test.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/gente/cara.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/gente/pelos.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/games/tres/toborochi-3d-gente.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/trompo-3d-cancha.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/personajes/contornos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/personajes/figuras.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/personajes/frontera.test.ts",
+    "a": 13,
+    "d": 8
+   },
+   {
+    "f": "src/personajes/genero.test.ts",
+    "a": 60,
+    "d": 23
+   },
+   {
+    "f": "src/personajes/genero.ts",
+    "a": 52,
+    "d": 119
+   },
+   {
+    "f": "src/personajes/lista.test.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/personajes/lista.ts",
+    "a": 9,
+    "d": 39
+   },
+   {
+    "f": "src/personajes/motor.ts",
+    "a": 8,
+    "d": 10
+   },
+   {
+    "f": "src/personajes/nombres.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/personajes/trazos.test.ts",
+    "a": 21,
+    "d": 5
+   },
+   {
+    "f": "src/personajes/vectores.json",
+    "a": 84,
+    "d": 84
+   },
+   {
+    "f": "src/ui/mundo/peso.test.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/ventanas/peso.test.ts",
+    "a": 3,
+    "d": 3
+   }
+  ]
  }
 }
