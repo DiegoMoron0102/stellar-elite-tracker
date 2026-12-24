@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-24T04:10:29+00:00",
+ "generado": "2026-12-24T12:57:56+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13695.63,
-   "per_capita": 13695.63,
-   "commits": 2022,
-   "pts_commits": 13306.63,
+   "total": 13716.63,
+   "per_capita": 13716.63,
+   "commits": 2025,
+   "pts_commits": 13327.63,
    "dias_activos": 76,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 2876.74,
-   "per_capita": 2876.74,
-   "commits": 375,
-   "pts_commits": 2613.74,
+   "total": 2890.55,
+   "per_capita": 2890.55,
+   "commits": 377,
+   "pts_commits": 2627.55,
    "dias_activos": 49,
    "contribuidores": [
     "Pericena",
@@ -347,7 +347,7 @@
    "2026-12-20": 32.96,
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
-   "2026-12-24": 67.42
+   "2026-12-24": 81.23
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -426,7 +426,7 @@
    "2026-12-21": 197.82999999999998,
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
-   "2026-12-24": 1.0
+   "2026-12-24": 22.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -597,7 +597,7 @@
    "2026-12-20": 6,
    "2026-12-21": 1,
    "2026-12-22": 2,
-   "2026-12-24": 11
+   "2026-12-24": 13
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -676,7 +676,7 @@
    "2026-12-21": 21,
    "2026-12-22": 48,
    "2026-12-23": 6,
-   "2026-12-24": 1
+   "2026-12-24": 4
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -790,6 +790,56 @@
   }
  },
  "commits": [
+  {
+   "sha": "2a76cbe",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T10:38:25Z",
+   "msg": "Tu cuenta dice cada cosa una sola vez y entra en un celular chico (#863)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "04c4348",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T09:23:59Z",
+   "msg": "La espera es un solo viaje, con los lugares bien escritos (#862)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "47c5a45",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T09:11:29Z",
+   "msg": "La campaña de una empresa se ve con toda su marca (#847)",
+   "pts": 1.0,
+   "nota": "import masivo (101 archivos)"
+  },
+  {
+   "sha": "28143cd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T05:53:27Z",
+   "msg": "docs(server): match the tracker docs with what it does (#576) (#577)",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "d898c5b",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T05:53:23Z",
+   "msg": "chore: remove unused files and relocate the friction log (#562)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "ff5f81f",
    "team": "Puls3",
