@@ -265258,5 +265258,3410 @@
     "d": 1
    }
   ]
+ },
+ "ff5f81f9099515e443ae1f5e1ec7b4659a1c43e9": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T03:30:52Z",
+  "message": "fix(server): bound a child job's expiry by its parent's approval window (#553) (#575)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/security/escrow-invariants.md",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "puls3_server/lib/src/chain/escrow_deadline.dart",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/escrow_job_window.dart",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/xdr_invoke_encoder.dart",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/agent_runtime_wiring.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/escrow_subcontract_port.dart",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/subcontract_wiring.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/e2e/support/subcontract_world.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/escrow_subcontract_port_test.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/escrow_job_window_test.dart",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/escrow_subcontract_port_test.dart",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/subcontract_wiring_test.dart",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "d21f2027400f6070de0c7db9e43019c0ed0720e5": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T03:30:34Z",
+  "message": "feat(sdk-ts): add the mainnet configuration and the network guard (#526) (#563)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 45,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/src/errors.ts",
+    "a": 28,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/src/guard.ts",
+    "a": 22,
+    "d": 8
+   },
+   {
+    "f": "puls3_sdk_ts/src/index.ts",
+    "a": 15,
+    "d": 4
+   },
+   {
+    "f": "puls3_sdk_ts/src/key_network.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/src/key_session.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/src/network.ts",
+    "a": 83,
+    "d": 6
+   },
+   {
+    "f": "puls3_sdk_ts/src/sdk.ts",
+    "a": 26,
+    "d": 13
+   },
+   {
+    "f": "puls3_sdk_ts/src/signer.ts",
+    "a": 44,
+    "d": 5
+   },
+   {
+    "f": "puls3_sdk_ts/test/chain.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/test/key_network.test.ts",
+    "a": 319,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/test/network.test.ts",
+    "a": 26,
+    "d": 2
+   }
+  ]
+ },
+ "a33cd27a4b496f576ad93a9c6e1bdf93b0ea0481": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T02:13:12Z",
+  "message": "chore: auto-assign pull requests and their issues to the author (#557)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/scripts/auto-assign.js",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": ".github/scripts/auto-assign.test.js",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/auto-assign.yml",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "4b944ed763aa7d2004203c422c036a3d97a84b8c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T02:13:10Z",
+  "message": "fix(contracts): snapshot the approval window when a job is funded (#552)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "contracts/Cargo.lock",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/Cargo.toml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/src/lib.rs",
+    "a": 45,
+    "d": 14
+   },
+   {
+    "f": "contracts/contracts/escrow/src/test.rs",
+    "a": 54,
+    "d": 2
+   },
+   {
+    "f": "contracts/contracts/escrow/src/test/subcontract.rs",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_lowered_after_funding_does_not_shorten_the_approval.1.json",
+    "a": 1171,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_raised_after_funding_does_not_block_submit.1.json",
+    "a": 1171,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_requires_a_submitted_job.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_keeps_a_long_funded_job_alive.1.json",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_accepts_a_fee_at_or_below_the_clients_maximum.1.json",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_after_expiry_is_refused.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_needs_the_client_auth_including_the_token_transfer.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_pulls_the_budget_and_emits_job_funded.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_snapshots_the_fee_in_force_at_fund_time.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_twice_is_an_invalid_state.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_stored_provider_can_submit.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_requires_a_submitted_job.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/state_changing_calls_need_their_caller_signature.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_cannot_exceed_the_remaining_reserve.1.json",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_fee_cannot_exceed_the_parent_snapshot.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_must_expire_before_its_parent_with_room_to_resume.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_rejected_after_submission_returns_to_the_reserve.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_grandchild_return_skips_a_closed_intermediate_parent.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_rejected_child_returns_to_the_parent_reserve.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_released_child_pays_b.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_window_change_keeps_each_job_on_the_window_it_was_funded_with.1.json",
+    "a": 1775,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/an_expired_child_returns_to_the_parent_reserve.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/child_amounts_must_be_valid.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_draws_from_the_parent_reserve.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_requires_the_parent_provider_signature.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/depth_is_limited_to_two.1.json",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_is_fund_with_reserve_zero.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_with_reserve_pulls_budget_plus_reserve_in_one_call.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/no_agent_appears_twice_in_an_ancestor_chain.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/only_the_parent_provider_can_create_a_child.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_child_evaluator_cannot_be_its_provider.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_parent_must_be_funded_and_live.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_provider_must_be_the_agents_registry_wallet.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_reserve_fields_survive_ttl_and_the_parent_ttl_is_bumped.1.json",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_after_expiry_is_refused.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_window_snapshot_is_removed_once_the_job_no_longer_needs_it.1.json",
+    "a": 1776,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/transitions_bump_the_job_and_instance_ttl.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/zero_maximum_accepts_a_zero_fee.1.json",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0005-align-agent-commerce-with-erc-8183-and-erc-8004.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0011-budget-bearing-escrow-and-agent-subcontracting.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/escrow-rotation.md",
+    "a": 13,
+    "d": 12
+   },
+   {
+    "f": "docs/security/escrow-invariants.md",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "openspec/specs/agent-escrow-administration/spec.md",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "openspec/specs/agent-escrow-lifecycle/spec.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/src/network.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/chain/escrow_deadline.dart",
+    "a": 5,
+    "d": 0
+   }
+  ]
+ },
+ "873c985b7e2981fe58f5f8732c7e3fb95e99320e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-24T01:40:57Z",
+  "message": "docs(adr): decide the mainnet gate, the limit per job and the 3% fee (#523) (#556)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0005-align-agent-commerce-with-erc-8183-and-erc-8004.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 135,
+    "d": 0
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 8,
+    "d": 3
+   }
+  ]
+ },
+ "4c6cabb713e4565134f294f9dad44611305a91ce": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T01:18:07Z",
+  "message": "docs(testing): ask for Stellar CLI 30 in the local environment guide (#295) (#558)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/testing/local-environment.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "77d83720e3ac4baa9b79d6a3b70da81968c1738a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T00:40:14Z",
+  "message": "chore(server): report the CalVer version in /health/check (#534) (#548)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/deploy-server.yml",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/CHANGELOG.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/Dockerfile",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 18,
+    "d": 13
+   },
+   {
+    "f": "puls3_server/lib/server.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/health/app_version.dart",
+    "a": 24,
+    "d": 16
+   },
+   {
+    "f": "puls3_server/lib/src/health/health_endpoint.dart",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/unit/deploy/deploy_sha_test.dart",
+    "a": 27,
+    "d": 15
+   },
+   {
+    "f": "puls3_server/test/unit/health/app_version_test.dart",
+    "a": 31,
+    "d": 13
+   },
+   {
+    "f": "puls3_server/tool/deploy_sha.dart",
+    "a": 16,
+    "d": 9
+   },
+   {
+    "f": "puls3_server/tool/set_deploy_sha.dart",
+    "a": 10,
+    "d": 6
+   }
+  ]
+ },
+ "a744655694a29c4c4e1de2a0c89c8e4d1a8f10cd": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "dependabot[bot]",
+  "date": "2026-12-24T00:40:11Z",
+  "message": "chore(deps): bump hono from 4.13.23 to 4.13.28 in /puls3_mcp_ts (#545)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_mcp_ts/package-lock.json",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "d813c512bb76d5160c19736be98ef79a909623a7": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T00:40:08Z",
+  "message": "refactor(server): keep stellar_dart inside the ledger adapter (#533) (#546)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/stellar_agent_wallet_custody.dart",
+    "a": 7,
+    "d": 8
+   },
+   {
+    "f": "puls3_server/lib/src/agent/usdc_trustline.dart",
+    "a": 2,
+    "d": 20
+   },
+   {
+    "f": "puls3_server/lib/src/auth/wallet_auth_config.dart",
+    "a": 3,
+    "d": 6
+   },
+   {
+    "f": "puls3_server/lib/src/chain/escrow_server_submit.dart",
+    "a": 4,
+    "d": 7
+   },
+   {
+    "f": "puls3_server/lib/src/hire/chain_accounts.dart",
+    "a": 2,
+    "d": 5
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/auth_entry_signer.dart",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/stellar_envelope_codec.dart",
+    "a": 31,
+    "d": 20
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/stellar_key.dart",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/architecture/stellar_dart_import_test.dart",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/auth_entry_signer_test.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/test/unit/ledger/stellar_key_test.dart",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/tool/a2a_studio_hire_testnet.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/tool/rebind_demo_wallets.dart",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "f32d895d9abd3d8c21900eac010100b7fa840ff4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-24T00:32:55Z",
+  "message": "docs(adr): public network support in the SDK and the network guard (#524) (#538)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0010-npm-sdk-signs-with-a-developer-key.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0017-sdk-public-network-and-network-guard.md",
+    "a": 200,
+    "d": 0
+   }
+  ]
+ },
+ "d70aa16982d6a1102db7ca5a7648a58f69073a68": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-24T00:06:57Z",
+  "message": "chore(contracts): bump soroban-sdk to 30.1.0 and drop the heapless ignores (#295) (#544)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/actions/setup-soroban/action.yml",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/.cargo/audit.toml",
+    "a": 5,
+    "d": 24
+   },
+   {
+    "f": "contracts/Cargo.lock",
+    "a": 178,
+    "d": 68
+   },
+   {
+    "f": "contracts/Cargo.toml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/README.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_claimable_entry_is_bumped_and_kept_alive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_provider_transfer_still_pays_the_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_treasury_transfer_still_pays_the_provider.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_failing_withdraw_reverts_and_the_balance_stays_claimable.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_fee_raised_before_fund_cannot_divert_the_budget.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_funded_job_at_the_longest_deadline_is_still_live_to_refund.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_job_too_late_to_submit_stays_refundable.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_later_fee_change_keeps_earlier_snapshots.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_live_proposal_must_be_cancelled_before_another.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_proposed_registry_waits_for_the_timelock.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_registry_change_expires_and_can_then_be_proposed_again.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_submitted_job_past_expiry_settles_by_release_not_refund.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_window_change_does_not_move_a_stored_deadline.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/a_working_payout_is_never_deferred.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_allows_and_removes_a_token.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_enables_a_fee_and_emits_fee_config_updated.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_handover_moves_authority.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_sets_the_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/admin_updates_limits_and_emits_limits_updated.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/agent_without_wallet_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/allow_list_entries_are_bumped_when_they_are_used.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/both_failure_layers_fall_back_to_the_claimable_balance.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/both_failure_layers_fall_back_to_the_claimable_balance.2.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/budget_must_be_positive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/cancelling_an_open_job_moves_no_funds_even_with_a_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_needs_no_authorization_and_pays_only_the_client.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_refuses_open_jobs_and_double_refunds.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_returns_the_budget_to_the_client_after_expiry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_returns_the_full_budget_even_with_a_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/claim_refund_works_exactly_at_expiry_and_not_before.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/client_cancels_an_open_job_without_moving_funds.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/client_cannot_be_the_provider.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_at_max_fee_bps_splits_between_provider_and_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_defers_the_payout_when_the_provider_cannot_receive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_requires_a_submitted_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_still_works_after_the_approval_deadline.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_with_a_fee_splits_between_provider_and_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/complete_with_zero_fee_pays_the_provider_in_full.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_accepts_fee_at_max_fee_bps.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_accepts_max_expiry_at_the_ceiling.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_fee_above_max_fee_bps.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_fee_without_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_max_expiry_above_the_ceiling.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_window_not_below_max_expiry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_zero_approval_window.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_rejects_zero_max_expiry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_stores_different_values_and_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/constructor_stores_explicit_config.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/create_job_requires_client_authorization.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/create_job_stores_an_open_job_and_emits_job_created.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/deadline_uses_the_submission_time.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/deferred_payouts_accumulate_per_recipient_and_token.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/description_limit_is_256_bytes.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_cannot_be_the_provider.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_equal_to_client_is_accepted.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_rejects_a_funded_job_with_a_full_refund.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/evaluator_rejects_a_submitted_job_in_the_window_without_a_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/every_setter_needs_the_admin_signature.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/every_setter_rejects_a_non_admin.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/expiry_bounds_are_enforced.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_claimable_ttl_for_an_unknown_entry_only_bumps_the_instance.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_claimable_ttl_restores_a_decayed_entry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_for_an_unknown_job_only_bumps_the_instance.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_keeps_a_long_funded_job_alive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/extend_ttl_keeps_terminal_jobs_readable.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/failed_create_emits_no_event.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/failed_transitions_emit_no_event.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fee_setter_validates_bps_and_treasury.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_accepts_a_fee_at_or_below_the_clients_maximum.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_after_expiry_is_refused.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_fails_cleanly_on_insufficient_balance.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_needs_the_client_auth_including_the_token_transfer.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_pulls_the_budget_and_emits_job_funded.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_rejects_a_budget_mismatch.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_rejects_a_fee_above_the_clients_maximum.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_requires_the_token_to_still_be_allow_listed.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_snapshots_the_fee_in_force_at_fund_time.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_twice_is_an_invalid_state.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/fund_unknown_job_is_not_found.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/funded_jobs_settle_after_the_token_is_removed_from_the_allow_list.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/in_flight_jobs_settle_with_no_registry_call.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/job_ids_are_sequential_and_counted.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/limits_are_validated_against_each_other.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/live_funded_job_is_not_expired_but_an_expired_one_is.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/lowering_max_expiry_affects_only_new_jobs.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/new_jobs_resolve_the_wallet_from_the_rebound_registry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/nobody_can_withdraw_for_another_recipient.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/non_admin_cannot_change_the_allow_list.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/non_empty_hook_is_rejected_and_nothing_is_stored.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/nothing_to_cancel_or_execute_without_a_proposal.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_client_can_fund.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_client_can_reject_an_open_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_evaluator_can_complete.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_evaluator_can_reject_a_funded_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/only_the_stored_provider_can_submit.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/payee_is_frozen_after_a_registry_wallet_change.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/proposing_the_current_admin_cancels_the_transfer.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_and_treasury_payouts_are_independent.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_cannot_reject_a_submitted_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_must_match_registry_wallet.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/provider_submits_a_funded_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rebinding_the_registry_emits_an_event_and_updates_the_getter.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/refund_paths_conserve_funds.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/registry_links_as_dev_dependency_and_resolves_wallet.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/reject_after_the_window_is_closed.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/reject_is_final_for_terminal_jobs.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejected_is_final_for_every_function.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejected_job_is_never_reported_expired.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejecting_a_funded_job_refunds_in_full_even_with_a_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/rejecting_a_submitted_job_leaves_the_contract_empty_even_with_a_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_defers_the_payout_when_the_provider_cannot_receive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_is_permissionless_and_pays_fee_and_provider_only.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_requires_a_submitted_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/release_works_exactly_at_the_deadline_and_not_before.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/set_admin_is_two_step_and_a_typo_loses_nothing.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/set_treasury_does_not_redirect_a_funded_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/silence_pays_the_provider_after_the_deadline.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/state_changing_calls_need_their_caller_signature.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_cannot_exceed_the_remaining_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_fee_cannot_exceed_the_parent_snapshot.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_must_expire_before_its_parent_with_room_to_resume.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_child_rejected_after_submission_returns_to_the_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_completed_child_pays_b_and_stays_paid_when_the_parent_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_full_tree_conserves_funds_and_keeps_the_reserve_invariants.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_grandchild_return_skips_a_closed_intermediate_parent.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_rejected_child_returns_to_the_parent_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/a_released_child_pays_b.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/an_expired_child_returns_to_the_parent_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/an_unreceivable_reserve_refund_is_deferred_not_blocking.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/child_amounts_must_be_valid.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_draws_from_the_parent_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/create_child_job_requires_the_parent_provider_signature.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/depth_is_limited_to_two.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_is_fund_with_reserve_zero.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_with_reserve_pulls_budget_plus_reserve_in_one_call.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/fund_with_reserve_refuses_a_negative_reserve_and_keeps_fund_checks.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/no_agent_appears_twice_in_an_ancestor_chain.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/only_the_parent_provider_can_create_a_child.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_claim_refund_refunds_budget_and_unspent_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_complete_pays_a_and_refunds_the_unspent_reserve.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/parent_reject_refunds_budget_and_unspent_reserve_and_later_returns_go_to_the_client.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_child_evaluator_cannot_be_its_provider.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_parent_cannot_submit_while_a_child_is_open.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_parent_must_be_funded_and_live.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_provider_must_be_the_agents_registry_wallet.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/subcontract/the_reserve_fields_survive_ttl_and_the_parent_ttl_is_bumped.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_after_expiry_is_refused.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_must_leave_room_for_the_approval_window.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/submit_requires_a_funded_job.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_admin_cannot_raise_max_expiry_past_the_ceiling.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_client_cannot_reclaim_a_job_whose_payout_was_deferred.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_client_cannot_reclaim_a_submitted_job_past_expiry.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.2.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.3.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.4.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_largest_budget_settles_for_several_fee_rates.5.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/the_treasury_snapshot_is_removed_when_the_job_ends.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/third_party_evaluator_is_stored.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/token_client_transfer_accepts_plain_address.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/token_must_be_allow_listed.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/transitions_bump_the_job_and_instance_ttl.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unfunded_expiry_is_derived_not_stored.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unknown_agent_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/unknown_job_is_reported_by_views.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/version_matches_crate_version.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_needs_the_callers_signature.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_pays_the_deferred_amount_once_the_provider_can_receive.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_twice_is_refused.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_without_a_balance_is_refused.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/withdraw_works_after_the_token_leaves_the_allow_list.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/escrow/test_snapshots/test/zero_maximum_accepts_a_zero_fee.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/agent_wallet_lifecycle_with_dual_auth.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/auth_is_enforced_without_mock_all_auths.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/constructor_sets_name_symbol_version_and_zero_agents.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/extend_ttl_refreshes_every_agent_key.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_accept_after_live_until_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_get_owner_returns_the_constructor_admin.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_renounce_clears_the_owner.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_renounce_with_a_pending_transfer_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_transfer_is_two_step_and_only_changes_on_accept.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_transfer_requires_the_current_owner.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_transfer_to_the_current_owner_is_rejected.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/g9_transfer_with_zero_cancels_a_pending_transfer.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_and_update_emit_topics_and_data.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_full_validates_everything_before_writing.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_full_writes_uri_and_metadata_entries.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_mints_sequential_ids_to_caller_with_wallet.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_with_uri_claims_lookup_and_token_uri.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/register_with_uri_rejects_empty_and_duplicate_uris.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/set_agent_uri_rejects_bad_input_and_strangers.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/set_agent_uri_updates_lookup_and_frees_old_uri.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/set_metadata_rejects_new_keys_over_the_limit_but_allows_updates.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/set_metadata_round_trips_and_validates.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/identity-registry/test_snapshots/test/writes_extend_ttl_of_touched_keys.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/placeholder/test_snapshots/test/test.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/a_job_reference_in_tag2_is_stored_and_read_back_verbatim.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/a_poisoned_stored_record_is_skipped_and_the_summary_still_returns.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/a_summary_of_only_poisoned_records_is_empty_not_an_error.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/agent_wallet_cannot_rate_own_agent.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/agent_without_wallet_accepts_client_feedback.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/an_empty_client_list_is_still_an_error.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/append_response_is_open_but_needs_feedback_and_a_uri.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/audit_poc_value_1e30_is_rejected_at_give_feedback.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/feedback_for_unregistered_agent_is_rejected_cross_contract.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/former_agent_wallet_can_rate_after_it_is_replaced.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/give_feedback_stores_and_emits_one_event.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/many_records_at_the_bound_still_sum_without_overflow.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/new_feedback_carries_the_job_reference_uri_and_hash_unchanged.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/normal_values_with_mixed_decimals_still_average_correctly.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/only_the_submitter_can_revoke_their_feedback.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/owner_cannot_rate_own_agent.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/revoke_is_single_use_and_persists_the_flag.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/revoked_records_are_skipped_before_normalization.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/skipped_records_still_use_up_the_summary_read_cap.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/stored_records_whose_negative_sum_overflows_are_skipped_not_fatal.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/stored_records_whose_sum_overflows_are_skipped_not_fatal.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/submitter_auth_is_required_without_mock_all_auths.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/summary_averages_excludes_revoked_and_requires_clients.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/summary_does_not_extend_ttl.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/summary_reads_at_most_max_summary_records.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/the_audit_cumulative_case_is_rejected_at_write_time.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/the_contract_still_accepts_a_rating_with_no_job_reference.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/third_party_responses_are_capped_but_the_agent_can_always_answer.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/upgrade_proposal_and_cancel_emit_events.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/upgrade_proposal_expires_after_its_window.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/value_decimals_and_range_are_checked.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/version_and_identity_registry_are_set.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "contracts/contracts/reputation-registry/test_snapshots/test/wad_bound_accepts_the_limit_and_rejects_one_more_for_every_decimals.1.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docker/e2e-browser/Dockerfile",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "openspec/config.yaml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "4ab0178a43fcfc608109df769ca50273d833bd5b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-24T01:51:55Z",
+  "message": "Tinkazo con cara nueva: la herramienta es un mundo y todo es en 3D (#836)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/auditores.yml",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "README.es.md",
+    "a": 59,
+    "d": 42
+   },
+   {
+    "f": "README.md",
+    "a": 58,
+    "d": 42
+   },
+   {
+    "f": "blog/index.html",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "blog/luma.html",
+    "a": 29,
+    "d": 157
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "costos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 14,
+    "d": 6
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 11,
+    "d": 7
+   },
+   {
+    "f": "docs/blog.md",
+    "a": 56,
+    "d": 10
+   },
+   {
+    "f": "docs/capturas/readme/hero-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/hero.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/importar-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/importar.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/partidas-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/partidas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/resultado-celular-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/resultado-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/verificar-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/verificar.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/cuentas-internas.json",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "docs/deployments.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/epics.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/evento.md",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "docs/ganador-altura.md",
+    "a": 14,
+    "d": 8
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 75,
+    "d": 34
+   },
+   {
+    "f": "docs/juegos/bolillas.md",
+    "a": 67,
+    "d": 37
+   },
+   {
+    "f": "docs/juegos/carrera.md",
+    "a": 65,
+    "d": 10
+   },
+   {
+    "f": "docs/juegos/guajojo.md",
+    "a": 106,
+    "d": 75
+   },
+   {
+    "f": "docs/juegos/pinata.md",
+    "a": 76,
+    "d": 51
+   },
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 54,
+    "d": 51
+   },
+   {
+    "f": "docs/juegos/sapo.md",
+    "a": 48,
+    "d": 20
+   },
+   {
+    "f": "docs/juegos/toborochi.md",
+    "a": 66,
+    "d": 38
+   },
+   {
+    "f": "docs/juegos/trompo.md",
+    "a": 39,
+    "d": 12
+   },
+   {
+    "f": "docs/kit-organizador.md",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "docs/legal.md",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "docs/marca.md",
+    "a": 20,
+    "d": 15
+   },
+   {
+    "f": "docs/metricas/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 19,
+    "d": 17
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 71,
+    "d": 3
+   },
+   {
+    "f": "docs/personajes.md",
+    "a": 90,
+    "d": 18
+   },
+   {
+    "f": "docs/premios-vivos.md",
+    "a": 35,
+    "d": 15
+   },
+   {
+    "f": "docs/protocolo-v3.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/protocolo.md",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "docs/recibo-v3.md",
+    "a": 42,
+    "d": 2
+   },
+   {
+    "f": "docs/sitio.md",
+    "a": 27,
+    "d": 8
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 196,
+    "d": 9
+   },
+   {
+    "f": "docs/video.md",
+    "a": 66,
+    "d": 19
+   },
+   {
+    "f": "equipos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "evento.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "historia.html",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "index.html",
+    "a": 12,
+    "d": 9
+   },
+   {
+    "f": "juegos.html",
+    "a": 18,
+    "d": 8
+   },
+   {
+    "f": "lista.html",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "marca.html",
+    "a": 6,
+    "d": 10
+   },
+   {
+    "f": "muestras/llama-a-imagen.html",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "muestras/retratos.html",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "n.html",
+    "a": 93,
+    "d": 0
+   },
+   {
+    "f": "package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "precios.html",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "public/blog/guia-luma-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/guia-luma.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/luma.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/aplauso.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/boton.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/flecha.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/lista.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/lupa.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/mano.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/planilla.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/cosas/silla.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/beto-rojas-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-ana.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-hugo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-ines.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-maya.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-omar-saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-omar.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-paula-saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-paula.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-rosa-gana.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-rosa.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-sara.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-yola-saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/blog-yola.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/carla-vargas-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/diego-cruz-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/elena-condori-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/grupo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/hugo-choque-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/lucia-paredes-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/nora-flores-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/nora-salazar-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/omar-ortiz-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/paola-torrez-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/gente/rosa-poma-levanta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/candado.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/casi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/duda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/estrella.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/llave.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/iconos/mal.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/bolillas-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/bolillas-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/guajojo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/guajojo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/pinata-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/pinata.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/race-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/race.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/sapo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/toborochi-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/toborochi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/trompo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/wheel-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/carta/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/guajojo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/guajojo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/bolillas-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/guajojo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/guajojo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/pinata-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/pinata.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/race-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/race.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/sapo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/toborochi-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/toborochi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/trompo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/wheel-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/mundo/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/pinata-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/pinata.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/bolillas-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/bolillas-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/bolillas-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/guajojo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/pinata.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/race.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/toborochi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel-360-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel-360.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/portada/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/race-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/race.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/sapo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/bolillas-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/bolillas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/guajojo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/guajojo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/pinata-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/pinata.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/race-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/race.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/sapo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/sapo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/toborochi-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/toborochi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/trompo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/wheel-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/selector/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/toborochi-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/toborochi.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/trompo-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/trompo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/wheel-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/wheel.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/anima-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/anima.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/espera-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/espera.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/festeja-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/festeja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/preocupa-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/preocupa.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/saluda-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/llama/saluda.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/acolman-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/acolman-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/acolman-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cartagena-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cartagena-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cartagena-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cusco-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cusco-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/cusco-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/lapaz-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/lapaz-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/lapaz-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/montevideo-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/montevideo-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/montevideo-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/santacruz-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/santacruz-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/santacruz-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/sucre-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/sucre-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/sucre-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/uyuni-celular-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/uyuni-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/lugares/uyuni-tele.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/banner-mesa-120x40-en.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/banner-mesa-120x40-en.svg",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "public/marca/banner-mesa-120x40-es.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/banner-mesa-120x40-es.svg",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "public/marca/juego-guajojo.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-oruro.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-pinata.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-race.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-sapo.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-toborochi.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/juego-wheel.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-historia-juegos-claro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-historia-juegos-claro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-historia-juegos-oscuro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-historia-juegos-oscuro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-panoramica-juegos-claro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-panoramica-juegos-claro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-panoramica-juegos-oscuro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-panoramica-juegos-oscuro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-post-juegos-claro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-post-juegos-claro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-post-juegos-oscuro-en.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/redes-sponsor-post-juegos-oscuro-es.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/rollup-100x200-en.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/rollup-100x200-en.svg",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "public/marca/rollup-100x200-es.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/rollup-100x200-es.svg",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "public/marca/rollup-85x200-en.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/rollup-85x200-en.svg",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "public/marca/rollup-85x200-es.pdf",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/rollup-85x200-es.svg",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "public/marca/textos-sponsor.txt",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "public/marca/tinkazo-kit-impresos.zip",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/tinkazo-kit-sponsor.zip",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/marca/vista-banner-mesa-120x40-en.svg",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "public/marca/vista-banner-mesa-120x40-es.svg",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "public/marca/vista-rollup-85x200-en.svg",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "public/marca/vista-rollup-85x200-es.svg",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "public/micro/0-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/0.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/1-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/1.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/2-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/2.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/3-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/3.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/4-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/4.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/comun-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/comun.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/placas-g.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/micro/placas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/og-juegos.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/og.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/auris.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/bici.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/bolsa.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/buzo.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/cafe.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/premios-grandes/camara.webp",
+    "a": 0,
+    "d": 0
+   }
+  ]
  }
 }

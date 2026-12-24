@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-23T22:25:52+00:00",
+ "generado": "2026-12-24T04:10:29+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13689.63,
-   "per_capita": 13689.63,
-   "commits": 2021,
-   "pts_commits": 13305.63,
-   "dias_activos": 75,
+   "total": 13695.63,
+   "per_capita": 13695.63,
+   "commits": 2022,
+   "pts_commits": 13306.63,
+   "dias_activos": 76,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2804.32,
-   "per_capita": 2804.32,
-   "commits": 364,
-   "pts_commits": 2546.32,
-   "dias_activos": 48,
+   "total": 2876.74,
+   "per_capita": 2876.74,
+   "commits": 375,
+   "pts_commits": 2613.74,
+   "dias_activos": 49,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -346,7 +346,8 @@
    "2026-12-15": 3.81,
    "2026-12-20": 32.96,
    "2026-12-21": 4.17,
-   "2026-12-22": 11.969999999999999
+   "2026-12-22": 11.969999999999999,
+   "2026-12-24": 67.42
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -424,7 +425,8 @@
    "2026-12-20": 266.24,
    "2026-12-21": 197.82999999999998,
    "2026-12-22": 365.88999999999993,
-   "2026-12-23": 40.620000000000005
+   "2026-12-23": 40.620000000000005,
+   "2026-12-24": 1.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -594,7 +596,8 @@
    "2026-12-15": 1,
    "2026-12-20": 6,
    "2026-12-21": 1,
-   "2026-12-22": 2
+   "2026-12-22": 2,
+   "2026-12-24": 11
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -672,7 +675,8 @@
    "2026-12-20": 30,
    "2026-12-21": 21,
    "2026-12-22": 48,
-   "2026-12-23": 6
+   "2026-12-23": 6,
+   "2026-12-24": 1
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -786,6 +790,126 @@
   }
  },
  "commits": [
+  {
+   "sha": "ff5f81f",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T03:30:52Z",
+   "msg": "fix(server): bound a child job's expiry by its parent's approval window (#553) (#575)",
+   "pts": 9.27,
+   "nota": ""
+  },
+  {
+   "sha": "d21f202",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T03:30:34Z",
+   "msg": "feat(sdk-ts): add the mainnet configuration and the network guard (#526) (#563)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a33cd27",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T02:13:12Z",
+   "msg": "chore: auto-assign pull requests and their issues to the author (#557)",
+   "pts": 8.73,
+   "nota": ""
+  },
+  {
+   "sha": "4b944ed",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T02:13:10Z",
+   "msg": "fix(contracts): snapshot the approval window when a job is funded (#552)",
+   "pts": 1.0,
+   "nota": "import masivo (53 archivos)"
+  },
+  {
+   "sha": "4ab0178",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-24T01:51:55Z",
+   "msg": "Tinkazo con cara nueva: la herramienta es un mundo y todo es en 3D (#836)",
+   "pts": 1.0,
+   "nota": "import masivo (256 archivos)"
+  },
+  {
+   "sha": "873c985",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T01:40:57Z",
+   "msg": "docs(adr): decide the mainnet gate, the limit per job and the 3% fee (#523) (#556)",
+   "pts": 8.24,
+   "nota": ""
+  },
+  {
+   "sha": "4c6cabb",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T01:18:07Z",
+   "msg": "docs(testing): ask for Stellar CLI 30 in the local environment guide (#295) (#558)",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "77d8372",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T00:40:14Z",
+   "msg": "chore(server): report the CalVer version in /health/check (#534) (#548)",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "a744655",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "dependabot[bot]",
+   "date": "2026-12-24T00:40:11Z",
+   "msg": "chore(deps): bump hono from 4.13.23 to 4.13.28 in /puls3_mcp_ts (#545)",
+   "pts": 0.0,
+   "nota": "solo archivos generados"
+  },
+  {
+   "sha": "d813c51",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T00:40:08Z",
+   "msg": "refactor(server): keep stellar_dart inside the ledger adapter (#533) (#546)",
+   "pts": 9.08,
+   "nota": ""
+  },
+  {
+   "sha": "f32d895",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T00:32:55Z",
+   "msg": "docs(adr): public network support in the SDK and the network guard (#524) (#538)",
+   "pts": 8.69,
+   "nota": ""
+  },
+  {
+   "sha": "d70aa16",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-24T00:06:57Z",
+   "msg": "chore(contracts): bump soroban-sdk to 30.1.0 and drop the heapless ignores (#295) (#544)",
+   "pts": 1.0,
+   "nota": "import masivo (237 archivos)"
+  },
   {
    "sha": "54413d1",
    "team": "Tinkazo",
