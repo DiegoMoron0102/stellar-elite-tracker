@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-25T03:54:39+00:00",
+ "generado": "2026-12-25T12:51:07+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13796.11,
-   "per_capita": 13796.11,
-   "commits": 2043,
-   "pts_commits": 13402.11,
+   "total": 13911.11,
+   "per_capita": 13911.11,
+   "commits": 2063,
+   "pts_commits": 13517.11,
    "dias_activos": 77,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3016.7,
-   "per_capita": 3016.7,
-   "commits": 395,
-   "pts_commits": 2748.7,
+   "total": 3042.06,
+   "per_capita": 3042.06,
+   "commits": 398,
+   "pts_commits": 2774.06,
    "dias_activos": 50,
    "contribuidores": [
     "Pericena",
@@ -348,7 +348,7 @@
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
    "2026-12-24": 154.35,
-   "2026-12-25": 48.03
+   "2026-12-25": 73.39
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -428,7 +428,7 @@
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
-   "2026-12-25": 13.0
+   "2026-12-25": 128.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -600,7 +600,7 @@
    "2026-12-21": 1,
    "2026-12-22": 2,
    "2026-12-24": 25,
-   "2026-12-25": 6
+   "2026-12-25": 9
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -680,7 +680,7 @@
    "2026-12-22": 48,
    "2026-12-23": 6,
    "2026-12-24": 18,
-   "2026-12-25": 4
+   "2026-12-25": 24
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -794,6 +794,236 @@
   }
  },
  "commits": [
+  {
+   "sha": "7adb573",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T12:27:57Z",
+   "msg": "Los controles no fallan por culpa de una página ajena ni del azar (#905)",
+   "pts": 9.29,
+   "nota": ""
+  },
+  {
+   "sha": "b24d210",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T12:08:07Z",
+   "msg": "La compu y la pantalla grande, prolijas (#904)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "03c78f6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T11:49:11Z",
+   "msg": "Salir pregunta por la campaña que queda en una compu prestada (#903)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1688f82",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T11:28:09Z",
+   "msg": "El aviso de un enlace cortado sirve a quien lo recibió por mensaje (#901)",
+   "pts": 4.81,
+   "nota": ""
+  },
+  {
+   "sha": "558c812",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T10:51:48Z",
+   "msg": "El ejemplo, Comprobar y el registro de equipos se entienden mejor (#900)",
+   "pts": 1.0,
+   "nota": "import masivo (60 archivos)"
+  },
+  {
+   "sha": "9a884a2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T10:32:14Z",
+   "msg": "Quien pagó su evento siempre puede sortear (#899)",
+   "pts": 1.0,
+   "nota": "import masivo (64 archivos)"
+  },
+  {
+   "sha": "a7433a4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-25T10:13:29Z",
+   "msg": "El enlace de un comprobante se abre por trozos y corta al pasar 8 MB (#871)",
+   "pts": 8.77,
+   "nota": ""
+  },
+  {
+   "sha": "656dbec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T09:51:23Z",
+   "msg": "Sorteos desde un programa o un asistente, en la red de prueba (#898)",
+   "pts": 1.0,
+   "nota": "import masivo (66 archivos)"
+  },
+  {
+   "sha": "09de5cd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-25T09:32:13Z",
+   "msg": "Comprobar yo con 300 celulares a la vez queda medido y con sus topes (#883)",
+   "pts": 9.13,
+   "nota": ""
+  },
+  {
+   "sha": "ed64c7d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-25T09:13:56Z",
+   "msg": "El aviso del QR roto sirve igual a quien se anota y a quien mira (#882)",
+   "pts": 5.0,
+   "nota": ""
+  },
+  {
+   "sha": "fea9b98",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T08:55:32Z",
+   "msg": "Los pagos, los sellos y las salas de los eventos quedan más firmes (#897)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5bc1b31",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T08:35:54Z",
+   "msg": "Quien gana recibe en su cuenta de Tinkazo y nadie le ofrece otra app (#896)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9a03fd0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T07:30:53Z",
+   "msg": "Se entiende cómo sale cada persona en la Piñata, el Sapo y el Trompo (#895)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9d7bf0b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T07:10:47Z",
+   "msg": "El servicio para entrar con tu correo y un código, todavía apagado (#894)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5c6a7ac",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T06:36:50Z",
+   "msg": "Cada persona puede vestir a su personaje (#893)",
+   "pts": 1.0,
+   "nota": "import masivo (110 archivos)"
+  },
+  {
+   "sha": "46ab669",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T05:54:34Z",
+   "msg": "La pantalla de Verificá tu cuenta, construida y apagada (#892)",
+   "pts": 1.0,
+   "nota": "import masivo (86 archivos)"
+  },
+  {
+   "sha": "9c5d094",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T05:12:59Z",
+   "msg": "ci(docs-site): deploy the docs site to Cloudflare Pages (#492) (#608)",
+   "pts": 8.63,
+   "nota": ""
+  },
+  {
+   "sha": "a61ec11",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T05:11:20Z",
+   "msg": "Cinco guías nuevas del blog para hacer un sorteo (#891)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "039debd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T05:01:12Z",
+   "msg": "feat(mcp,app): finish an MCP-started hire in the app with Sign & fund (#525) (#540)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "27f78c9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T05:01:09Z",
+   "msg": "docs(adr): accept ADR-0001 and ADR-0004 and refresh implementation status (#602)",
+   "pts": 6.73,
+   "nota": ""
+  },
+  {
+   "sha": "eb5a1c2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T04:38:46Z",
+   "msg": "El código de quien ganó abre su premio, que lo espera 7 días (#890)",
+   "pts": 1.0,
+   "nota": "import masivo (130 archivos)"
+  },
+  {
+   "sha": "285bd23",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T04:22:24Z",
+   "msg": "Entrar es una sola ventana, con todas las formas a la vista (#889)",
+   "pts": 1.0,
+   "nota": "import masivo (219 archivos)"
+  },
+  {
+   "sha": "bc1ce14",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T04:01:43Z",
+   "msg": "Tu evento tiene nombre y lo de las empresas queda a un toque (#888)",
+   "pts": 1.0,
+   "nota": "import masivo (225 archivos)"
+  },
   {
    "sha": "446e2e0",
    "team": "Tinkazo",
