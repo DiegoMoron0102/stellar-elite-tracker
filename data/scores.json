@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-24T22:21:06+00:00",
+ "generado": "2026-12-25T03:54:39+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13778.11,
-   "per_capita": 13778.11,
-   "commits": 2039,
-   "pts_commits": 13389.11,
-   "dias_activos": 76,
+   "total": 13796.11,
+   "per_capita": 13796.11,
+   "commits": 2043,
+   "pts_commits": 13402.11,
+   "dias_activos": 77,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 2933.72,
-   "per_capita": 2933.72,
-   "commits": 385,
-   "pts_commits": 2670.72,
-   "dias_activos": 49,
+   "total": 3016.7,
+   "per_capita": 3016.7,
+   "commits": 395,
+   "pts_commits": 2748.7,
+   "dias_activos": 50,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -347,7 +347,8 @@
    "2026-12-20": 32.96,
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
-   "2026-12-24": 124.39999999999999
+   "2026-12-24": 154.35,
+   "2026-12-25": 48.03
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -426,7 +427,8 @@
    "2026-12-21": 197.82999999999998,
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
-   "2026-12-24": 83.48
+   "2026-12-24": 83.48,
+   "2026-12-25": 13.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -597,7 +599,8 @@
    "2026-12-20": 6,
    "2026-12-21": 1,
    "2026-12-22": 2,
-   "2026-12-24": 21
+   "2026-12-24": 25,
+   "2026-12-25": 6
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -676,7 +679,8 @@
    "2026-12-21": 21,
    "2026-12-22": 48,
    "2026-12-23": 6,
-   "2026-12-24": 18
+   "2026-12-24": 18,
+   "2026-12-25": 4
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -790,6 +794,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "446e2e0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T02:16:08Z",
+   "msg": "El servicio para verificar tu cuenta, construido y apagado (#887)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d6b7b8e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-25T01:58:03Z",
+   "msg": "docs(security): record the treasury, the 3% fee and a test hire that pays it (#528) (#615)",
+   "pts": 6.29,
+   "nota": ""
+  },
+  {
+   "sha": "1d1377a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T01:45:13Z",
+   "msg": "Cuatro guías nuevas del blog y la carrera de noche en el Salar (#886)",
+   "pts": 1.0,
+   "nota": "import masivo (183 archivos)"
+  },
+  {
+   "sha": "fd61f80",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-25T01:30:19Z",
+   "msg": "feat(web): add link previews, crawlable text and a clearer message (#610) (#614)",
+   "pts": 9.02,
+   "nota": ""
+  },
+  {
+   "sha": "855a224",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T01:16:26Z",
+   "msg": "chore(ci): report weekly the merged work whose issues are still open (#612) (#613)",
+   "pts": 7.91,
+   "nota": ""
+  },
+  {
+   "sha": "d80ab27",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T01:16:23Z",
+   "msg": "docs: record the acceptance check of the client reputation and the job maximum (#535, #555) (#611)",
+   "pts": 6.21,
+   "nota": ""
+  },
+  {
+   "sha": "0311719",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T01:03:15Z",
+   "msg": "Mirá un sorteo real, y comprobar uno es pegar el enlace (#885)",
+   "pts": 1.0,
+   "nota": "import masivo (99 archivos)"
+  },
+  {
+   "sha": "c2ea77f",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-25T00:27:36Z",
+   "msg": "test(contracts): add property tests of the escrow invariants (#565) (#583)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6e464db",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-25T00:27:17Z",
+   "msg": "docs(security): record the testnet multisig rehearsal and the escrow 0.3.0 deploy (#528) (#609)",
+   "pts": 8.6,
+   "nota": ""
+  },
+  {
+   "sha": "e06bcac",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T00:17:27Z",
+   "msg": "La herramienta queda con lo justo a la vista (#884)",
+   "pts": 1.0,
+   "nota": "import masivo (151 archivos)"
+  },
+  {
+   "sha": "67ba178",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T23:37:46Z",
+   "msg": "docs: record the restore cost and close four settled issues (#591)",
+   "pts": 3.58,
+   "nota": ""
+  },
+  {
+   "sha": "17edd39",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T23:37:43Z",
+   "msg": "feat(domain): count a client's rejects from submitted against its reputation (#535) (#582)",
+   "pts": 8.94,
+   "nota": ""
+  },
+  {
+   "sha": "8bbbaf7",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-24T22:49:04Z",
+   "msg": "fix(docs-site): retry font downloads after a temporary failure (#492) (#606)",
+   "pts": 7.43,
+   "nota": ""
+  },
+  {
+   "sha": "2f17499",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-24T22:26:07Z",
+   "msg": "feat(server): register agents with a salted manifest hash and ADR-0004 keys (#531) (#539)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "c8736cd",
    "team": "Puls3",
