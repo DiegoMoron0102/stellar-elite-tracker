@@ -284843,5 +284843,4290 @@
     "d": 3
    }
   ]
+ },
+ "817b5c30290ec7705e71313f438f5e4e01f7564c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-25T19:00:46Z",
+  "message": "fix(server): prepare an expired agent update again (#607) (#623)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_server/lib/src/studio/studio_deploy_service.dart",
+    "a": 22,
+    "d": 13
+   },
+   {
+    "f": "puls3_server/test/studio/studio_deploy_service_test.dart",
+    "a": 204,
+    "d": 1
+   }
+  ]
+ },
+ "d4dfbb8b6ae0af08d2a0073fa6eb613a2989c66a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-25T19:00:43Z",
+  "message": "feat(mcp): choose the network and serve the catalog on both (#529) (#619)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0017-sdk-public-network-and-network-guard.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/package-lock.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "puls3_mcp_ts/package.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_mcp_ts/src/bin/puls3-mcp.ts",
+    "a": 47,
+    "d": 13
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 47,
+    "d": 3
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 86,
+    "d": 1
+   }
+  ]
+ },
+ "8bc9077f0d8eb610e879700f03313ff9de0df0fa": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "fercodes",
+  "date": "2026-12-25T15:54:44Z",
+  "message": "feat(server): list only Studio and reviewed agents at launch (#564) (#605)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/agent_catalog_wiring.dart",
+    "a": 16,
+    "d": 8
+   },
+   {
+    "f": "puls3_server/lib/src/agent/allowlist_catalog_reader.dart",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/catalog_allowlist.dart",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/custodied_wallets.dart",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/hidden_agents.dart",
+    "a": 5,
+    "d": 16
+   },
+   {
+    "f": "puls3_server/lib/src/agent/registry_id_list.dart",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_service.dart",
+    "a": 24,
+    "d": 4
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_services.dart",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/agent_runtime_wiring.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/child_agent_lookup.dart",
+    "a": 10,
+    "d": 6
+   },
+   {
+    "f": "puls3_server/test/e2e/support/subcontract_world.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/hire/hire_endpoint_test.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/hire/hire_terms_test.dart",
+    "a": 38,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/test/integration/catalog_allowlist_test.dart",
+    "a": 123,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/agent/agent_catalog_wiring_test.dart",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/agent/allowlist_catalog_reader_test.dart",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/agent/catalog_allowlist_test.dart",
+    "a": 133,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/hire/hire_service_create_test.dart",
+    "a": 76,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/child_agent_lookup_test.dart",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "764e57746a13260e11ed8ef1c0263e458fb2f2dd": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-25T15:50:58Z",
+  "message": "feat(server): x402 provider payment port (#275) (#587)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_server/lib/src/agent/custodied_payment_signers.dart",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/stellar_key.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/provider_payment_port.dart",
+    "a": 166,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/payment_rpc.dart",
+    "a": 141,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/payment_signer.dart",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/sac_transfer.dart",
+    "a": 289,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/terms.dart",
+    "a": 162,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/x402_client.dart",
+    "a": 301,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402/x402_xdr.dart",
+    "a": 99,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/x402_provider_payment.dart",
+    "a": 109,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/payment_rpc_test.dart",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/sac_transfer_test.dart",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/x402_client_test.dart",
+    "a": 201,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/x402_provider_payment_test.dart",
+    "a": 442,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/x402_support.dart",
+    "a": 202,
+    "d": 0
+   }
+  ]
+ },
+ "190b41defb25e42f1a08bb0623e5795df343bb07": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-25T15:50:13Z",
+  "message": "docs(security): record the Identity Registry upgrade on testnet (#527) (#617)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0018-contract-upgrade-policy.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/verification/527-identity-registry-upgrade.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "docs/verification/528-multisig-accounts.md",
+    "a": 5,
+    "d": 5
+   }
+  ]
+ },
+ "2f3111f25888242f6c938ab4d1e22a62fe3e111f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T21:42:41Z",
+  "message": "La música de los juegos no carga al celular con notas que ya sonaron (#923)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/juegos.md",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-musica-identica.mjs",
+    "a": 210,
+    "d": 0
+   },
+   {
+    "f": "src/confirmado/momento.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/music-respaldos.test.ts",
+    "a": 405,
+    "d": 0
+   },
+   {
+    "f": "src/music-suelta-traza.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/music-traza.ts",
+    "a": 35,
+    "d": 1
+   },
+   {
+    "f": "src/music.ts",
+    "a": 59,
+    "d": 23
+   },
+   {
+    "f": "src/musica/acompanar.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/musica/como-sono.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/audio-falso.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/carrera-uso.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/suelta-todo.test.ts",
+    "a": 162,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/suelta.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/suelta.ts",
+    "a": 84,
+    "d": 0
+   },
+   {
+    "f": "src/sound.ts",
+    "a": 43,
+    "d": 7
+   }
+  ]
+ },
+ "30d3f6b7c8579eab50ac6a2dcd1c6782e0bed672": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T21:19:53Z",
+  "message": "El ensayo de los servicios se corre con un botón en GitHub (#922)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": ".github/workflows/ensayo-servicios.yml",
+    "a": 77,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 37,
+    "d": 6
+   },
+   {
+    "f": "scripts/ensayo-servicios.mjs",
+    "a": 117,
+    "d": 0
+   },
+   {
+    "f": "scripts/ensayo-servicios.test.mjs",
+    "a": 401,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/ensayo-servicios.mjs",
+    "a": 204,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/wrangler-local.mjs",
+    "a": 12,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/wrangler-local.test.mjs",
+    "a": 23,
+    "d": 8
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "workers/patrocinio/probar.mjs",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/aislamiento.test.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/armado.mjs",
+    "a": 50,
+    "d": 29
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "workers/sala/prueba-local/armado.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/prueba-local/armado.test.mjs",
+    "a": 84,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "2fab6a3b9fa11b6ed577d5d70e0c0e0e7f31bbe0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T20:52:46Z",
+  "message": "La revisión tarda la mitad y mira el formato del contrato (#919)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 66,
+    "d": 26
+   },
+   {
+    "f": "contracts/raffle/src/test.rs",
+    "a": 36,
+    "d": 9
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/carrera.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/check-paginas.mjs",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/partes.mjs",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/partes.test.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/pruebas-parejas.d.mts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/pruebas-parejas.mjs",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/pruebas-parejas.test.mjs",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/segundos-de-las-pruebas.json",
+    "a": 182,
+    "d": 0
+   },
+   {
+    "f": "scripts/probar-celular.mjs",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/games/llamas/carrera-marcha-pases.test.ts",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-marcha-punta.test.ts",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-marcha.test.ts",
+    "a": 4,
+    "d": 102
+   },
+   {
+    "f": "src/games/llamas/carrera-piedritas-prueba.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-piedritas.test.ts",
+    "a": 5,
+    "d": 207
+   },
+   {
+    "f": "src/games/llamas/carrera-tropiezo.test.ts",
+    "a": 165,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/noche-de-quien.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 4,
+    "d": 0
+   }
+  ]
+ },
+ "46cf87cd11df8aa43c0c78629404df587c77b242": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T20:37:54Z",
+  "message": "En Precios, el cupón se pide con un botón y el logo dice la verdad (#921)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "precios.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/correo-en-el-navegador.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/evento-en-las-paginas.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/pedir-eventos.ts",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "src/sitio/paginas/precios.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/pedir-cupon.test.ts",
+    "a": 149,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/pedir-cupon.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/precios.css",
+    "a": 6,
+    "d": 2
+   }
+  ]
+ },
+ "905219da94a223665967140b21fbfa2ba0435abf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T20:16:42Z",
+  "message": "El botón Comprobalo, para la página de cualquiera (#920)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/README.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "packages/check-built.mjs",
+    "a": 85,
+    "d": 5
+   },
+   {
+    "f": "packages/check/README.es.md",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "packages/check/README.md",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "packages/check/examples/index.html",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "packages/check/package.json",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/button-words.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/element.test.ts",
+    "a": 349,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/element.ts",
+    "a": 233,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/language.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/more.test.ts",
+    "a": 454,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/more.ts",
+    "a": 122,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/repeated.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/site-link.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/styles.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/tinkazo-check.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/view.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/words.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "packages/check/tsconfig.json",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "packages/check/vite.config.ts",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/verify.ts",
+    "a": 14,
+    "d": 3
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/seals-contratos.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/seals.ts",
+    "a": 11,
+    "d": 6
+   }
+  ]
+ },
+ "8c52a449554604f6494fa1de8a3f8b4af6bb6040": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T19:56:51Z",
+  "message": "Escribinos a la vista en todas las páginas y en Ayuda (#918)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "c.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "confirmar.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "costos.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/marca.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "equipos.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "evento.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "historia.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "index.html",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "juegos.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "lista.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "marca.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "n.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "precios.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "public/404.html",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "public/verificado.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "public/verificado.js",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-paginas.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/enlaces-del-pie.mjs",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/enlaces-del-pie.test.mjs",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/pie-corto.mjs",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/pie-corto.test.mjs",
+    "a": 31,
+    "d": 28
+   },
+   {
+    "f": "scripts/lib/politica-de-guiones.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "seguridad.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "sorteo-para-meetup.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "sorteo-verificable.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/blog/cara-nueva.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/campana/crear/panel.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/escribinos.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/idiomas/pt.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/marca-de-empresa/mapa.css",
+    "a": 22,
+    "d": 3
+   },
+   {
+    "f": "src/marca-de-empresa/mapa.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/marca-de-empresa/recorrido.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/pie-corto.test.ts",
+    "a": 43,
+    "d": 11
+   },
+   {
+    "f": "src/pie.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/crear.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/marco.css",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/piezas.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/como-se-usa.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/ventanas.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/verificado-pagina.test.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "terminos.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "verificar.html",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "72c0c41174d253359c7031131293c8019be0ef57": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T19:35:16Z",
+  "message": "Diez premios de una vez, y Ganaron se lee con la letra agrandada (#917)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/premios.md",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "lista.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/fechas-del-mapa.mjs",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 10,
+    "d": 8
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "src/campana/cara/lista.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/confianza-fecha.test.ts",
+    "a": 9,
+    "d": 7
+   },
+   {
+    "f": "src/confirmado/renglon.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/evento-desde.test.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/foto/casos-de-prueba.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/foto/fotos.test.ts",
+    "a": 67,
+    "d": 7
+   },
+   {
+    "f": "src/foto/resultado.ts",
+    "a": 93,
+    "d": 14
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 40
+   },
+   {
+    "f": "src/juntos/celular.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/celular.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/juntos/mundo/cara.test.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/cara.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.css",
+    "a": 39,
+    "d": 5
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/juntos/mundo/premios.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/lista.test.ts",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "src/lista.ts",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/styles.css",
+    "a": 3,
+    "d": 4
+   },
+   {
+    "f": "src/ui/bajo-la-cabecera.test.ts",
+    "a": 23,
+    "d": 8
+   },
+   {
+    "f": "src/ui/bajo-la-cabecera.ts",
+    "a": 14,
+    "d": 14
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cupon-franja.css",
+    "a": 22,
+    "d": 11
+   },
+   {
+    "f": "src/ui/detalle-error.test.ts",
+    "a": 1,
+    "d": 8
+   },
+   {
+    "f": "src/ui/draw-repartida.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/duracion.test.ts",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": "src/ui/duracion.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espectador-de-a-uno.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/estilos-lugares.test.ts",
+    "a": 2,
+    "d": 9
+   },
+   {
+    "f": "src/ui/freeze-llave.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-lugares-soltar.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-premios-lugar.test.ts",
+    "a": 83,
+    "d": 16
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 35,
+    "d": 21
+   },
+   {
+    "f": "src/ui/ganadores-de-la-verificacion.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history-antes.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history-no-coincide.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 18,
+    "d": 9
+   },
+   {
+    "f": "src/ui/letra-agrandada.test.ts",
+    "a": 307,
+    "d": 0
+   },
+   {
+    "f": "src/ui/lugares-de-meta.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/lugares-de-meta.ts",
+    "a": 77,
+    "d": 3
+   },
+   {
+    "f": "src/ui/momentos/momentos.ts",
+    "a": 0,
+    "d": 12
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.test.ts",
+    "a": 13,
+    "d": 55
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.ts",
+    "a": 15,
+    "d": 46
+   },
+   {
+    "f": "src/ui/mundo/a-la-vista.test.ts",
+    "a": 16,
+    "d": 18
+   },
+   {
+    "f": "src/ui/mundo/bandera.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/bandera.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues-chica.css",
+    "a": 128,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.css",
+    "a": 21,
+    "d": 100
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 34,
+    "d": 4
+   },
+   {
+    "f": "src/ui/mundo/despues.ts",
+    "a": 9,
+    "d": 28
+   },
+   {
+    "f": "src/ui/mundo/gente.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 25,
+    "d": 15
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 80,
+    "d": 4
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mundo/pantalla-chica.test.ts",
+    "a": 87,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/piezas.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/premios.ts",
+    "a": 23,
+    "d": 10
+   },
+   {
+    "f": "src/ui/mundo/ventanas.css",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "src/ui/nombres-de-premios.test.ts",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "src/ui/nombres-de-premios.ts",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "src/ui/orden-de-premios.test.ts",
+    "a": 69,
+    "d": 1
+   },
+   {
+    "f": "src/ui/orden-de-premios.ts",
+    "a": 44,
+    "d": 6
+   },
+   {
+    "f": "src/ui/pagar-premio-google.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagar-premio.ts",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "src/ui/pantalla-muchos.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/premio-publico.test.ts",
+    "a": 0,
+    "d": 10
+   },
+   {
+    "f": "src/ui/premio-publico.ts",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "src/ui/premios-campos.test.ts",
+    "a": 14,
+    "d": 160
+   },
+   {
+    "f": "src/ui/premios-lista-corta.test.ts",
+    "a": 535,
+    "d": 0
+   },
+   {
+    "f": "src/ui/premios.test.ts",
+    "a": 11,
+    "d": 70
+   },
+   {
+    "f": "src/ui/premios.ts",
+    "a": 264,
+    "d": 181
+   },
+   {
+    "f": "src/ui/resultado-ganadores.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/resultado-ganadores.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/show/despues.css",
+    "a": 50,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/disposicion.test.ts",
+    "a": 54,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/disposicion.ts",
+    "a": 33,
+    "d": 17
+   },
+   {
+    "f": "src/ui/show/ganaron.css",
+    "a": 8,
+    "d": 16
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 29,
+    "d": 15
+   },
+   {
+    "f": "src/ui/show/quien-falta.css",
+    "a": 45,
+    "d": 8
+   },
+   {
+    "f": "src/ui/show/quien-falta.test.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 4,
+    "d": 17
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/turnos.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/turnos.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/video-desde.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "ae77e21e9f9885b483b7a4ab1f6765b1b73c6011": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T19:12:09Z",
+  "message": "El sitio dice que lo hacemos tres, y dónde encontrarnos (#915)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/marca.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "historia.html",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "marca.html",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "public/.well-known/security.txt",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/aviso-de-seguridad.test.mjs",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/palabras-prohibidas.json",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 20,
+    "d": 2
+   },
+   {
+    "f": "src/marca.css",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/n.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/n.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/nombre/puertas.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/nombre/reglas.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/nombre/textos.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/lectura.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/somos-tres.test.ts",
+    "a": 69,
+    "d": 0
+   }
+  ]
+ },
+ "1b8931d3fac3088e3ec497bf4bf172710bf33748": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T18:26:41Z",
+  "message": "El README se entiende en diez segundos y lo largo pasa a docs/ (#916)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 82,
+    "d": 249
+   },
+   {
+    "f": "README.md",
+    "a": 83,
+    "d": 250
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/capturas/readme/hero-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/hero.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/importar-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/importar.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/modo-hoja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/partidas-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/partidas.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/resultado-celular-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/resultado-celular.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/verificar-es.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/capturas/readme/verificar.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/comparacion.md",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "docs/comparison.en.md",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "docs/en-tu-compu.md",
+    "a": 90,
+    "d": 0
+   },
+   {
+    "f": "docs/epics.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/estado.md",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "docs/games.en.md",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "docs/legal.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/local.en.md",
+    "a": 88,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "docs/privacidad.md",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "docs/privacy.en.md",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "docs/quality.en.md",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "docs/status.en.md",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "docs/threat-model.en.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "scripts/capturas-de-tarjetas.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/importer.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "676e58a24d472efcd6ff3187d9296f3d57d8f806": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T17:48:40Z",
+  "message": "Los celulares saben quién ganó en menos de 10 segundos (#914)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/celular-sorteo.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/conectar-persona-ventana.test.ts",
+    "a": 257,
+    "d": 0
+   },
+   {
+    "f": "src/campana/conectar-persona.test.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/campana/conectar-persona.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/campana/conectar-ventana.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/conectar.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/ventana-rapida.ts",
+    "a": 11,
+    "d": 7
+   }
+  ]
+ },
+ "6e01cea47a5876e2b9f8b9a6559c05a71bf3808e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T17:28:11Z",
+  "message": "El aviso de la red de prueba vuelve a avisar solo cuando importa (#913)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/deployments.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/umbrales-red.test.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/vigilar-red.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/vigilar-red.test.mjs",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "scripts/vigilar-red.base.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/vigilar-red.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/chequeo-red.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/red-umbrales.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "4910527fbea4a905ba6c94cece5bbc8549c7450f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T17:09:00Z",
+  "message": "Primero el lugar y después el pago, y al sellar no se abre nada (#912)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 18,
+    "d": 7
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 15,
+    "d": 12
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 12,
+    "d": 6
+   },
+   {
+    "f": "src/campana/borrador.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/campana/campana-sala-css.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/campana/campana-sala.css",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/campana/reglas-de-activar.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/confianza-fecha.test.ts",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/evento-desde.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 23,
+    "d": 7
+   },
+   {
+    "f": "src/sala/campana-recuperar.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/sala/lugar.test.ts",
+    "a": 621,
+    "d": 0
+   },
+   {
+    "f": "src/sala/lugar.ts",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/empresa-config.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/wallet-pollar-estado.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision.ts",
+    "a": 18,
+    "d": 5
+   },
+   {
+    "f": "src/ui/campana-cuenta-lista.test.ts",
+    "a": 271,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-cuenta-lista.ts",
+    "a": 297,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-lugar-no-baja.test.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-lugar.ts",
+    "a": 350,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-lugar.test.ts",
+    "a": 1040,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 478,
+    "d": 39
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 65,
+    "d": 7
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/ui/noche-sin-ventanas.test.ts",
+    "a": 544,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sin-sorteos-regalo.test.ts",
+    "a": 80,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sin-sorteos.ts",
+    "a": 42,
+    "d": 11
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/organizadora.test.ts",
+    "a": 32,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 58,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/prueba-local/correr.mjs",
+    "a": 49,
+    "d": 7
+   },
+   {
+    "f": "workers/sala/prueba-local/entrada.mjs",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/prueba-local/lugar.mjs",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/prueba-local/servidor.mjs",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/activar-cupos.ts",
+    "a": 36,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 76,
+    "d": 8
+   },
+   {
+    "f": "workers/sala/src/campana.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 149,
+    "d": 35
+   },
+   {
+    "f": "workers/sala/src/lugar.ts",
+    "a": 115,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/lugares-sql.ts",
+    "a": 252,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/tus-campanas.ts",
+    "a": 46,
+    "d": 12
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "7629e1e8b3d43237f2574cb80aafd5ea129869de": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T16:49:31Z",
+  "message": "El enlace para anotarse llega al chat con su título y su foto (#911)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "participar.html",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/campana/cara/en-el-build.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/tarjeta-al-compartir.test.ts",
+    "a": 95,
+    "d": 0
+   }
+  ]
+ },
+ "790ee30906b6486bfec240308ce683dffa038dc7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T16:12:32Z",
+  "message": "El celular queda prolijo de punta a punta (#910)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/motores.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/sdk/src/tinkazo.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturas-largada.mjs",
+    "a": 113,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-imagenes.mjs",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/foto-de-largada.mjs",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/foto-de-largada.test.mjs",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/imagenes-viejas.mjs",
+    "a": 22,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/imagenes-viejas.test.mjs",
+    "a": 23,
+    "d": 3
+   },
+   {
+    "f": "src/campana/cara/cara.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/cara/cara.test.ts",
+    "a": 2,
+    "d": 6
+   },
+   {
+    "f": "src/campana/cara/munecos.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/campana/cara/munecos.ts",
+    "a": 17,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/fiesta/escena.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/fiesta/puente.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/fiesta/tribuna.test.ts",
+    "a": 18,
+    "d": 5
+   },
+   {
+    "f": "src/games/tres/fiesta/tribuna.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/games/tres/pinata-3d-lejos.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/pinata-3d-patio.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/cara.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/cara.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/gano.test.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/gano.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/noche.css",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/lista.test.ts",
+    "a": 102,
+    "d": 2
+   },
+   {
+    "f": "src/lista.ts",
+    "a": 47,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 30,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/bolillas-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/guajojo-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/pinata-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/race-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/sapo-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/toborochi-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/trompo-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-baja-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-baja-navidad-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-baja-navidad.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-baja.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-corta-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-corta-navidad-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-corta-navidad.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-corta.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-navidad-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada-navidad.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/mundos/wheel-largada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/paginas/portada.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/piezas.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/portada.css",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/escenario.test.ts",
+    "a": 219,
+    "d": 5
+   },
+   {
+    "f": "src/ui/mundo/escenario.ts",
+    "a": 24,
+    "d": 16
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/piezas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/stand.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/despues.css",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/disposicion.test.ts",
+    "a": 47,
+    "d": 11
+   },
+   {
+    "f": "src/ui/show/disposicion.ts",
+    "a": 35,
+    "d": 20
+   },
+   {
+    "f": "src/ui/show/escena.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 0,
+    "d": 8
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sonido-a-mano.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ventanas/cascada-prueba.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/vitrina/cuadro.ts",
+    "a": 111,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/en-vivo.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/vitrina/en-vivo.ts",
+    "a": 17,
+    "d": 8
+   },
+   {
+    "f": "src/ui/vitrina/formas.ts",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "15b1e93b40d02695e68c270a71cc7834b44be84a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T15:07:12Z",
+  "message": "Un comprobante que no lleva los nombres de todos (#909)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/amenazas.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/lista-con-codigos.md",
+    "a": 227,
+    "d": 0
+   },
+   {
+    "f": "docs/vectors-codigos.json",
+    "a": 1937,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/mcp/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/sdk/README.es.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/codes.test.ts",
+    "a": 67,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/people.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/people.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "scripts/rehacer-codigos.mjs",
+    "a": 188,
+    "d": 0
+   },
+   {
+    "f": "scripts/rehacer-codigos.test.mjs",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/codigos.planilla.json",
+    "a": 76,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/codigos.test.ts",
+    "a": 475,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/codigos.ts",
+    "a": 515,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/proof.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/otros-sellos.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/otros-sellos.ts",
+    "a": 69,
+    "d": 0
+   }
+  ]
+ },
+ "6d8e0845768cd33af7a50e0f979e5c385df55fde": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T14:46:12Z",
+  "message": "Comprar eventos con Mis dólares en tres toques, apagado (#906)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 56,
+    "d": 4
+   },
+   {
+    "f": "src/comprar-terminos.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/comprar-textos.test.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/comprar-textos.ts",
+    "a": 187,
+    "d": 0
+   },
+   {
+    "f": "src/entorno-del-build.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/cuenta.test.ts",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/cuenta.ts",
+    "a": 32,
+    "d": 2
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 20,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/la-de-los-dolares.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/mis-dolares.test.ts",
+    "a": 205,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/mis-dolares.ts",
+    "a": 109,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/plata-sin-bajar.test.ts",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/plata-volver.test.ts",
+    "a": 344,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/plata.ts",
+    "a": 180,
+    "d": 0
+   },
+   {
+    "f": "src/paginas-con-cobro-build.ts",
+    "a": 40,
+    "d": 3
+   },
+   {
+    "f": "src/pedir-eventos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/compra-build.test.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/compra-config.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/compra-en-camino.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/compra-envio.ts",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/compra-regla.test.ts",
+    "a": 99,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/costo-vigente.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/pago-portero.ts",
+    "a": 11,
+    "d": 7
+   },
+   {
+    "f": "src/stellar/pagos-regla.ts",
+    "a": 41,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/pollar-falso.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/premios-build.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-compra.test.ts",
+    "a": 349,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-correo.test.ts",
+    "a": 99,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 107,
+    "d": 21
+   },
+   {
+    "f": "src/ui/comprar-flujo.ts",
+    "a": 255,
+    "d": 0
+   },
+   {
+    "f": "src/ui/comprar-recorrido.test.ts",
+    "a": 501,
+    "d": 0
+   },
+   {
+    "f": "src/ui/comprar.css",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/comprar.test.ts",
+    "a": 532,
+    "d": 0
+   },
+   {
+    "f": "src/ui/comprar.ts",
+    "a": 351,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-sumar.test.ts",
+    "a": 72,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 35,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-que-paga.ts",
+    "a": 27,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-propia-sin-grande.test.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ingreso-propio-proveedor.test.ts",
+    "a": 104,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-comprado.test.ts",
+    "a": 45,
+    "d": 3
+   },
+   {
+    "f": "src/ui/llave-comprado.ts",
+    "a": 37,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pagos-resultado.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/saldo.test.ts",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "src/ui/saldo.ts",
+    "a": 24,
+    "d": 8
+   },
+   {
+    "f": "src/ui/sumar-desde-un-enlace.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sumar-enlace-con-compra.test.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-sorteos-mis-dolares.test.ts",
+    "a": 320,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sumar-sorteos-vista.ts",
+    "a": 127,
+    "d": 12
+   },
+   {
+    "f": "src/ui/sumar-sorteos.ts",
+    "a": 147,
+    "d": 16
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 10,
+    "d": 6
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 14,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/admin.ts",
+    "a": 21,
+    "d": 9
+   },
+   {
+    "f": "workers/patrocinio/src/armar-pago.ts",
+    "a": 16,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/cobros.ts",
+    "a": 58,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/compras.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 15,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 14,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/llave/comprado.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-compra-objeto.test.ts",
+    "a": 151,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-compra-orden.test.ts",
+    "a": 131,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-compra.test.ts",
+    "a": 742,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-lista.ts",
+    "a": 67,
+    "d": 18
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-ruta.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-servicio.ts",
+    "a": 151,
+    "d": 27
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-uso.ts",
+    "a": 155,
+    "d": 31
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 8,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "a12fcc955154111a8a1094f96b5d24e250058166": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T14:26:15Z",
+  "message": "Seis arreglos del portero, los enlaces y la comprobación (#908)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/amenazas.md",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "docs/errores.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/evento.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 14,
+    "d": 4
+   },
+   {
+    "f": "evento.html",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "seguridad.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/camino-comprobante.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/campana/memoria.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/campana/memoria.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/campana/modelo.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/cercanos.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ejemplo.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/errores/motivos.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/evento-noche-pagina.test.ts",
+    "a": 97,
+    "d": 8
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 43,
+    "d": 15
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/otro-sorteo-textos.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/otro-sorteo.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/sala/activar-otra-hora.test.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "src/sala/campana-cache.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/sala/campana-cliente.test.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "src/sala/campana-codigo-celular.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-comprobante.test.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-correo.test.ts",
+    "a": 12,
+    "d": 9
+   },
+   {
+    "f": "src/sala/campana-entrega.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-estado-sello.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.base.json",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/sala/campana-paridad-cuenta.test.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-persona-despues.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-persona.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-premio-en-mano.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-recuperar.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana-toma.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/campana.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/comprobante-de-prueba.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/sala/mundo-premios.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sala/premio-de-la-persona.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/comprobacion.test.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/comprobar.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/paginas/evento.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/envio.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/errores.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/patrocinador.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/seals-contratos.test.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/seals.ts",
+    "a": 31,
+    "d": 53
+   },
+   {
+    "f": "src/ui/campana-resultado.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-resultado.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala-activar.test.ts",
+    "a": 167,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-tus.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 67,
+    "d": 22
+   },
+   {
+    "f": "src/ui/envio-portero.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/ui/envio-sdk.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/grabar-sorteo-no-del-portero.test.ts",
+    "a": 148,
+    "d": 0
+   },
+   {
+    "f": "src/ui/grabar-sorteo.ts",
+    "a": 57,
+    "d": 19
+   },
+   {
+    "f": "src/ui/sello-seguro.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sello-seguro.ts",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "src/ui/sin-sello.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sorteo-del-servicio.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/verify-noche-pagina.test.ts",
+    "a": 161,
+    "d": 10
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 65,
+    "d": 37
+   },
+   {
+    "f": "verificar.html",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/enlaces/src/atender-nombres.ts",
+    "a": 15,
+    "d": 5
+   },
+   {
+    "f": "workers/enlaces/src/cupo-reescrituras.test.ts",
+    "a": 306,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/src/errores-catalogo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/errores.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/index.ts",
+    "a": 102,
+    "d": 29
+   },
+   {
+    "f": "workers/enlaces/src/nombres.test.ts",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "workers/enlaces/src/por-conexion.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 21,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/probar-llave.mjs",
+    "a": 4,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/probar.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/prueba-local/aislamiento.test.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/armar.ts",
+    "a": 38,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion-prueba.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/src/devolucion.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3-prueba.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/eventos-v3.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca-v3.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca-v3.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/lista-blanca.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/uniones-a-mano.ts",
+    "a": 30,
+    "d": 7
+   },
+   {
+    "f": "workers/patrocinio/src/llave/uniones.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/unir-a-mano.test.ts",
+    "a": 115,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/piso.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/portero-recursos.test.ts",
+    "a": 249,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/recursos.ts",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2-prueba.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/mainnet-al-preguntar.txt",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/mainnet.txt",
+    "a": 17,
+    "d": 17
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/testnet-al-preguntar.txt",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/respuestas-v2/testnet.txt",
+    "a": 21,
+    "d": 21
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.test.ts",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "workers/patrocinio/src/servicio.ts",
+    "a": 78,
+    "d": 13
+   },
+   {
+    "f": "workers/patrocinio/src/sorteadora.test.ts",
+    "a": 36,
+    "d": 8
+   },
+   {
+    "f": "workers/patrocinio/src/sorteo-llave.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/activar-cupos.ts",
+    "a": 22,
+    "d": 8
+   },
+   {
+    "f": "workers/sala/src/activar.ts",
+    "a": 22,
+    "d": 30
+   },
+   {
+    "f": "workers/sala/src/campana-cuenta-foto.base.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/sala/src/campana-cuenta-foto.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/src/comprobante.ts",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 17,
+    "d": 10
+   }
+  ]
+ },
+ "000ebaaa6c1f901b0a6b1218376b8dc1444afcf9": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T13:45:08Z",
+  "message": "En la fiesta de quien ganó se ven más caras y nada las tapa (#907)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/juegos/balsas-de-totora.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-contexto-3d.mjs",
+    "a": 31,
+    "d": 11
+   },
+   {
+    "f": "scripts/lib/peso-participar.mjs",
+    "a": 31,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/peso-participar.test.mjs",
+    "a": 25,
+    "d": 2
+   },
+   {
+    "f": "scripts/medir-munecos.mjs",
+    "a": 76,
+    "d": 0
+   },
+   {
+    "f": "src/games/llamas/carrera-camara.test.ts",
+    "a": 60,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera-camara.ts",
+    "a": 79,
+    "d": 1
+   },
+   {
+    "f": "src/games/llamas/carrera.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/games/permite3d.test.ts",
+    "a": 15,
+    "d": 1
+   },
+   {
+    "f": "src/games/permite3d.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/bolillas-nombre-de-otro.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/bolillas-nombres-3d.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/bolillas.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/otro-lienzo.test.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/otro-lienzo.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.test.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 22,
+    "d": 7
+   },
+   {
+    "f": "src/games/tres/README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/bolillas-3d-aparato.test.ts",
+    "a": 28,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/bolillas-3d.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/fiesta.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/fiesta/escena.test.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/fiesta/escena.ts",
+    "a": 41,
+    "d": 5
+   },
+   {
+    "f": "src/games/tres/fiesta/mirada.test.ts",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/fiesta/mirada.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/fiesta/pasos.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/fiesta/pasos.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/games/tres/pinata-3d-pina.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/pinata-3d-ronda.ts",
+    "a": 12,
+    "d": 5
+   },
+   {
+    "f": "src/games/tres/pinata-3d.test.ts",
+    "a": 51,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/pinata-3d.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/trompo-3d-cancha.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/trompo-3d.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/munecos.test.ts",
+    "a": 57,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/munecos.ts",
+    "a": 21,
+    "d": 10
+   }
+  ]
+ },
+ "b58dd186198f1b6d46d29cd27e5a25f28ca3a3bb": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-25T12:54:12Z",
+  "message": "Quien gana en un evento pagado abre su cuenta siempre, sin esperar (#902)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/legal.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 22,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/cuenta-en-terminos.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sala/mundo-premios.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/pago-portero.test.ts",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/pago-portero.ts",
+    "a": 24,
+    "d": 4
+   },
+   {
+    "f": "src/stellar/wallet-pollar-retiro.test.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/campana-mandar-real.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/campana-mandar-real.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mandar-usdc-retiro.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mandar-usdc-sala.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mandar-usdc.ts",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/README.md",
+    "a": 16,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/acceso-ganadora.ts",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/acceso-organizadora.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/altas-prueba.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/altas.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/apartado.ts",
+    "a": 24,
+    "d": 2
+   },
+   {
+    "f": "workers/patrocinio/src/aviso-de-la-sala.test.ts",
+    "a": 291,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/config.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/cupos.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/ganadoras.test.ts",
+    "a": 189,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/ganadoras.ts",
+    "a": 156,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/index.ts",
+    "a": 45,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-lista.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-ruta.test.ts",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-ruta.ts",
+    "a": 15,
+    "d": 8
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-servicio.test.ts",
+    "a": 263,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-servicio.ts",
+    "a": 94,
+    "d": 29
+   },
+   {
+    "f": "workers/patrocinio/src/pagos-uso.ts",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "workers/patrocinio/src/rutas-altas.ts",
+    "a": 16,
+    "d": 5
+   },
+   {
+    "f": "workers/patrocinio/wrangler.toml",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/README.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/aviso-al-portero.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "workers/sala/src/index.ts",
+    "a": 45,
+    "d": 4
+   },
+   {
+    "f": "workers/sala/src/premio-siete-dias.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/sala/src/premios.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/wrangler.toml",
+    "a": 4,
+    "d": 0
+   }
+  ]
  }
 }

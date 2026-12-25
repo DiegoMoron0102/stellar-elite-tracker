@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-25T12:51:07+00:00",
+ "generado": "2026-12-25T22:19:15+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 13911.11,
-   "per_capita": 13911.11,
-   "commits": 2063,
-   "pts_commits": 13517.11,
+   "total": 14047.64,
+   "per_capita": 14047.64,
+   "commits": 2082,
+   "pts_commits": 13653.64,
    "dias_activos": 77,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3042.06,
-   "per_capita": 3042.06,
-   "commits": 398,
-   "pts_commits": 2774.06,
+   "total": 3086.2,
+   "per_capita": 3086.2,
+   "commits": 403,
+   "pts_commits": 2818.2,
    "dias_activos": 50,
    "contribuidores": [
     "Pericena",
@@ -348,7 +348,7 @@
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
    "2026-12-24": 154.35,
-   "2026-12-25": 73.39
+   "2026-12-25": 117.53
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -428,7 +428,7 @@
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
-   "2026-12-25": 128.0
+   "2026-12-25": 264.53000000000003
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -600,7 +600,7 @@
    "2026-12-21": 1,
    "2026-12-22": 2,
    "2026-12-24": 25,
-   "2026-12-25": 9
+   "2026-12-25": 14
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -680,7 +680,7 @@
    "2026-12-22": 48,
    "2026-12-23": 6,
    "2026-12-24": 18,
-   "2026-12-25": 24
+   "2026-12-25": 43
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -794,6 +794,246 @@
   }
  },
  "commits": [
+  {
+   "sha": "2f3111f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T21:42:41Z",
+   "msg": "La música de los juegos no carga al celular con notas que ya sonaron (#923)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "30d3f6b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T21:19:53Z",
+   "msg": "El ensayo de los servicios se corre con un botón en GitHub (#922)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2fab6a3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T20:52:46Z",
+   "msg": "La revisión tarda la mitad y mira el formato del contrato (#919)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "46cf87c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T20:37:54Z",
+   "msg": "En Precios, el cupón se pide con un botón y el logo dice la verdad (#921)",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "905219d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T20:16:42Z",
+   "msg": "El botón Comprobalo, para la página de cualquiera (#920)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "8c52a44",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T19:56:51Z",
+   "msg": "Escribinos a la vista en todas las páginas y en Ayuda (#918)",
+   "pts": 1.0,
+   "nota": "import masivo (52 archivos)"
+  },
+  {
+   "sha": "72c0c41",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T19:35:16Z",
+   "msg": "Diez premios de una vez, y Ganaron se lee con la letra agrandada (#917)",
+   "pts": 1.0,
+   "nota": "import masivo (105 archivos)"
+  },
+  {
+   "sha": "ae77e21",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T19:12:09Z",
+   "msg": "El sitio dice que lo hacemos tres, y dónde encontrarnos (#915)",
+   "pts": 9.06,
+   "nota": ""
+  },
+  {
+   "sha": "817b5c3",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T19:00:46Z",
+   "msg": "fix(server): prepare an expired agent update again (#607) (#623)",
+   "pts": 8.91,
+   "nota": ""
+  },
+  {
+   "sha": "d4dfbb8",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T19:00:43Z",
+   "msg": "feat(mcp): choose the network and serve the catalog on both (#529) (#619)",
+   "pts": 8.87,
+   "nota": ""
+  },
+  {
+   "sha": "1b8931d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T18:26:41Z",
+   "msg": "El README se entiende en diez segundos y lo largo pasa a docs/ (#916)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "676e58a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T17:48:40Z",
+   "msg": "Los celulares saben quién ganó en menos de 10 segundos (#914)",
+   "pts": 9.23,
+   "nota": ""
+  },
+  {
+   "sha": "6e01cea",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T17:28:11Z",
+   "msg": "El aviso de la red de prueba vuelve a avisar solo cuando importa (#913)",
+   "pts": 6.55,
+   "nota": ""
+  },
+  {
+   "sha": "4910527",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T17:09:00Z",
+   "msg": "Primero el lugar y después el pago, y al sellar no se abre nada (#912)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7629e1e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T16:49:31Z",
+   "msg": "El enlace para anotarse llega al chat con su título y su foto (#911)",
+   "pts": 7.86,
+   "nota": ""
+  },
+  {
+   "sha": "790ee30",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T16:12:32Z",
+   "msg": "El celular queda prolijo de punta a punta (#910)",
+   "pts": 1.0,
+   "nota": "import masivo (107 archivos)"
+  },
+  {
+   "sha": "8bc9077",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "fercodes",
+   "date": "2026-12-25T15:54:44Z",
+   "msg": "feat(server): list only Studio and reviewed agents at launch (#564) (#605)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "764e577",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-25T15:50:58Z",
+   "msg": "feat(server): x402 provider payment port (#275) (#587)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "190b41d",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-25T15:50:13Z",
+   "msg": "docs(security): record the Identity Registry upgrade on testnet (#527) (#617)",
+   "pts": 6.36,
+   "nota": ""
+  },
+  {
+   "sha": "15b1e93",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T15:07:12Z",
+   "msg": "Un comprobante que no lleva los nombres de todos (#909)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6d8e084",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T14:46:12Z",
+   "msg": "Comprar eventos con Mis dólares en tres toques, apagado (#906)",
+   "pts": 1.0,
+   "nota": "import masivo (72 archivos)"
+  },
+  {
+   "sha": "a12fcc9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T14:26:15Z",
+   "msg": "Seis arreglos del portero, los enlaces y la comprobación (#908)",
+   "pts": 1.0,
+   "nota": "import masivo (112 archivos)"
+  },
+  {
+   "sha": "000ebaa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T13:45:08Z",
+   "msg": "En la fiesta de quien ganó se ven más caras y nada las tapa (#907)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "b58dd18",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T12:54:12Z",
+   "msg": "Quien gana en un evento pagado abre su cuenta siempre, sin esperar (#902)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "7adb573",
    "team": "Tinkazo",
