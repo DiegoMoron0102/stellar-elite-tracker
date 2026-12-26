@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-26T12:08:19+00:00",
+ "generado": "2026-12-26T21:13:51+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14095.5,
-   "per_capita": 14095.5,
-   "commits": 2089,
-   "pts_commits": 13696.5,
+   "total": 14105.5,
+   "per_capita": 14105.5,
+   "commits": 2090,
+   "pts_commits": 13706.5,
    "dias_activos": 78,
    "contribuidores": [
     "GuidoSV7",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 3086.2,
-   "per_capita": 3086.2,
-   "commits": 403,
-   "pts_commits": 2818.2,
-   "dias_activos": 50,
+   "total": 3111.2,
+   "per_capita": 3111.2,
+   "commits": 405,
+   "pts_commits": 2838.2,
+   "dias_activos": 51,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -348,7 +348,8 @@
    "2026-12-21": 4.17,
    "2026-12-22": 11.969999999999999,
    "2026-12-24": 154.35,
-   "2026-12-25": 117.53
+   "2026-12-25": 117.53,
+   "2026-12-26": 20.0
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -429,7 +430,7 @@
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
    "2026-12-25": 287.39000000000004,
-   "2026-12-26": 20.0
+   "2026-12-26": 30.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -601,7 +602,8 @@
    "2026-12-21": 1,
    "2026-12-22": 2,
    "2026-12-24": 25,
-   "2026-12-25": 14
+   "2026-12-25": 14,
+   "2026-12-26": 2
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -682,7 +684,7 @@
    "2026-12-23": 6,
    "2026-12-24": 18,
    "2026-12-25": 48,
-   "2026-12-26": 2
+   "2026-12-26": 3
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -796,6 +798,36 @@
   }
  },
  "commits": [
+  {
+   "sha": "8382562",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:51:03Z",
+   "msg": "Ocho ritmos bolivianos y latinos para escuchar y elegir (#972)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "2c53cd7",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-26T18:52:40Z",
+   "msg": "feat(app): name and revoke CLI sessions, and say what they are (#469) (#581)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ad5cd20",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-26T18:15:47Z",
+   "msg": "docs(site): add the Spanish version of the docs (#624)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "5847c52",
    "team": "Tinkazo",

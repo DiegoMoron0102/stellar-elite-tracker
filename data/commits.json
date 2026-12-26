@@ -290598,5 +290598,510 @@
     "d": 3
    }
   ]
+ },
+ "2c53cd7cf900e66b250a0cc46bafb0704586b5fb": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-26T18:52:40Z",
+  "message": "feat(app): name and revoke CLI sessions, and say what they are (#469) (#581)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture/api.md",
+    "a": 35,
+    "d": 34
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/sdk/sessions.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/auth/cli_session.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/client.dart",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/main.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/cli/cli_session_dialog.dart",
+    "a": 162,
+    "d": 32
+   },
+   {
+    "f": "puls3_flutter/lib/src/cli/cli_session_issuer.dart",
+    "a": 22,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/wallet_sheet.dart",
+    "a": 88,
+    "d": 10
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/cli_help_section.dart",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/wallet_panel.dart",
+    "a": 70,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/test/cli/cli_session_test.dart",
+    "a": 262,
+    "d": 14
+   },
+   {
+    "f": "puls3_server/lib/src/auth/cli_session.spy.yaml",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/cli_session_endpoint.dart",
+    "a": 63,
+    "d": 21
+   },
+   {
+    "f": "puls3_server/lib/src/auth/cli_session_label.spy.yaml",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/cli_session_policy.dart",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/auth/cli_session.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/auth/cli_session_label.dart",
+    "a": 777,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/endpoints.dart",
+    "a": 22,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.dart",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.yaml",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226093709262-cli-session-label/definition.json",
+    "a": 5462,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226093709262-cli-session-label/definition.sql",
+    "a": 1190,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226093709262-cli-session-label/definition_project.json",
+    "a": 2157,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226093709262-cli-session-label/migration.json",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226093709262-cli-session-label/migration.sql",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/migration_registry.txt",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/cli_session_test.dart",
+    "a": 155,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/integration/mcp_contract_test.dart",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/sdk_contract/sdk_world.dart",
+    "a": 21,
+    "d": 9
+   },
+   {
+    "f": "puls3_server/test/integration/test_tools/serverpod_test_tools.dart",
+    "a": 32,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/test/unit/auth/cli_session_policy_test.dart",
+    "a": 41,
+    "d": 0
+   }
+  ]
+ },
+ "ad5cd207f6b1224c7e7f330e93c194f540f71ad0": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-26T18:15:47Z",
+  "message": "docs(site): add the Spanish version of the docs (#624)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".gitleaks.toml",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/quickstart.md",
+    "a": 223,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/reference.md",
+    "a": 423,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/run-locally.md",
+    "a": 105,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/setup.md",
+    "a": 157,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/protocol.md",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/quickstart.md",
+    "a": 200,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/releasing-npm.md",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/releasing.md",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/sessions.md",
+    "a": 204,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-studio/current/builder-guide.md",
+    "a": 119,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/pending.json",
+    "a": 1,
+    "d": 12
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/glossary.md",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "docs/sdk/protocol.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/sdk/quickstart.md",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "docs/sdk/releasing.md",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "docs/sdk/sessions.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/studio/builder-guide.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "8382562a0083764ed5f255186e7500570b949f32": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:51:03Z",
+  "message": "Ocho ritmos bolivianos y latinos para escuchar y elegir (#972)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "docs/ritmos-fuentes.json",
+    "a": 214,
+    "d": 0
+   },
+   {
+    "f": "escucha.html",
+    "a": 39,
+    "d": 6
+   },
+   {
+    "f": "scripts/audit-ritmos.mjs",
+    "a": 171,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/ritmos-medidas.mjs",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/ritmos-medidas.test.mjs",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/music-pistas-cama.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/music-pistas.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/music-respaldos.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/music-traza.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/music.ts",
+    "a": 102,
+    "d": 28
+   },
+   {
+    "f": "src/ritmos/eleccion.test.ts",
+    "a": 174,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/eleccion.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/elegidos.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-el-juego.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-el-juego.test.ts",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-el-juego.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/instrumentos.ts",
+    "a": 232,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/muestra.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/partitura.test.ts",
+    "a": 262,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/partitura.ts",
+    "a": 249,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/partituras-de-prueba.json",
+    "a": 442,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/perfiles.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/render.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/tablas.ts",
+    "a": 285,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/escucha.css",
+    "a": 37,
+    "d": 2
+   },
+   {
+    "f": "src/sonidos/carrera-eleccion.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/sonidos/carrera.ts",
+    "a": 40,
+    "d": 1
+   },
+   {
+    "f": "src/sonidos/suelta-todo.test.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/tarjeta-al-compartir.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/escucha-registro.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-registro.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-ritmos.test.ts",
+    "a": 203,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-ritmos.ts",
+    "a": 112,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-textos.ts",
+    "a": 82,
+    "d": 8
+   },
+   {
+    "f": "src/ui/escucha.test.ts",
+    "a": 28,
+    "d": 9
+   },
+   {
+    "f": "src/ui/escucha.ts",
+    "a": 120,
+    "d": 38
+   }
+  ]
  }
 }
