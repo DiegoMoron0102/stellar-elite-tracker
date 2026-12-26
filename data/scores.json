@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-25T22:19:15+00:00",
+ "generado": "2026-12-26T03:52:19+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14047.64,
-   "per_capita": 14047.64,
-   "commits": 2082,
-   "pts_commits": 13653.64,
-   "dias_activos": 77,
+   "total": 14095.5,
+   "per_capita": 14095.5,
+   "commits": 2089,
+   "pts_commits": 13696.5,
+   "dias_activos": 78,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -428,7 +428,8 @@
    "2026-12-22": 365.88999999999993,
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
-   "2026-12-25": 264.53000000000003
+   "2026-12-25": 287.39000000000004,
+   "2026-12-26": 20.0
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -680,7 +681,8 @@
    "2026-12-22": 48,
    "2026-12-23": 6,
    "2026-12-24": 18,
-   "2026-12-25": 43
+   "2026-12-25": 48,
+   "2026-12-26": 2
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -794,6 +796,76 @@
   }
  },
  "commits": [
+  {
+   "sha": "5847c52",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T01:02:28Z",
+   "msg": "Con mala señal, los premios, la gente y la foto vuelven a verse (#930)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "271949c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T00:13:45Z",
+   "msg": "La página de costos compara el antes y el después de la llave (#928)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e8d3a57",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T23:43:52Z",
+   "msg": "El logo de la empresa sale en la espera, en el juego y al ganar (#929)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "544b2ec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T23:10:08Z",
+   "msg": "Si quien ganó no está, se marca en el momento (#927)",
+   "pts": 1.0,
+   "nota": "import masivo (63 archivos)"
+  },
+  {
+   "sha": "b08d00f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T22:57:14Z",
+   "msg": "Atrás cierra lo que está abierto, y un toque de más no abre otra cosa (#926)",
+   "pts": 1.0,
+   "nota": "import masivo (77 archivos)"
+  },
+  {
+   "sha": "c425b13",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T22:35:14Z",
+   "msg": "Lo que pasa en un sorteo también se oye, y se hace con el teclado (#925)",
+   "pts": 1.0,
+   "nota": "import masivo (52 archivos)"
+  },
+  {
+   "sha": "0120ae1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-25T22:19:22Z",
+   "msg": "La portada y los juegos contestan desde el primer segundo (#924)",
+   "pts": 9.86,
+   "nota": ""
+  },
   {
    "sha": "2f3111f",
    "team": "Tinkazo",
