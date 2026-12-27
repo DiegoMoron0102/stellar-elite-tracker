@@ -291103,5 +291103,2490 @@
     "d": 38
    }
   ]
+ },
+ "2d97cfd52cfa471699d7be26fb3a84fb431dd75e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-27T01:06:45Z",
+  "message": "ci: check pull request criteria and run the tests each change needs (#628)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/pull_request_template.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": ".github/scripts/issue-gate.js",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": ".github/scripts/issue-gate.test.js",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 19,
+    "d": 12
+   },
+   {
+    "f": "scripts/tests/ci-paths.test.sh",
+    "a": 40,
+    "d": 0
+   }
+  ]
+ },
+ "7d60f449ed2243e1f6a8ad94aba8ae2ab436197a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-27T01:06:09Z",
+  "message": "feat(server): tool spend caps and reconciliation (#275) (#588)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_server/lib/src/generated/payment/tool_spend_record.dart",
+    "a": 1002,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.dart",
+    "a": 189,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/soroban_rpc_client.dart",
+    "a": 32,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/payment/paid_tool_calls.dart",
+    "a": 582,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/serverpod_tool_spend_store.dart",
+    "a": 254,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/settlement_lookup.dart",
+    "a": 224,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/tool_budget.dart",
+    "a": 83,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/tool_spend_record.spy.yaml",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/tool_spend_store.dart",
+    "a": 361,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226215402607-tool-spend/definition.json",
+    "a": 5670,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226215402607-tool-spend/definition.sql",
+    "a": 1218,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226215402607-tool-spend/definition_project.json",
+    "a": 2365,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226215402607-tool-spend/migration.json",
+    "a": 219,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/20261226215402607-tool-spend/migration.sql",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/migrations/migration_registry.txt",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/tool_spend_store_test.dart",
+    "a": 217,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/paid_tool_calls_test.dart",
+    "a": 853,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/settlement_lookup_test.dart",
+    "a": 305,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/tool_budget_test.dart",
+    "a": 43,
+    "d": 0
+   }
+  ]
+ },
+ "d614ae15896ce9b6bcf6988f82cdeb8db1f2b52d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-27T01:05:48Z",
+  "message": "docs(app): point developer docs links to the docs site (#492) (#631)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 9,
+    "d": 8
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/developers_screen.dart",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/screens/developers_screen_test.dart",
+    "a": 23,
+    "d": 7
+   }
+  ]
+ },
+ "02c997397e5e2870a763e2ff7d7b067638dc006a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "XxHugheadxX",
+  "date": "2026-12-26T21:51:20Z",
+  "message": "fix(sdk-ts): bind fetch so the SDK runs in Cloudflare Workers (#625) (#626)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/package-lock.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/package.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/src/chain_reader.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/src/sdk.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk_ts/src/transport.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/test/fetch_binding.test.ts",
+    "a": 171,
+    "d": 0
+   }
+  ]
+ },
+ "b14c138d28d46b008275687a67360e305cbf2903": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "XxHugheadxX",
+  "date": "2026-12-26T21:51:17Z",
+  "message": "docs(adr): propose accepting ADR-0006 with the Phase 1 decisions (#275) (#476)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0006-integrations-and-agent-tools.md",
+    "a": 70,
+    "d": 40
+   },
+   {
+    "f": "docs/adr/0014-installable-skills.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/architecture/c4.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "8d22771bd8a8bf45bf084e35f05e8eb29231cff9": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T23:42:52Z",
+  "message": "Los ocho ritmos con tambores de verdad, y caporal y morenada de nuevo (#978)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 28,
+    "d": 11
+   },
+   {
+    "f": "docs/ritmos-fuentes.json",
+    "a": 54,
+    "d": 15
+   },
+   {
+    "f": "scripts/audit-ritmos.mjs",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/ritmos-medidas.mjs",
+    "a": 63,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/ritmos-medidas.test.mjs",
+    "a": 34,
+    "d": 2
+   },
+   {
+    "f": "src/music.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/ritmos/en-vivo.test.ts",
+    "a": 20,
+    "d": 7
+   },
+   {
+    "f": "src/ritmos/instrumentos.ts",
+    "a": 101,
+    "d": 129
+   },
+   {
+    "f": "src/ritmos/partitura.test.ts",
+    "a": 53,
+    "d": 13
+   },
+   {
+    "f": "src/ritmos/partitura.ts",
+    "a": 41,
+    "d": 10
+   },
+   {
+    "f": "src/ritmos/partituras-de-prueba.json",
+    "a": 591,
+    "d": 424
+   },
+   {
+    "f": "src/ritmos/render.ts",
+    "a": 42,
+    "d": 1
+   },
+   {
+    "f": "src/ritmos/tablas.ts",
+    "a": 55,
+    "d": 46
+   },
+   {
+    "f": "src/ritmos/tambores.test.ts",
+    "a": 110,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/tambores.ts",
+    "a": 331,
+    "d": 0
+   },
+   {
+    "f": "src/sonidos/carrera.ts",
+    "a": 15,
+    "d": 2
+   },
+   {
+    "f": "src/ui/escucha-registro.test.ts",
+    "a": 28,
+    "d": 4
+   },
+   {
+    "f": "src/ui/escucha-registro.ts",
+    "a": 26,
+    "d": 6
+   },
+   {
+    "f": "src/ui/escucha-ritmos.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-ritmos.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/escucha-textos.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/escucha.ts",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "043236d6d093802e5cf452235d3fb9262d0b5ea9": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T23:32:50Z",
+  "message": "El libro numerado: cada número se abre una vez y da un resultado (#977)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/libro-numerado.md",
+    "a": 440,
+    "d": 0
+   },
+   {
+    "f": "docs/vectors-libro.json",
+    "a": 3251,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/libro/casos.ts",
+    "a": 310,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/libro/en-la-red.mjs",
+    "a": 206,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/libro/en-la-red.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/libro-en-la-red.mjs",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "scripts/rehacer-libro.mjs",
+    "a": 361,
+    "d": 0
+   },
+   {
+    "f": "scripts/rehacer-libro.test.mjs",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "scripts/vectores-libro.mjs",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/codigos.ts",
+    "a": 5,
+    "d": 56
+   },
+   {
+    "f": "src/protocol/orden-de-la-lista.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/orden-de-la-lista.ts",
+    "a": 58,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/auditoria-del-libro.test.ts",
+    "a": 816,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/auditoria-del-libro.ts",
+    "a": 583,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/ayuda-del-libro.ts",
+    "a": 82,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/libro.test.ts",
+    "a": 248,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/libro.ts",
+    "a": 504,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/reglas.test.ts",
+    "a": 261,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/reglas.ts",
+    "a": 209,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/rehacer-del-libro.test.ts",
+    "a": 182,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/rehacer-del-libro.ts",
+    "a": 128,
+    "d": 0
+   },
+   {
+    "f": "src/protocol/v3/texto-del-libro.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/recibo-v3/ayuda-de-pruebas.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/recibo-v3/libro-numerado.test.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/recibo-v3/numero-del-libro.test.ts",
+    "a": 266,
+    "d": 0
+   },
+   {
+    "f": "src/recibo-v3/numero-del-libro.ts",
+    "a": 127,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/avisos.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/stellar/v3/contrato.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/contrato.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/stellar/v3/libro.test.ts",
+    "a": 550,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/v3/libro.ts",
+    "a": 253,
+    "d": 0
+   }
+  ]
+ },
+ "26bba92749bcc6412033dbbe35a254b510c0fc3a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T23:13:34Z",
+  "message": "La tarjeta de cada premio es solo de quien estaba (#976)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 14,
+    "d": 8
+   },
+   {
+    "f": "src/ui/draw-equipos-nota.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/history-no-coincide.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history-no-estaba.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/pantalla-compartir.test.ts",
+    "a": 15,
+    "d": 3
+   }
+  ]
+ },
+ "29f8d88a3187f697d957df03b23fbc9c9739c0ba": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T22:50:23Z",
+  "message": "Los ritmos suenan apenas se tocan, también con el iPhone en silencio (#975)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "escucha.html",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/music.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ritmos/en-el-juego.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-el-juego.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-vivo.test.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/en-vivo.ts",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "src/ritmos/muestra.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ritmos/silencio.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/escucha.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha-ritmos.test.ts",
+    "a": 70,
+    "d": 24
+   },
+   {
+    "f": "src/ui/escucha-textos.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/escucha.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/escucha.ts",
+    "a": 44,
+    "d": 18
+   }
+  ]
+ },
+ "f3174f902881d27b0c6c09e3c7653befb4aef91c": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T22:22:56Z",
+  "message": "El auditor mira solo los juegos que conoce",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/comprension-pagina.mjs",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "2c10eac1573c264c3375c8d4dd9faf2e1e443ede": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T22:11:33Z",
+  "message": "El auditor busca cómo mirar cada juego en una lista fija",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/comprension-pagina.mjs",
+    "a": 7,
+    "d": 6
+   }
+  ]
+ },
+ "b71b703a08ebbcb517e0019e06254c45ce0cdcc3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:57:35Z",
+  "message": "Las fechas del mapa del sitio, al día con todo junto",
+  "parents": 1,
+  "files": [
+   {
+    "f": "public/sitemap.xml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "64931419bae148e75304b7ad22fa24c4ef80df81": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:57:30Z",
+  "message": "Un auditor mide si se ve quién va adelante y quién ganó",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-comprension.mjs",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/bateria-recortes.test.mjs",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/bateria.mjs",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/comprension-conocidas.mjs",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/comprension-corrida.mjs",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/comprension-pagina.mjs",
+    "a": 320,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/comprension.mjs",
+    "a": 279,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/comprension.test.mjs",
+    "a": 316,
+    "d": 0
+   },
+   {
+    "f": "src/games/a-la-vista.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/games/a-la-vista.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/enchufe.ts",
+    "a": 6,
+    "d": 1
+   }
+  ]
+ },
+ "5298d2408e1bc339f30d0197cbf81227226df61f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:57:29Z",
+  "message": "Los términos y la ayuda del error no te sacan de lo que hacías",
+  "parents": 1,
+  "files": [
+   {
+    "f": "index.html",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/i18n.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/idiomas/pt.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/styles.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/textos-html.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/textos-html.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/detalle-error.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-desde-el-navegador.test.ts",
+    "a": 102,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mandar-desde-el-navegador.ts",
+    "a": 61,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/terminos-en-otra-pestana.test.ts",
+    "a": 85,
+    "d": 0
+   }
+  ]
+ },
+ "488a0e9b3ec8e9d9702a0f2fc9be2a0ee9c8dd16": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:38:43Z",
+  "message": "La prueba de crear la cuenta no depende de qué tan lento va el equipo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/patrocinio/src/llave/crear.test.ts",
+    "a": 4,
+    "d": 2
+   }
+  ]
+ },
+ "0618d1717080ff958d0a63bc2eee47ba113708bc": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:07:48Z",
+  "message": "Con el celular acostado, elegir la tarjeta no queda debajo de Cerrar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/compartir.css",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "bd1a5b684a75c6d3bb76ffe6cec19e1f19e7126e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:03:12Z",
+  "message": "Con el teclado abierto se siguen viendo el aviso y Sumarme",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/participante-vestido.css",
+    "a": 8,
+    "d": 0
+   }
+  ]
+ },
+ "231cae6afc2c465b45b568c7c88e5905a5bf8b4f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:02:44Z",
+  "message": "En un celular de 360 px cada premio sigue en un solo renglón",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ficha.css",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.test.ts",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "1a9f95c1aa23d7322b6b2a17904c7b741c513962": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:30Z",
+  "message": "La guardia del sorteo ve lo que un componente abre después de entrar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/auditoria-momento.mjs",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-momento.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-auditor.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-sombras.test.ts",
+    "a": 16,
+    "d": 0
+   }
+  ]
+ },
+ "e548a9034c089c67b54f9d39e47977133fdb96ac": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:28Z",
+  "message": "La prueba de ofertas también mira las que ya se conocen",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/momento-guardia.test.ts",
+    "a": 9,
+    "d": 3
+   }
+  ]
+ },
+ "0f6aa1624237f6f3444ff342efbe2c41b5eec490": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:26Z",
+  "message": "La tarjeta de cada premio sale solo cuando se sabe de quién es",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/compartir.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 24,
+    "d": 16
+   },
+   {
+    "f": "src/ui/pantalla-compartir.test.ts",
+    "a": 51,
+    "d": 5
+   },
+   {
+    "f": "src/ui/pantalla-compartir.ts",
+    "a": 7,
+    "d": 1
+   }
+  ]
+ },
+ "aff5e517dde3321a439a7a38fe8131b20bca7ed0": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:23Z",
+  "message": "Antes de sumarte a la sala leés quién va a ver tu nombre",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/i18n.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "src/ui/participante-vestido.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/participante-vestido.test.ts",
+    "a": 15,
+    "d": 1
+   },
+   {
+    "f": "src/ui/participante-vestido.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "4d9edf50e85fc63c8b37bb23923f153eb69d605d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:21Z",
+  "message": "Mandar a Tinkazo dice a dónde escribir si el correo no se abrió",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/detalle-error.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/detalle-error.ts",
+    "a": 2,
+    "d": 3
+   }
+  ]
+ },
+ "e0e2be5606014d50e1843c807151722be5f91355": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:36:17Z",
+  "message": "Al saltar el sapo no suena la cuenta encima de quien ganó",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/pixi/sapo-notas.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/sapo.ts",
+    "a": 6,
+    "d": 4
+   }
+  ]
+ },
+ "097f0998a142f5a2d591ffb87f51cee924255604": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:23:21Z",
+  "message": "La guía de la sala dice qué se llena primero con muchos celulares",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/sala/README.md",
+    "a": 4,
+    "d": 3
+   }
+  ]
+ },
+ "186ba27f56155d077482261a98f2885df0c9d26a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:23:19Z",
+  "message": "Los documentos dicen cuándo un juego deja de contar como de 30 Hz",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/motores.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "7ff1fcf4470342a8a486841da4a54110e786fe01": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:23:16Z",
+  "message": "Si las visitas no contestan, los conteos de siempre se ven igual",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/index.ts",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "workers/enlaces/src/visitas.test.ts",
+    "a": 13,
+    "d": 0
+   }
+  ]
+ },
+ "e91d8f7a85434f4997c76e6cce345ba9047bdd14": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:23:13Z",
+  "message": "Quien prueba el sitio sin contar visitas sigue avisando lo que falla",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/errores/avisar.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/errores/avisar.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/no-contar.ts",
+    "a": 6,
+    "d": 2
+   }
+  ]
+ },
+ "83720d5a1c7c27450e20b8299a74d852c82b8276": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T20:06:39Z",
+  "message": "El botón del sonido vuelve a decir solo si está prendido o no",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 1,
+    "d": 6
+   },
+   {
+    "f": "src/ui/sonido-a-mano.test.ts",
+    "a": 0,
+    "d": 26
+   },
+   {
+    "f": "src/ui/sonido-a-mano.ts",
+    "a": 7,
+    "d": 17
+   }
+  ]
+ },
+ "6e3ae311e66f7eadeacdf7ba3a1ff19ec86e76ea": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:58:56Z",
+  "message": "Dejar espacio al anuncio del Guajojó",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/pixi/guajojo-plan.test.ts",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "src/games/pixi/guajojo-plan.ts",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "05b0e1ff3fedad995194b6e44069aaf0932396df": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T11:08:56Z",
+  "message": "Hacer audible la nota del Trompo y acompañar el cartel con el acorde",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/pixi/trompo.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/trompo.ts",
+    "a": 15,
+    "d": 5
+   }
+  ]
+ },
+ "e6946a80cc1786b485858e664d0d48e488bcbdf7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T11:22:10Z",
+  "message": "Repartir las notas del Sapo hasta la entrada del coro",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/pixi/sapo.ts",
+    "a": 10,
+    "d": 3
+   }
+  ]
+ },
+ "2cd3681617f556d8b87ac66ad897dd4dd5c9d3de": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T11:02:52Z",
+  "message": "Evitar reintentos si la campaña trae un texto nulo o numérico",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/carga.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/campana/carga.ts",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "9c8a80c981bf6931b464f1db58c4b9391207412b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:51:08Z",
+  "message": "Aclarar cuándo el juego se queda en calidad media",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 2,
+    "d": 0
+   }
+  ]
+ },
+ "1066ddec0836dd5d69694e176915b6549c5849a5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:49:12Z",
+  "message": "Conservar el nombre del enlace en el detalle del evento",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/evento-noche-pagina.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "f69a4d1b7ee26aeab96fdd5ba952dc11ef0a2348": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:47:22Z",
+  "message": "Recordar el volumen en celulares y comprobar los controles del ensayo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/audit-espera.mjs",
+    "a": 14,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/origenes-espera.mjs",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/origenes-espera.test.ts",
+    "a": 95,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sonido-a-mano.css",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sonido-a-mano.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sonido-a-mano.ts",
+    "a": 17,
+    "d": 7
+   }
+  ]
+ },
+ "568ed78cbed1a542262e10abe0863f97992049e2": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:38:11Z",
+  "message": "Detectar avisos dentro de componentes de la pantalla del sorteo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/auditoria-momento.mjs",
+    "a": 31,
+    "d": 5
+   },
+   {
+    "f": "src/ui/ayuda-de-pruebas-momento.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momento-auditor.test.ts",
+    "a": 51,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momento-sombras.test.ts",
+    "a": 37,
+    "d": 0
+   }
+  ]
+ },
+ "c801490e2bb794c93ac40bf631a1173faba2a481": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T10:22:49Z",
+  "message": "Aclarar quién lee la lista y cuánto consume la sala con celulares",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/sala/README.md",
+    "a": 10,
+    "d": 2
+   }
+  ]
+ },
+ "8c812e10f4bbc936bf2b6ae1209fc99f4c19b911": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T03:19:10Z",
+  "message": "Compartir la foto y el mensaje de cada premio",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/compartir.css",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 27,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pantalla-compartir.test.ts",
+    "a": 81,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-compartir.ts",
+    "a": 84,
+    "d": 21
+   }
+  ]
+ },
+ "2ee30ed45391597d768ffc0143b429b31e45e1b5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T03:23:30Z",
+  "message": "Mostrar la búsqueda de Rearmar y avisar si se acorta el correo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/detalle-error.test.ts",
+    "a": 67,
+    "d": 2
+   },
+   {
+    "f": "src/ui/detalle-error.ts",
+    "a": 30,
+    "d": 8
+   },
+   {
+    "f": "src/ui/rebuild-vista.test.ts",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "src/ui/rebuild.ts",
+    "a": 10,
+    "d": 15
+   }
+  ]
+ },
+ "7bdd2b0b681d33b29793aded17fcbd50cfd8d441": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T03:09:13Z",
+  "message": "Las descargas en reposo esperan a que termine el juego",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/engine-reposo.test.ts",
+    "a": 158,
+    "d": 0
+   },
+   {
+    "f": "src/games/engine.ts",
+    "a": 56,
+    "d": 9
+   },
+   {
+    "f": "src/games/pixi/index.ts",
+    "a": 4,
+    "d": 2
+   }
+  ]
+ },
+ "204339020d14407377bfffd44be56e4fdceb941b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:46:18Z",
+  "message": "Los juegos distinguen los saltos de una pantalla estable de 30 Hz",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/pixi/calidad.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/calidad.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/games/tres/calidad.test.ts",
+    "a": 14,
+    "d": 0
+   }
+  ]
+ },
+ "3a7cdfd9898bc2d0e8ff9420032c8f6977990903": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:42:36Z",
+  "message": "La vuelta al navegador se reconoce aunque la página tarde en cargar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/abrir-afuera-vuelve.test.ts",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "src/ui/abrir-afuera.ts",
+    "a": 11,
+    "d": 3
+   }
+  ]
+ },
+ "ec7ba927a60e7800febe2090a02d64de55326b95": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:38:44Z",
+  "message": "La prueba reconoce ofertas aunque cambie la clave",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/momento-guardia.test.ts",
+    "a": 28,
+    "d": 6
+   }
+  ]
+ },
+ "b8c1fecaefae17614a2bae90bb476be61e39e091": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:43:56Z",
+  "message": "El premio conserva su nombre y el contador no se mueve al sacar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ficha.css",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/premios-filas.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "0d3195421e7128aa74f00bb1ac7c5c627cb62645": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:27:19Z",
+  "message": "Leer los términos al sellar deja la lista abierta",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/terminos-al-sellar.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.ts",
+    "a": 13,
+    "d": 0
+   }
+  ]
+ },
+ "31a5125bd64d32adece4b0cf75950d1a632490e5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:20:16Z",
+  "message": "La sala con QR avisa quién va a ver tu nombre",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/styles.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momentos/momentos.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/ventana-qr.ts",
+    "a": 5,
+    "d": 1
+   }
+  ]
+ },
+ "072b9756234a2f7d70e8b3253a9177547d123c39": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:12:04Z",
+  "message": "Las visitas tienen cupo aparte de los sorteos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "workers/enlaces/src/conteo.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "workers/enlaces/src/index.ts",
+    "a": 17,
+    "d": 10
+   },
+   {
+    "f": "workers/enlaces/src/visitas.test.ts",
+    "a": 79,
+    "d": 0
+   }
+  ]
+ },
+ "93068b3a41ff44782e440fc6e32dca74fcc7d593": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-26T02:15:43Z",
+  "message": "Las pruebas del equipo pueden quedar fuera del conteo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/analytics.ts",
+    "a": 3,
+    "d": 12
+   },
+   {
+    "f": "src/contar.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/contar.ts",
+    "a": 9,
+    "d": 11
+   },
+   {
+    "f": "src/no-contar.test.ts",
+    "a": 97,
+    "d": 0
+   },
+   {
+    "f": "src/no-contar.ts",
+    "a": 70,
+    "d": 0
+   }
+  ]
+ },
+ "822bc7325bcb0c995481bce11e86fd54431d1798": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:23:23Z",
+  "message": "Si la compu se traba, el juego sin hora fija sigue donde estaba",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/motores.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/cuadros-parejos.test.ts",
+    "a": 48,
+    "d": 6
+   },
+   {
+    "f": "src/games/cuadros-parejos.ts",
+    "a": 26,
+    "d": 10
+   }
+  ]
+ },
+ "d2891346ee000c47726419f4079971f35ca821d3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:23:15Z",
+  "message": "El comprobante no da verde hasta terminar de mirar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/amenazas.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/check-verificacion.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/recorrido-llave.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/otro-sorteo-textos.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/otro-sorteo.test.ts",
+    "a": 18,
+    "d": 1
+   },
+   {
+    "f": "src/otro-sorteo.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/comprobacion.test.ts",
+    "a": 23,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/comprobar.ts",
+    "a": 8,
+    "d": 13
+   },
+   {
+    "f": "src/sitio/textos-comprobar.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/verify-noche-pagina.test.ts",
+    "a": 90,
+    "d": 5
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 22,
+    "d": 13
+   }
+  ]
+ },
+ "3aa2398528ff8b48170feff75f6514248d0c3427": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:23:01Z",
+  "message": "La portada dice qué se hace y lleva a cada página",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/comparacion.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "docs/comparison.en.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "evento.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "index.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "juegos.html",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "public/sitemap.xml",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/direcciones-cortas.test.mjs",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "scripts/lib/servidor-vercel.mjs",
+    "a": 29,
+    "d": 4
+   },
+   {
+    "f": "scripts/lib/servidor-vercel.test.mjs",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "sorteo-verificable.html",
+    "a": 16,
+    "d": 9
+   },
+   {
+    "f": "src/campana/regla-de-hoy-textos.base.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 37,
+    "d": 33
+   },
+   {
+    "f": "src/modos/turnos.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/modos/turnos.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/n.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/noche-bandera.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/seo.test.ts",
+    "a": 12,
+    "d": 10
+   },
+   {
+    "f": "src/sitio/comprobacion.test.ts",
+    "a": 28,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/comprobar.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/sitio/guias.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/lectura.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/paginas/comprobar.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/paginas/lectura.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/paginas/portada.ts",
+    "a": 9,
+    "d": 7
+   },
+   {
+    "f": "src/sitio/paginas/puertas.ts",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "src/sitio/piezas.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/portada.css",
+    "a": 22,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/puertas.test.ts",
+    "a": 37,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/textos-comprobar.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/textos-pt.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/textos.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/ui/lista-de-turnos.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/orden-de-turnos.test.ts",
+    "a": 17,
+    "d": 5
+   },
+   {
+    "f": "vercel.json",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "verificar.html",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "c97a5f98df0521cde31987c189bae5b584feec70": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:18:42Z",
+  "message": "Quién ganó se lee desde el fondo, y el premio 1 es el mayor",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/premios.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/enlace-corto.test.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-corto.ts",
+    "a": 22,
+    "d": 10
+   },
+   {
+    "f": "src/games/tres/fiesta/escena.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/fiesta/escena.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/games/tres/fiesta/pasos.test.ts",
+    "a": 44,
+    "d": 9
+   },
+   {
+    "f": "src/games/tres/fiesta/pasos.ts",
+    "a": 25,
+    "d": 12
+   },
+   {
+    "f": "src/ui/bases-mandar.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/draw-tarjeta-de-un-lugar.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw-varios-en-un-juego.test.ts",
+    "a": 8,
+    "d": 8
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 12,
+    "d": 18
+   },
+   {
+    "f": "src/ui/espectador.test.ts",
+    "a": 2,
+    "d": 10
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-turnos.test.ts",
+    "a": 1,
+    "d": 7
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/lugares-de-meta.test.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/ui/lugares-de-meta.ts",
+    "a": 7,
+    "d": 8
+   },
+   {
+    "f": "src/ui/momentos/momentos.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/momentos/momentos.ts",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/despues.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 58,
+    "d": 29
+   },
+   {
+    "f": "src/ui/mundo/noche-de-quien.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/noche.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/ui/mundo/persona.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/premios-pagina.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/ui/mundo/premios.ts",
+    "a": 13,
+    "d": 10
+   },
+   {
+    "f": "src/ui/mundo/textos.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/ventanas.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/orden-de-premios.test.ts",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "src/ui/orden-de-premios.ts",
+    "a": 7,
+    "d": 23
+   },
+   {
+    "f": "src/ui/premios-lista-corta.test.ts",
+    "a": 15,
+    "d": 18
+   },
+   {
+    "f": "src/ui/premios.ts",
+    "a": 6,
+    "d": 12
+   },
+   {
+    "f": "src/ui/show/amigo.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/despues.css",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/escena.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/escena.ts",
+    "a": 3,
+    "d": 23
+   },
+   {
+    "f": "src/ui/show/ganaron.css",
+    "a": 15,
+    "d": 10
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 139,
+    "d": 5
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 32,
+    "d": 18
+   },
+   {
+    "f": "src/ui/show/otro-corto.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/que-sigue.css",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/show/que-sigue.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/show/quien-falta.ts",
+    "a": 12,
+    "d": 4
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 259,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 36,
+    "d": 38
+   },
+   {
+    "f": "src/ui/show/textos.ts",
+    "a": 0,
+    "d": 4
+   },
+   {
+    "f": "src/ui/siguiente.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/video/datos.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/video/datos.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/video/enganches.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/video/compas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/video/escena-gana.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/video/escenas.test.ts",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "bf416b05fdef2f4928dd5044b6038f0d59017d05": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-26T21:17:41Z",
+  "message": "La práctica también muestra el viaje, igual que un sorteo de verdad",
+  "parents": 1,
+  "files": [
+   {
+    "f": "blog/carrera-con-nombres.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "blog/sorteo-en-instagram.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "como-funciona.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "index.html",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "ruleta-de-nombres.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-espera.mjs",
+    "a": 45,
+    "d": 14
+   },
+   {
+    "f": "scripts/audit-primer-sorteo.mjs",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-vitrina.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturas-3d.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturas-carrera-drama.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/capturas-carrera-final.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "sorteo-para-eventos.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ensayo-modo.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sin-jerga-a-la-vista.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/lectura.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/paginas/portada.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/puertas.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/draw-resultado-grande.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espera-practica.test.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze-practica-grande.test.ts",
+    "a": 172,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 19,
+    "d": 11
+   },
+   {
+    "f": "src/ui/juegos-de-premio/fila.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/juegos-de-premio/fila.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/selector-de-juego.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/ui/vista-grande.test.ts",
+    "a": 51,
+    "d": 2
+   },
+   {
+    "f": "src/ui/vista-grande.ts",
+    "a": 32,
+    "d": 15
+   }
+  ]
  }
 }

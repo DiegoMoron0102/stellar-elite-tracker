@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-26T21:13:51+00:00",
+ "generado": "2026-12-27T03:30:14+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14105.5,
-   "per_capita": 14105.5,
-   "commits": 2090,
-   "pts_commits": 13706.5,
+   "total": 14419.51,
+   "per_capita": 14419.51,
+   "commits": 2139,
+   "pts_commits": 14020.51,
    "dias_activos": 78,
    "contribuidores": [
     "GuidoSV7",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 3111.2,
-   "per_capita": 3111.2,
-   "commits": 405,
-   "pts_commits": 2838.2,
-   "dias_activos": 51,
+   "total": 3158.19,
+   "per_capita": 3158.19,
+   "commits": 410,
+   "pts_commits": 2880.19,
+   "dias_activos": 52,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -349,7 +349,8 @@
    "2026-12-22": 11.969999999999999,
    "2026-12-24": 154.35,
    "2026-12-25": 117.53,
-   "2026-12-26": 20.0
+   "2026-12-26": 36.66,
+   "2026-12-27": 25.33
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -430,7 +431,7 @@
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
    "2026-12-25": 287.39000000000004,
-   "2026-12-26": 30.0
+   "2026-12-26": 344.0099999999999
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -603,7 +604,8 @@
    "2026-12-22": 2,
    "2026-12-24": 25,
    "2026-12-25": 14,
-   "2026-12-26": 2
+   "2026-12-26": 4,
+   "2026-12-27": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -684,7 +686,7 @@
    "2026-12-23": 6,
    "2026-12-24": 18,
    "2026-12-25": 48,
-   "2026-12-26": 3
+   "2026-12-26": 52
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -799,6 +801,236 @@
  },
  "commits": [
   {
+   "sha": "2d97cfd",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-27T01:06:45Z",
+   "msg": "ci: check pull request criteria and run the tests each change needs (#628)",
+   "pts": 8.04,
+   "nota": ""
+  },
+  {
+   "sha": "7d60f44",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-27T01:06:09Z",
+   "msg": "feat(server): tool spend caps and reconciliation (#275) (#588)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "d614ae1",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-27T01:05:48Z",
+   "msg": "docs(app): point developer docs links to the docs site (#492) (#631)",
+   "pts": 7.29,
+   "nota": ""
+  },
+  {
+   "sha": "8d22771",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T23:42:52Z",
+   "msg": "Los ocho ritmos con tambores de verdad, y caporal y morenada de nuevo (#978)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "043236d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T23:32:50Z",
+   "msg": "El libro numerado: cada número se abre una vez y da un resultado (#977)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "26bba92",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T23:13:34Z",
+   "msg": "La tarjeta de cada premio es solo de quien estaba (#976)",
+   "pts": 7.38,
+   "nota": ""
+  },
+  {
+   "sha": "29f8d88",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T22:50:23Z",
+   "msg": "Los ritmos suenan apenas se tocan, también con el iPhone en silencio (#975)",
+   "pts": 9.55,
+   "nota": ""
+  },
+  {
+   "sha": "f3174f9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T22:22:56Z",
+   "msg": "El auditor mira solo los juegos que conoce",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "2c10eac",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T22:11:33Z",
+   "msg": "El auditor busca cómo mirar cada juego en una lista fija",
+   "pts": 4.81,
+   "nota": ""
+  },
+  {
+   "sha": "b71b703",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:57:35Z",
+   "msg": "Las fechas del mapa del sitio, al día con todo junto",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "6493141",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:57:30Z",
+   "msg": "Un auditor mide si se ve quién va adelante y quién ganó",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5298d24",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:57:29Z",
+   "msg": "Los términos y la ayuda del error no te sacan de lo que hacías",
+   "pts": 9.17,
+   "nota": ""
+  },
+  {
+   "sha": "02c9973",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-26T21:51:20Z",
+   "msg": "fix(sdk-ts): bind fetch so the SDK runs in Cloudflare Workers (#625) (#626)",
+   "pts": 8.77,
+   "nota": ""
+  },
+  {
+   "sha": "b14c138",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-26T21:51:17Z",
+   "msg": "docs(adr): propose accepting ADR-0006 with the Phase 1 decisions (#275) (#476)",
+   "pts": 7.89,
+   "nota": ""
+  },
+  {
+   "sha": "488a0e9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:38:43Z",
+   "msg": "La prueba de crear la cuenta no depende de qué tan lento va el equipo",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "822bc73",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:23:23Z",
+   "msg": "Si la compu se traba, el juego sin hora fija sigue donde estaba",
+   "pts": 7.54,
+   "nota": ""
+  },
+  {
+   "sha": "d289134",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:23:15Z",
+   "msg": "El comprobante no da verde hasta terminar de mirar",
+   "pts": 8.84,
+   "nota": ""
+  },
+  {
+   "sha": "3aa2398",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:23:01Z",
+   "msg": "La portada dice qué se hace y lleva a cada página",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "c97a5f9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:18:42Z",
+   "msg": "Quién ganó se lee desde el fondo, y el premio 1 es el mayor",
+   "pts": 1.0,
+   "nota": "import masivo (58 archivos)"
+  },
+  {
+   "sha": "bf416b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:17:41Z",
+   "msg": "La práctica también muestra el viaje, igual que un sorteo de verdad",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "0618d17",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:07:48Z",
+   "msg": "Con el celular acostado, elegir la tarjeta no queda debajo de Cerrar",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "bd1a5b6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:03:12Z",
+   "msg": "Con el teclado abierto se siguen viendo el aviso y Sumarme",
+   "pts": 4.17,
+   "nota": ""
+  },
+  {
+   "sha": "231cae6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T21:02:44Z",
+   "msg": "En un celular de 360 px cada premio sigue en un solo renglón",
+   "pts": 4.0,
+   "nota": ""
+  },
+  {
    "sha": "8382562",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -806,6 +1038,116 @@
    "date": "2026-12-26T20:51:03Z",
    "msg": "Ocho ritmos bolivianos y latinos para escuchar y elegir (#972)",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "1a9f95c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:30Z",
+   "msg": "La guardia del sorteo ve lo que un componente abre después de entrar",
+   "pts": 6.46,
+   "nota": ""
+  },
+  {
+   "sha": "e548a90",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:28Z",
+   "msg": "La prueba de ofertas también mira las que ya se conocen",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "0f6aa16",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:26Z",
+   "msg": "La tarjeta de cada premio sale solo cuando se sabe de quién es",
+   "pts": 7.74,
+   "nota": ""
+  },
+  {
+   "sha": "aff5e51",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:23Z",
+   "msg": "Antes de sumarte a la sala leés quién va a ver tu nombre",
+   "pts": 5.91,
+   "nota": ""
+  },
+  {
+   "sha": "4d9edf5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:21Z",
+   "msg": "Mandar a Tinkazo dice a dónde escribir si el correo no se abrió",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "e0e2be5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:36:17Z",
+   "msg": "Al saltar el sapo no suena la cuenta encima de quien ganó",
+   "pts": 7.15,
+   "nota": ""
+  },
+  {
+   "sha": "097f099",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:23:21Z",
+   "msg": "La guía de la sala dice qué se llena primero con muchos celulares",
+   "pts": 4.0,
+   "nota": ""
+  },
+  {
+   "sha": "186ba27",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:23:19Z",
+   "msg": "Los documentos dicen cuándo un juego deja de contar como de 30 Hz",
+   "pts": 3.32,
+   "nota": ""
+  },
+  {
+   "sha": "7ff1fcf",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:23:16Z",
+   "msg": "Si las visitas no contestan, los conteos de siempre se ven igual",
+   "pts": 6.32,
+   "nota": ""
+  },
+  {
+   "sha": "e91d8f7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:23:13Z",
+   "msg": "Quien prueba el sitio sin contar visitas sigue avisando lo que falla",
+   "pts": 5.95,
+   "nota": ""
+  },
+  {
+   "sha": "83720d5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-26T20:06:39Z",
+   "msg": "El botón del sonido vuelve a decir solo si está prendido o no",
+   "pts": 6.86,
    "nota": ""
   },
   {
@@ -826,6 +1168,206 @@
    "date": "2026-12-26T18:15:47Z",
    "msg": "docs(site): add the Spanish version of the docs (#624)",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "e6946a8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T11:22:10Z",
+   "msg": "Repartir las notas del Sapo hasta la entrada del coro",
+   "pts": 4.81,
+   "nota": ""
+  },
+  {
+   "sha": "05b0e1f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T11:08:56Z",
+   "msg": "Hacer audible la nota del Trompo y acompañar el cartel con el acorde",
+   "pts": 7.07,
+   "nota": ""
+  },
+  {
+   "sha": "2cd3681",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T11:02:52Z",
+   "msg": "Evitar reintentos si la campaña trae un texto nulo o numérico",
+   "pts": 4.91,
+   "nota": ""
+  },
+  {
+   "sha": "6e3ae31",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:58:56Z",
+   "msg": "Dejar espacio al anuncio del Guajojó",
+   "pts": 4.32,
+   "nota": ""
+  },
+  {
+   "sha": "9c8a80c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:51:08Z",
+   "msg": "Aclarar cuándo el juego se queda en calidad media",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "1066dde",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:49:12Z",
+   "msg": "Conservar el nombre del enlace en el detalle del evento",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "f69a4d1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:47:22Z",
+   "msg": "Recordar el volumen en celulares y comprobar los controles del ensayo",
+   "pts": 8.67,
+   "nota": ""
+  },
+  {
+   "sha": "568ed78",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:38:11Z",
+   "msg": "Detectar avisos dentro de componentes de la pantalla del sorteo",
+   "pts": 8.03,
+   "nota": ""
+  },
+  {
+   "sha": "c801490",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T10:22:49Z",
+   "msg": "Aclarar quién lee la lista y cuánto consume la sala con celulares",
+   "pts": 4.7,
+   "nota": ""
+  },
+  {
+   "sha": "2ee30ed",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T03:23:30Z",
+   "msg": "Mostrar la búsqueda de Rearmar y avisar si se acorta el correo",
+   "pts": 8.27,
+   "nota": ""
+  },
+  {
+   "sha": "8c812e1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T03:19:10Z",
+   "msg": "Compartir la foto y el mensaje de cada premio",
+   "pts": 8.79,
+   "nota": ""
+  },
+  {
+   "sha": "7bdd2b0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T03:09:13Z",
+   "msg": "Las descargas en reposo esperan a que termine el juego",
+   "pts": 8.85,
+   "nota": ""
+  },
+  {
+   "sha": "2043390",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:46:18Z",
+   "msg": "Los juegos distinguen los saltos de una pantalla estable de 30 Hz",
+   "pts": 6.13,
+   "nota": ""
+  },
+  {
+   "sha": "b8c1fec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:43:56Z",
+   "msg": "El premio conserva su nombre y el contador no se mueve al sacar",
+   "pts": 6.46,
+   "nota": ""
+  },
+  {
+   "sha": "3a7cdfd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:42:36Z",
+   "msg": "La vuelta al navegador se reconoce aunque la página tarde en cargar",
+   "pts": 7.34,
+   "nota": ""
+  },
+  {
+   "sha": "ec7ba92",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:38:44Z",
+   "msg": "La prueba reconoce ofertas aunque cambie la clave",
+   "pts": 6.13,
+   "nota": ""
+  },
+  {
+   "sha": "0d31954",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:27:19Z",
+   "msg": "Leer los términos al sellar deja la lista abierta",
+   "pts": 6.17,
+   "nota": ""
+  },
+  {
+   "sha": "31a5125",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:20:16Z",
+   "msg": "La sala con QR avisa quién va a ver tu nombre",
+   "pts": 6.78,
+   "nota": ""
+  },
+  {
+   "sha": "93068b3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:15:43Z",
+   "msg": "Las pruebas del equipo pueden quedar fuera del conteo",
+   "pts": 8.75,
+   "nota": ""
+  },
+  {
+   "sha": "072b975",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-26T02:12:04Z",
+   "msg": "Las visitas tienen cupo aparte de los sorteos",
+   "pts": 7.95,
    "nota": ""
   },
   {
