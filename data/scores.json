@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-27T12:22:47+00:00",
+ "generado": "2026-12-27T21:42:13+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3158.19,
-   "per_capita": 3158.19,
-   "commits": 410,
-   "pts_commits": 2880.19,
+   "total": 3165.71,
+   "per_capita": 3165.71,
+   "commits": 411,
+   "pts_commits": 2887.71,
    "dias_activos": 52,
    "contribuidores": [
     "Pericena",
@@ -350,7 +350,7 @@
    "2026-12-24": 154.35,
    "2026-12-25": 117.53,
    "2026-12-26": 36.66,
-   "2026-12-27": 25.33
+   "2026-12-27": 32.849999999999994
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -605,7 +605,7 @@
    "2026-12-24": 25,
    "2026-12-25": 14,
    "2026-12-26": 4,
-   "2026-12-27": 3
+   "2026-12-27": 4
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -800,6 +800,16 @@
   }
  },
  "commits": [
+  {
+   "sha": "fa99956",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-27T20:41:09Z",
+   "msg": "docs(verification): record the manifest hash checks (#531) (#629)",
+   "pts": 7.52,
+   "nota": ""
+  },
   {
    "sha": "2d97cfd",
    "team": "Puls3",

@@ -293588,5 +293588,20 @@
     "d": 15
    }
   ]
+ },
+ "fa999568bb8095236daeedf175c787e90881cf9a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-27T20:41:09Z",
+  "message": "docs(verification): record the manifest hash checks (#531) (#629)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/verification/531-manifest-hash.md",
+    "a": 91,
+    "d": 0
+   }
+  ]
  }
 }
