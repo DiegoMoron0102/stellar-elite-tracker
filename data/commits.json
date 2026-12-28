@@ -293723,5 +293723,225 @@
     "d": 2
    }
   ]
+ },
+ "d9ea0b165c395dc26932edbccf648810330c231b": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-28T04:49:42Z",
+  "message": "chore(cli): release 0.2.1 on SDK 0.3.2 (#579) (#637)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "puls3_cli_ts/package-lock.json",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/package-lock.json",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "puls3_mcp_ts/package.json",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "c58fa51095166ccbd6e58a58ccdc07ca1bd029d7": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-28T03:56:54Z",
+  "message": "chore(infra): move the testnet server to the puls3-testnet project (#579) (#636)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/deploy-server.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": ".github/workflows/deploy-web.yml",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "README.md",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/quickstart.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/reference.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/setup.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/protocol.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/quickstart.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/sdk/protocol.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/sdk/quickstart.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_cli_ts/test/keys.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/wallet/freighter_wallet_test.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_sdk/example/list_catalog.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk/lib/src/puls3_sdk.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/CHANGELOG.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/README.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/examples/live-testnet.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/examples/quickstart.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/src/network.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_sdk_ts/src/sdk.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "puls3_server/scloud.yaml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/verify_reputation.dart",
+    "a": 1,
+    "d": 1
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T03:56:34+00:00",
+ "generado": "2026-12-28T15:08:43+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3179.75,
-   "per_capita": 3179.75,
-   "commits": 412,
-   "pts_commits": 2896.75,
+   "total": 3193.08,
+   "per_capita": 3193.08,
+   "commits": 414,
+   "pts_commits": 2910.08,
    "dias_activos": 53,
    "contribuidores": [
     "Pericena",
@@ -351,7 +351,7 @@
    "2026-12-25": 117.53,
    "2026-12-26": 36.66,
    "2026-12-27": 32.849999999999994,
-   "2026-12-28": 9.04
+   "2026-12-28": 22.369999999999997
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -607,7 +607,7 @@
    "2026-12-25": 14,
    "2026-12-26": 4,
    "2026-12-27": 4,
-   "2026-12-28": 1
+   "2026-12-28": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -802,6 +802,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "d9ea0b1",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-28T04:49:42Z",
+   "msg": "chore(cli): release 0.2.1 on SDK 0.3.2 (#579) (#637)",
+   "pts": 4.91,
+   "nota": ""
+  },
+  {
+   "sha": "c58fa51",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-28T03:56:54Z",
+   "msg": "chore(infra): move the testnet server to the puls3-testnet project (#579) (#636)",
+   "pts": 8.42,
+   "nota": ""
+  },
   {
    "sha": "692b9b9",
    "team": "Puls3",
