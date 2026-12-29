@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T01:22:35+00:00",
+ "generado": "2026-12-29T14:15:00+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 3213.18,
-   "per_capita": 3213.18,
-   "commits": 417,
-   "pts_commits": 2930.18,
-   "dias_activos": 53,
+   "total": 3258.51,
+   "per_capita": 3258.51,
+   "commits": 422,
+   "pts_commits": 2970.51,
+   "dias_activos": 54,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -351,7 +351,8 @@
    "2026-12-25": 117.53,
    "2026-12-26": 36.66,
    "2026-12-27": 32.849999999999994,
-   "2026-12-28": 42.47
+   "2026-12-28": 42.47,
+   "2026-12-29": 40.33
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -607,7 +608,8 @@
    "2026-12-25": 14,
    "2026-12-26": 4,
    "2026-12-27": 4,
-   "2026-12-28": 6
+   "2026-12-28": 6,
+   "2026-12-29": 5
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -802,6 +804,56 @@
   }
  },
  "commits": [
+  {
+   "sha": "85e93e9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-29T07:08:53Z",
+   "msg": "ci: require checklist on Refs PRs and make ready-to-close event-only (#645)",
+   "pts": 9.51,
+   "nota": ""
+  },
+  {
+   "sha": "46025eb",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-29T07:08:49Z",
+   "msg": "docs(site): link the published docs site (#593) (#630)",
+   "pts": 6.52,
+   "nota": ""
+  },
+  {
+   "sha": "a3af8e5",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-29T01:21:42Z",
+   "msg": "fix(server): report an unreadable agent key as unavailable custody (#654) (#655)",
+   "pts": 6.7,
+   "nota": ""
+  },
+  {
+   "sha": "d437704",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-29T01:21:21Z",
+   "msg": "docs(site): add a compatibility page and a changelog per package (#496) (#652)",
+   "pts": 9.16,
+   "nota": ""
+  },
+  {
+   "sha": "976d1c5",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-29T01:21:02Z",
+   "msg": "test(server): retry a failed search in the scripted subcontract persona (#642) (#643)",
+   "pts": 8.44,
+   "nota": ""
+  },
   {
    "sha": "89f72eb",
    "team": "Puls3",

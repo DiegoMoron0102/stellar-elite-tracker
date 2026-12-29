@@ -294013,5 +294013,270 @@
     "d": 0
    }
   ]
+ },
+ "85e93e9cebfd70e42aeb58a11125e1e23044826e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-29T07:08:53Z",
+  "message": "ci: require checklist on Refs PRs and make ready-to-close event-only (#645)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/pull_request_template.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": ".github/scripts/issue-gate.js",
+    "a": 35,
+    "d": 7
+   },
+   {
+    "f": ".github/scripts/issue-gate.test.js",
+    "a": 76,
+    "d": 6
+   },
+   {
+    "f": ".github/scripts/ready-to-close.js",
+    "a": 3,
+    "d": 39
+   },
+   {
+    "f": ".github/scripts/ready-to-close.test.js",
+    "a": 0,
+    "d": 33
+   },
+   {
+    "f": ".github/workflows/ready-to-close.yml",
+    "a": 78,
+    "d": 69
+   },
+   {
+    "f": "AGENTS.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "46025eba0bb3454471648ff9352b545c5dcd0bab": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-29T07:08:49Z",
+  "message": "docs(site): link the published docs site (#593) (#630)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/developers_screen.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/screens/developers_screen_test.dart",
+    "a": 13,
+    "d": 0
+   }
+  ]
+ },
+ "a3af8e5513948956923ec2719e21e7c62e3d2e18": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-29T01:21:42Z",
+  "message": "fix(server): report an unreadable agent key as unavailable custody (#654) (#655)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_server/lib/src/agent/stellar_agent_wallet_custody.dart",
+    "a": 13,
+    "d": 4
+   },
+   {
+    "f": "puls3_server/test/unit/agent/stellar_agent_wallet_custody_test.dart",
+    "a": 34,
+    "d": 0
+   }
+  ]
+ },
+ "d4377048859d2f03f61b9009a2934c126604ebe3": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-29T01:21:21Z",
+  "message": "docs(site): add a compatibility page and a changelog per package (#496) (#652)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/compatibility.md",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/releasing-npm.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 12,
+    "d": 8
+   },
+   {
+    "f": "docs-site/packages.mjs",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "docs-site/plugins/package-changelog.mjs",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "docs-site/sections.mjs",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "docs-site/test/compatibility.test.mjs",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/package-changelog.test.mjs",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/changelog.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/compatibility.md",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "976d1c5740264f818237f9cbcf46b7c5eae2f907": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-29T01:21:02Z",
+  "message": "test(server): retry a failed search in the scripted subcontract persona (#642) (#643)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_server/test/e2e/support/subcontract_world.dart",
+    "a": 24,
+    "d": 5
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/scripted_delegator_test.dart",
+    "a": 144,
+    "d": 0
+   }
+  ]
  }
 }
