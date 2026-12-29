@@ -294278,5 +294278,1365 @@
     "d": 0
    }
   ]
+ },
+ "27b28c95f039a0be133e484ff34a8dd661d37dc6": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-29T15:30:10Z",
+  "message": "fix(app): stop saying mock data in the footer (#675) (#676)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 3,
+    "d": 6
+   },
+   {
+    "f": "puls3_flutter/test/l10n/footer_text_test.dart",
+    "a": 34,
+    "d": 0
+   }
+  ]
+ },
+ "cad7485434472e97b59fdf0563890f94f88cabcb": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-29T15:30:00Z",
+  "message": "docs(site): generate the SDK, CLI and MCP references from the code (#494) (#653)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": ".prettierignore",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs-site/README.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/setup.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/quickstart.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs-site/plugins/reference-blocks.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/scripts/translations.mjs",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "docs-site/sections.mjs",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "docs-site/src/theme/DocItem/Content/index.js",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs-site/test/translations.test.mjs",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/commands.md",
+    "a": 202,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/mcp/reference.md",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/quickstart.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/reference.md",
+    "a": 2751,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/scripts/reference.mjs",
+    "a": 75,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_mcp_ts/package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/scripts/reference.mjs",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/package-lock.json",
+    "a": 281,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/package.json",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/scripts/reference.mjs",
+    "a": 56,
+    "d": 0
+   }
+  ]
+ },
+ "51ccec92d351d05350d7dd8594a3b12c928d24ca": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "XxHugheadxX",
+  "date": "2026-12-29T14:25:40Z",
+  "message": "docs: make the README ready for the Full Orbit submission (#673) (#674)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.md",
+    "a": 46,
+    "d": 3
+   }
+  ]
+ },
+ "a07740f353e94affaf966d1ec297ab027ac76568": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T18:11:53Z",
+  "message": "Las pruebas que fallaban solas ya no frenan a nadie (#1066)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/delatores-carrera.test.mjs",
+    "a": 22,
+    "d": 17
+   },
+   {
+    "f": "src/campana/celular.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/campana/conectar.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/campana/participar-persona.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/campana/participar.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/cerrar-la-pagina-de-las-pruebas.test.ts",
+    "a": 49,
+    "d": 0
+   },
+   {
+    "f": "src/cerrar-la-pagina-de-las-pruebas.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/games/formas-de-nombre.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/games/llamas/carrera-marcha-punta.test.ts",
+    "a": 14,
+    "d": 7
+   },
+   {
+    "f": "src/games/llamas/carrera-tandas.test.ts",
+    "a": 19,
+    "d": 11
+   },
+   {
+    "f": "src/games/tres/gente/a-medida.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/sala.test.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/marca.test.ts",
+    "a": 36,
+    "d": 20
+   },
+   {
+    "f": "src/music-respaldos.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/music-traza.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/protocol/verificacion.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/prueba-todo-quieto.test.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-todo-quieto.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/sala/interactivos.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sin-red-en-las-pruebas.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/sin-red-en-las-pruebas.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/historial.test.ts",
+    "a": 11,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/wallet-pollar-activar-recarga.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/wallet-pollar-activar-vigencia.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/atras-cierra.test.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-mundo.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-al-sorteo-boton.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-show-falla.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 18,
+    "d": 8
+   },
+   {
+    "f": "src/ui/freeze-llave.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/ui/grabacion-en-el-anuncio.test.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/ui/llave-puerta.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/ui/premio-entrada-propia.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ventana-de-entrar-ui.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ventanas/saludo.ts",
+    "a": 8,
+    "d": 9
+   },
+   {
+    "f": "src/ui/ventanas/vestir.test.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/ui/video/lo-comprobado.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/verify-v3.test.ts",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/llave/crear.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "workers/patrocinio/src/llave/rutas-correo.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/ordenes-reemplazadas.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "workers/patrocinio/src/sorteadora.test.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "workers/sala/src/identidad-google.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "workers/vigilante/src/correo-colgado.test.ts",
+    "a": 8,
+    "d": 12
+   }
+  ]
+ },
+ "9c19cb1c24b9c59af453f175bbfab1a5ca4ce966": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T17:53:15Z",
+  "message": "Las guías contestan arriba, y dos nuevas: temas en clase y dinámicas (#1057)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "blog/amigo-secreto.html",
+    "a": 13,
+    "d": 6
+   },
+   {
+    "f": "blog/bases-de-un-sorteo.html",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "blog/carrera-con-nombres.html",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "blog/dinamicas-para-sortear.html",
+    "a": 249,
+    "d": 0
+   },
+   {
+    "f": "blog/excel.html",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "blog/google-forms.html",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "blog/luma.html",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "blog/premios-para-sorteos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "blog/sorteo-de-temas.html",
+    "a": 299,
+    "d": 0
+   },
+   {
+    "f": "blog/sorteo-en-instagram.html",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "blog/sorteo-en-una-fiesta.html",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "blog/sorteo-justo.html",
+    "a": 10,
+    "d": 3
+   },
+   {
+    "f": "blog/tombola-con-nombres.html",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "blog/whatsapp.html",
+    "a": 8,
+    "d": 1
+   },
+   {
+    "f": "docs/blog.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "public/blog/dinamicas-para-sortear-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/dinamicas-para-sortear-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/dinamicas-para-sortear-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/dinamicas-para-sortear-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/dinamicas-para-sortear.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/hoja-de-turnos-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/hoja-de-turnos.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-de-temas-chica.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-de-temas-en.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-de-temas-portada.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-de-temas-portada.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/sorteo-de-temas.jpg",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/turn-sheet-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/blog/turn-sheet.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "src/blog/cara-nueva.css",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/blog/cara-nueva.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/blog/guias-que-contestan.test.ts",
+    "a": 300,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/juego-pedido.test.ts",
+    "a": 30,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/juego-pedido.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/stand-puerta.test.ts",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "src/ui/stand-sala.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/stand-salen.test.ts",
+    "a": 211,
+    "d": 3
+   },
+   {
+    "f": "src/ui/stand.ts",
+    "a": 81,
+    "d": 12
+   }
+  ]
+ },
+ "10f44f57705aa254aa9f1a668e95e6639b9375a1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T17:27:24Z",
+  "message": "La pantalla del sorteo abre con menos, y todo se ve igual (#1047)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/main.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/aviso-no-cargo.ts",
+    "a": 26,
+    "d": 8
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 11,
+    "d": 6
+   },
+   {
+    "f": "src/ui/history.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/ui/juegos-de-premio/en-la-ventana.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/al-llegar.test.ts",
+    "a": 298,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/al-llegar.ts",
+    "a": 111,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/al-sellar.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/bandera.test.ts",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/bandera.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.css",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.ts",
+    "a": 47,
+    "d": 105
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/ui/mundo/noche-de-quien.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/persona.ts",
+    "a": 1,
+    "d": 17
+   },
+   {
+    "f": "src/ui/mundo/peso.test.ts",
+    "a": 22,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/preguntar-aca.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/salieron.ts",
+    "a": 134,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/stand.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/textos.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/volver-a-cargar.test.ts",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/volver-a-cargar.ts",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "src/ui/no-bajo.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/quien-vuelve.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/enganche.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 1,
+    "d": 11
+   },
+   {
+    "f": "src/ui/show/marcas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/muneco.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/munecos-del-final.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/munecos-del-final.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/no-esta-en-la-tabla.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/peso.test.ts",
+    "a": 51,
+    "d": 20
+   },
+   {
+    "f": "src/ui/show/que-sigue.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/quien-falta.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/renglon.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 21,
+    "d": 8
+   },
+   {
+    "f": "src/ui/show/varios-juntos.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/varios.test.ts",
+    "a": 280,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/varios.ts",
+    "a": 95,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/video-al-lado.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ventanas/peso.test.ts",
+    "a": 30,
+    "d": 14
+   },
+   {
+    "f": "src/ui/ventanas/vestir.test.ts",
+    "a": 44,
+    "d": 1
+   },
+   {
+    "f": "src/ui/ventanas/vestir.ts",
+    "a": 34,
+    "d": 2
+   }
+  ]
+ },
+ "43252ae3d75b33152018615a0dab57381234a093": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T16:55:30Z",
+  "message": "La portada vuelve a tener aire: una idea y dos botones (#1046)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/paginas/portada.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/portada.css",
+    "a": 1,
+    "d": 9
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 16,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/textos-pt.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/sitio/textos.ts",
+    "a": 4,
+    "d": 6
+   }
+  ]
+ },
+ "fae77f25cefa3e52fea05d9ddf1b571bf8e73653": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T16:23:21Z",
+  "message": "El panel no deja perder la lista ni cerrarla con gente de menos (#1041)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/campana/campana-sala.css",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/campana/premios-aparte.test.ts",
+    "a": 36,
+    "d": 2
+   },
+   {
+    "f": "src/campana/premios-aparte.ts",
+    "a": 19,
+    "d": 14
+   },
+   {
+    "f": "src/campana/puente.test.ts",
+    "a": 17,
+    "d": 1
+   },
+   {
+    "f": "src/campana/puente.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/sala/campana-org.ts",
+    "a": 17,
+    "d": 10
+   },
+   {
+    "f": "src/ui/campana-arranque.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-arranque.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-cuenta-foto.base.json",
+    "a": 12,
+    "d": 12
+   },
+   {
+    "f": "src/ui/campana-sala-lugar.test.ts",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "src/ui/campana-sala-no-pierde-gente.test.ts",
+    "a": 912,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-sala-personas-dolares.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/campana-sala.test.ts",
+    "a": 18,
+    "d": 10
+   },
+   {
+    "f": "src/ui/campana-sala.ts",
+    "a": 209,
+    "d": 25
+   }
+  ]
+ },
+ "a98be9049d372cf84738144edce0fa5bfb8fa79d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T15:43:30Z",
+  "message": "La espera vuelve a entrar en su tope de peso",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/espera-viva/micro/fotos.test.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/espera-viva/micro/fotos.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/espera-viva/micro/index.ts",
+    "a": 4,
+    "d": 4
+   }
+  ]
+ },
+ "02c28f8935e4a4f654052dac995f21329f1d41fb": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-29T15:25:56Z",
+  "message": "El ahorro de fotos de la espera es solo para celulares justos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/espera-viva/micro/fotos.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/micro/fotos.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/ui/espera-viva/micro/index.ts",
+    "a": 4,
+    "d": 4
+   }
+  ]
+ },
+ "32e2a25794c9f5402c40cde3aa1c10db1a0c0e03": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:06:43Z",
+  "message": "La espera usa solo dos fotos chicas a la vez en celulares justos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/espera-viva/index.ts",
+    "a": 24,
+    "d": 3
+   },
+   {
+    "f": "src/ui/espera-viva/micro/fotos.test.ts",
+    "a": 109,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera-viva/micro/fotos.ts",
+    "a": 62,
+    "d": 62
+   },
+   {
+    "f": "src/ui/espera-viva/micro/index.ts",
+    "a": 59,
+    "d": 72
+   },
+   {
+    "f": "src/ui/espera-viva/micro/red.ts",
+    "a": 6,
+    "d": 0
+   }
+  ]
+ },
+ "36bb33d880862d69c9d547d9778375d5f61c248b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T11:54:57Z",
+  "message": "Las tarjetas descargan la foto que necesitan según su tamaño",
+  "parents": 1,
+  "files": [
+   {
+    "f": "juegos.html",
+    "a": 16,
+    "d": 8
+   },
+   {
+    "f": "public/juegos/bolillas-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/bolillas-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/guajojo-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/guajojo-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/pinata-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/pinata-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/race-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/race-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/sapo-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/sapo-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/toborochi-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/toborochi-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/trompo-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/trompo-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/wheel-640-light.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "public/juegos/wheel-640.webp",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-tema-capturas.mjs",
+    "a": 18,
+    "d": 9
+   },
+   {
+    "f": "scripts/lib/fotos-del-sitio.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/topes-de-las-fotos.json",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/juegos-lectura.test.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/en-el-build.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/lectura.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/portada.ts",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/piezas.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/sitio.test.ts",
+    "a": 38,
+    "d": 2
+   },
+   {
+    "f": "src/tema-forzado.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/tema-forzado.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/escenario.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/escenario.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "7515024c8886ff69194a0ea3a5f2b1984ab568c6": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T11:47:53Z",
+  "message": "Avisar si el enlace está incompleto sin descargar el sorteo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/juntos/mundo/noche.ts",
+    "a": 2,
+    "d": 4
+   },
+   {
+    "f": "src/juntos/mundo/vestibulo.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/vivo.test.ts",
+    "a": 76,
+    "d": 0
+   },
+   {
+    "f": "src/vivo.ts",
+    "a": 17,
+    "d": 13
+   }
+  ]
+ },
+ "df46ecea7de8709846408809f6fa45ca9582842c": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T04:39:56Z",
+  "message": "La portada pausa las animaciones que quedan fuera de pantalla",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/sitio/movimiento-reposo.test.ts",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/movimiento.ts",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/piezas.css",
+    "a": 6,
+    "d": 0
+   }
+  ]
  }
 }

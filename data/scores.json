@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-29T14:15:00+00:00",
+ "generado": "2026-12-29T22:57:07+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14419.51,
-   "per_capita": 14419.51,
-   "commits": 2139,
-   "pts_commits": 14020.51,
-   "dias_activos": 78,
+   "total": 14516.03,
+   "per_capita": 14516.03,
+   "commits": 2150,
+   "pts_commits": 14112.03,
+   "dias_activos": 79,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3258.51,
-   "per_capita": 3258.51,
-   "commits": 422,
-   "pts_commits": 2970.51,
+   "total": 3282.08,
+   "per_capita": 3282.08,
+   "commits": 425,
+   "pts_commits": 2994.08,
    "dias_activos": 54,
    "contribuidores": [
     "Pericena",
@@ -352,7 +352,7 @@
    "2026-12-26": 36.66,
    "2026-12-27": 32.849999999999994,
    "2026-12-28": 42.47,
-   "2026-12-29": 40.33
+   "2026-12-29": 63.9
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -433,7 +433,8 @@
    "2026-12-23": 40.620000000000005,
    "2026-12-24": 83.48,
    "2026-12-25": 287.39000000000004,
-   "2026-12-26": 344.0099999999999
+   "2026-12-26": 344.0099999999999,
+   "2026-12-29": 91.52
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -609,7 +610,7 @@
    "2026-12-26": 4,
    "2026-12-27": 4,
    "2026-12-28": 6,
-   "2026-12-29": 5
+   "2026-12-29": 8
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -690,7 +691,8 @@
    "2026-12-23": 6,
    "2026-12-24": 18,
    "2026-12-25": 48,
-   "2026-12-26": 52
+   "2026-12-26": 52,
+   "2026-12-29": 11
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -805,6 +807,136 @@
  },
  "commits": [
   {
+   "sha": "a07740f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T18:11:53Z",
+   "msg": "Las pruebas que fallaban solas ya no frenan a nadie (#1066)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9c19cb1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T17:53:15Z",
+   "msg": "Las guías contestan arriba, y dos nuevas: temas en clase y dinámicas (#1057)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "10f44f5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T17:27:24Z",
+   "msg": "La pantalla del sorteo abre con menos, y todo se ve igual (#1047)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "43252ae",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T16:55:30Z",
+   "msg": "La portada vuelve a tener aire: una idea y dos botones (#1046)",
+   "pts": 6.61,
+   "nota": ""
+  },
+  {
+   "sha": "fae77f2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T16:23:21Z",
+   "msg": "El panel no deja perder la lista ni cerrarla con gente de menos (#1041)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "a98be90",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T15:43:30Z",
+   "msg": "La espera vuelve a entrar en su tope de peso",
+   "pts": 5.0,
+   "nota": ""
+  },
+  {
+   "sha": "27b28c9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-29T15:30:10Z",
+   "msg": "fix(app): stop saying mock data in the footer (#675) (#676)",
+   "pts": 6.93,
+   "nota": ""
+  },
+  {
+   "sha": "cad7485",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-29T15:30:00Z",
+   "msg": "docs(site): generate the SDK, CLI and MCP references from the code (#494) (#653)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "02c28f8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-29T15:25:56Z",
+   "msg": "El ahorro de fotos de la espera es solo para celulares justos",
+   "pts": 6.32,
+   "nota": ""
+  },
+  {
+   "sha": "51ccec9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-29T14:25:40Z",
+   "msg": "docs: make the README ready for the Full Orbit submission (#673) (#674)",
+   "pts": 6.64,
+   "nota": ""
+  },
+  {
+   "sha": "32e2a25",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:06:43Z",
+   "msg": "La espera usa solo dos fotos chicas a la vez en celulares justos",
+   "pts": 9.64,
+   "nota": ""
+  },
+  {
+   "sha": "36bb33d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T11:54:57Z",
+   "msg": "Las tarjetas descargan la foto que necesitan según su tamaño",
+   "pts": 8.48,
+   "nota": ""
+  },
+  {
+   "sha": "7515024",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T11:47:53Z",
+   "msg": "Avisar si el enlace está incompleto sin descargar el sorteo",
+   "pts": 8.09,
+   "nota": ""
+  },
+  {
    "sha": "85e93e9",
    "team": "Puls3",
    "repo": "Zer0-Knowledge-Hack/puls3",
@@ -822,6 +954,16 @@
    "date": "2026-12-29T07:08:49Z",
    "msg": "docs(site): link the published docs site (#593) (#630)",
    "pts": 6.52,
+   "nota": ""
+  },
+  {
+   "sha": "df46ece",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T04:39:56Z",
+   "msg": "La portada pausa las animaciones que quedan fuera de pantalla",
+   "pts": 7.38,
    "nota": ""
   },
   {
