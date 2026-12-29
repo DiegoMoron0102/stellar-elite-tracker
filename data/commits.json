@@ -293943,5 +293943,75 @@
     "d": 1
    }
   ]
+ },
+ "89f72eb07c9da719faa5fb6f61ac1d5fcd194e22": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-28T16:44:09Z",
+  "message": "fix(app): link the docs at docs.puls3.org (#492) (#639)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/deploy-docs.yml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs-site/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/screens/developers_screen_test.dart",
+    "a": 8,
+    "d": 8
+   }
+  ]
+ },
+ "85608c74759c945498aa3aedf033c9d0f66c8618": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-28T16:43:57Z",
+  "message": "docs: map docs/ by audience and ask for docs changes in pull requests (#495) (#633)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/pull_request_template.md",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "docs/README.md",
+    "a": 67,
+    "d": 0
+   }
+  ]
+ },
+ "df3b90b6973afd26067633bd7a9ecfea87ded700": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-28T16:43:14Z",
+  "message": "docs(security): add a security policy (#550) (#549)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "SECURITY.md",
+    "a": 63,
+    "d": 0
+   }
+  ]
  }
 }

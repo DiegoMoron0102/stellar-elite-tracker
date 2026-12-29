@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T15:08:43+00:00",
+ "generado": "2026-12-29T01:22:35+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3193.08,
-   "per_capita": 3193.08,
-   "commits": 414,
-   "pts_commits": 2910.08,
+   "total": 3213.18,
+   "per_capita": 3213.18,
+   "commits": 417,
+   "pts_commits": 2930.18,
    "dias_activos": 53,
    "contribuidores": [
     "Pericena",
@@ -351,7 +351,7 @@
    "2026-12-25": 117.53,
    "2026-12-26": 36.66,
    "2026-12-27": 32.849999999999994,
-   "2026-12-28": 22.369999999999997
+   "2026-12-28": 42.47
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -607,7 +607,7 @@
    "2026-12-25": 14,
    "2026-12-26": 4,
    "2026-12-27": 4,
-   "2026-12-28": 3
+   "2026-12-28": 6
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -802,6 +802,36 @@
   }
  },
  "commits": [
+  {
+   "sha": "89f72eb",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-28T16:44:09Z",
+   "msg": "fix(app): link the docs at docs.puls3.org (#492) (#639)",
+   "pts": 5.64,
+   "nota": ""
+  },
+  {
+   "sha": "85608c7",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-28T16:43:57Z",
+   "msg": "docs: map docs/ by audience and ask for docs changes in pull requests (#495) (#633)",
+   "pts": 7.46,
+   "nota": ""
+  },
+  {
+   "sha": "df3b90b",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-28T16:43:14Z",
+   "msg": "docs(security): add a security policy (#550) (#549)",
+   "pts": 7.0,
+   "nota": ""
+  },
   {
    "sha": "d9ea0b1",
    "team": "Puls3",
