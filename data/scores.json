@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-30T13:25:56+00:00",
+ "generado": "2026-12-30T23:06:33+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15115.27,
-   "per_capita": 15115.27,
-   "commits": 2230,
-   "pts_commits": 14701.27,
+   "total": 15324.37,
+   "per_capita": 15324.37,
+   "commits": 2256,
+   "pts_commits": 14910.37,
    "dias_activos": 81,
    "contribuidores": [
     "GuidoSV7",
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3306.14,
-   "per_capita": 3306.14,
-   "commits": 428,
-   "pts_commits": 3013.14,
+   "total": 3341.71,
+   "per_capita": 3341.71,
+   "commits": 432,
+   "pts_commits": 3048.71,
    "dias_activos": 55,
    "contribuidores": [
     "Pericena",
@@ -353,7 +353,7 @@
    "2026-12-27": 32.849999999999994,
    "2026-12-28": 42.47,
    "2026-12-29": 63.9,
-   "2026-12-30": 19.060000000000002
+   "2026-12-30": 54.63
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -436,8 +436,8 @@
    "2026-12-25": 287.39000000000004,
    "2026-12-26": 344.0099999999999,
    "2026-12-28": 39.48,
-   "2026-12-29": 473.4199999999999,
-   "2026-12-30": 167.86
+   "2026-12-29": 492.3099999999999,
+   "2026-12-30": 358.07000000000005
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -614,7 +614,7 @@
    "2026-12-27": 4,
    "2026-12-28": 6,
    "2026-12-29": 8,
-   "2026-12-30": 3
+   "2026-12-30": 7
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -697,8 +697,8 @@
    "2026-12-25": 48,
    "2026-12-26": 52,
    "2026-12-28": 5,
-   "2026-12-29": 63,
-   "2026-12-30": 23
+   "2026-12-29": 65,
+   "2026-12-30": 47
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -813,6 +813,226 @@
  },
  "commits": [
   {
+   "sha": "0b69b28",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T22:51:36Z",
+   "msg": "Lo que se manda invita a ver el show, y no dice quién ganó (#1130)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "5988573",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T22:10:33Z",
+   "msg": "Salir en todos tus aparatos, y sacar uno para preparar este (#1128)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "32beece",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T21:27:20Z",
+   "msg": "Lo que faltaba para que los tres anden juntos en el camino de sellar",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "3863e41",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T20:33:17Z",
+   "msg": "Los ajustes de los suplentes, la barra y los datos de Verification",
+   "pts": 9.51,
+   "nota": ""
+  },
+  {
+   "sha": "0ab298f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T20:30:13Z",
+   "msg": "Comprobar un evento dice lo que ya sabe y lo que todavía falta (#1123)",
+   "pts": 7.32,
+   "nota": ""
+  },
+  {
+   "sha": "116e024",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "XxHugheadxX",
+   "date": "2026-12-30T19:23:51Z",
+   "msg": "feat(server): refuse to publish agents on mainnet instead of calling Friendbot (#659) (#682)",
+   "pts": 8.32,
+   "nota": ""
+  },
+  {
+   "sha": "f8a58b2",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-30T19:12:45Z",
+   "msg": "feat(server): record the tokens each agent run uses (#663) (#677)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "96a3221",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-30T19:12:31Z",
+   "msg": "docs(adr): update ADR-0019 signers, limits and acceptances (#523) (#648)",
+   "pts": 7.25,
+   "nota": ""
+  },
+  {
+   "sha": "4e7489e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-30T19:12:15Z",
+   "msg": "docs(adr): propose minimal smart accounts for agent wallets (#566) (#586)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "256c1c9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T18:33:31Z",
+   "msg": "La barra se arma después de los botones y fuera del sorteo",
+   "pts": 7.57,
+   "nota": ""
+  },
+  {
+   "sha": "74732cb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T18:27:53Z",
+   "msg": "En Mis sorteos los suplentes van aparte de quienes ganaron",
+   "pts": 9.11,
+   "nota": ""
+  },
+  {
+   "sha": "808866d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T18:21:03Z",
+   "msg": "Verification dice la ronda, la huella y el contrato, o los deja sin definir",
+   "pts": 7.04,
+   "nota": ""
+  },
+  {
+   "sha": "5f207db",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T17:54:20Z",
+   "msg": "Los ajustes de la espera y del show que arranca solo",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ce2a813",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T17:32:30Z",
+   "msg": "Con la llave, si internet se corta con el sello en camino, sigue sola cuando vuelve",
+   "pts": 8.41,
+   "nota": ""
+  },
+  {
+   "sha": "f995944",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T17:21:49Z",
+   "msg": "La billetera propia que firma por el kit vuelve a mirar el momento antes de abrir su ventana",
+   "pts": 7.92,
+   "nota": ""
+  },
+  {
+   "sha": "c2fc3ac",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T17:21:41Z",
+   "msg": "La caja de la llave no inventa un error nuevo para callar lo del camino de hoy",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "7d2c47c",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T17:09:55Z",
+   "msg": "Con Stellar caído, la cuenta que sella con su llave lo sabe antes de tocar Sortear",
+   "pts": 8.14,
+   "nota": ""
+  },
+  {
+   "sha": "61205ac",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T16:31:23Z",
+   "msg": "La pantalla no queda encendida si el panel se cerró mientras la sala se creaba",
+   "pts": 5.39,
+   "nota": ""
+  },
+  {
+   "sha": "591cb55",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T16:16:23Z",
+   "msg": "La sala de juegos interactivos mantiene la pantalla encendida con el QR a la vista",
+   "pts": 6.13,
+   "nota": ""
+  },
+  {
+   "sha": "1c4b608",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T14:29:51Z",
+   "msg": "El ejemplo de los veinte códigos pasa los tipos estrictos del paquete",
+   "pts": 4.91,
+   "nota": ""
+  },
+  {
+   "sha": "f446c92",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T14:17:50Z",
+   "msg": "Lo que faltaba al juntar las cabeceras del sitio y el ejemplo web",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "c6b359b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T13:24:59Z",
+   "msg": "Lo que faltaba al juntar los cinco pedidos de servicios y navegadores",
+   "pts": 10,
+   "nota": ""
+  },
+  {
    "sha": "043b43d",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -821,6 +1041,16 @@
    "msg": "Cuando algo falla, se dice qué pasa y qué tocar (#1108)",
    "pts": 1.0,
    "nota": "import masivo (109 archivos)"
+  },
+  {
+   "sha": "d0d267d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T12:23:20Z",
+   "msg": "Esperar la ronda y distinguir suplentes al ver el show",
+   "pts": 9.67,
+   "nota": ""
   },
   {
    "sha": "b3407a2",
@@ -840,6 +1070,26 @@
    "date": "2026-12-30T10:57:10Z",
    "msg": "Lo que faltaba al juntar los siete pedidos del show, las redes y el sonido",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "906de48",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T10:44:06Z",
+   "msg": "Ejemplo web: retomar un sorteo con códigos en HTML y TypeScript",
+   "pts": 8.81,
+   "nota": ""
+  },
+  {
+   "sha": "94fa3fe",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T10:30:36Z",
+   "msg": "El sitio aplica las cabeceras aprobadas y el armado las comprueba",
+   "pts": 8.78,
    "nota": ""
   },
   {
@@ -983,6 +1233,26 @@
    "nota": ""
   },
   {
+   "sha": "34bfaf5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:21:38Z",
+   "msg": "Cómo comprobar sorteos sin Horizon: propuesta y medición",
+   "pts": 6.88,
+   "nota": ""
+  },
+  {
+   "sha": "a9646f3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:20:03Z",
+   "msg": "Aclarar cómo convivirían Oficial y Prueba con una llave",
+   "pts": 5.91,
+   "nota": ""
+  },
+  {
    "sha": "8859575",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -990,6 +1260,16 @@
    "date": "2026-12-30T03:08:46Z",
    "msg": "El auditor comprueba la mesa publicada y vuelve a avisar fallas",
    "pts": 8.42,
+   "nota": ""
+  },
+  {
+   "sha": "a22a4d6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:05:36Z",
+   "msg": "Cómo retirar el nombre sin perder el comprobante",
+   "pts": 6.13,
    "nota": ""
   },
   {
@@ -1503,6 +1783,16 @@
    "nota": ""
   },
   {
+   "sha": "3deb688",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:52:36Z",
+   "msg": "Proteger las respuestas del portero, el vigilante y la sala",
+   "pts": 9.03,
+   "nota": ""
+  },
+  {
    "sha": "bf47792",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1560,6 +1850,16 @@
    "date": "2026-12-29T12:13:10Z",
    "msg": "La guardia documenta las dos excepciones del show",
    "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "f1e9511",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:07:24Z",
+   "msg": "Vigilar la compatibilidad de las páginas y de lo que bajan después",
+   "pts": 9.86,
    "nota": ""
   },
   {
