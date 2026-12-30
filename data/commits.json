@@ -297583,5 +297583,3280 @@
     "d": 5
    }
   ]
+ },
+ "ce40709264732b3dc4481d81a2848730420d68a2": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-30T06:47:01Z",
+  "message": "fix(app): say when the wallet is connected but the sign-in failed (#658) (#667)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_flutter/lib/src/screens/wallet_sheet.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/state/wallet_controller.dart",
+    "a": 45,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/wallet_panel.dart",
+    "a": 48,
+    "d": 8
+   },
+   {
+    "f": "puls3_flutter/test/state/wallet_controller_session_test.dart",
+    "a": 108,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/wallet/wallet_connection_test.dart",
+    "a": 63,
+    "d": 0
+   }
+  ]
+ },
+ "0535056c932b9f14a7e00ccabb5aee00a4343d7d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-30T06:46:58Z",
+  "message": "fix(app): stop showing a fixed network fee before a payment (#657) (#666)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 19,
+    "d": 9
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/landing_content.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/hire_payment_view.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/screens/landing_screen_test.dart",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/ui/hire_payment_view_test.dart",
+    "a": 10,
+    "d": 0
+   }
+  ]
+ },
+ "99ecf527742fc705229979187396a25ec1eba766": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-30T06:46:55Z",
+  "message": "docs: link docs.puls3.org from the root README (#492) (#649)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.md",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "043b43d392b9cabfebb2b0d46ebcb1359fc89b39": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T13:15:01Z",
+  "message": "Cuando algo falla, se dice qué pasa y qué tocar (#1108)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-flujo.mjs",
+    "a": 20,
+    "d": 14
+   },
+   {
+    "f": "scripts/lib/flujo-mundo.mjs",
+    "a": 32,
+    "d": 4
+   },
+   {
+    "f": "src/avisos-de-la-herramienta.css",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/cura-de-la-carga.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/cura-de-la-carga.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/errores/sin-codigo.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ficha.css",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/games/bajar-los-de-los-premios.test.ts",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "src/games/bajar-los-de-los-premios.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/otro-lienzo.test.ts",
+    "a": 27,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/otro-lienzo.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/stage.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/herramienta-estilos.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 81,
+    "d": 96
+   },
+   {
+    "f": "src/juntos/caras.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/portada-pendiente.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 130,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/marco.css",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/portada.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/chequeo-red.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/chequeo-red.ts",
+    "a": 20,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/como-esta-internet.test.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/como-esta-internet.ts",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/red-umbrales.json",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/styles.css",
+    "a": 5,
+    "d": 55
+   },
+   {
+    "f": "src/ui/bajar-antes-partes.test.ts",
+    "a": 101,
+    "d": 0
+   },
+   {
+    "f": "src/ui/bajar-antes.test.ts",
+    "a": 229,
+    "d": 0
+   },
+   {
+    "f": "src/ui/bajar-antes.ts",
+    "a": 218,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir-sin-sello.test.ts",
+    "a": 0,
+    "d": 9
+   },
+   {
+    "f": "src/ui/draw-numero-tarda.test.ts",
+    "a": 172,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-orden-sin-sello.test.ts",
+    "a": 31,
+    "d": 4
+   },
+   {
+    "f": "src/ui/draw-varios-en-un-juego.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-ya-grabado.test.ts",
+    "a": 92,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 206,
+    "d": 56
+   },
+   {
+    "f": "src/ui/duracion.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espera.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/ui/firma-oficial-tabla.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-adelantado.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-espera-sin-reloj.test.ts",
+    "a": 122,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-juego-del-premio.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-lugares-soltar.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-no-sortear-ahora.test.ts",
+    "a": 196,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-premio.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-premios-lugar.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-proteger.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-renumerar.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-salida.test.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-sin-internet.test.ts",
+    "a": 412,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze-sin-sello-pendiente.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-sin-sorteos.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 288,
+    "d": 25
+   },
+   {
+    "f": "src/ui/ingreso-propio-ui.test.ts",
+    "a": 175,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-en-la-pagina.test.ts",
+    "a": 132,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-en-la-pagina.ts",
+    "a": 59,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-sello.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.css",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/volver-a-cargar.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/volver-a-cargar.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/noche-sin-ventanas.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/numero-que-llego.test.ts",
+    "a": 100,
+    "d": 0
+   },
+   {
+    "f": "src/ui/numero-que-llego.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/ui/numero-tarda.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla.ts",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "src/ui/por-que-tarda.test.ts",
+    "a": 99,
+    "d": 0
+   },
+   {
+    "f": "src/ui/por-que-tarda.ts",
+    "a": 69,
+    "d": 0
+   },
+   {
+    "f": "src/ui/quien-repone.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/ui/recargar-con-internet.test.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/ui/recargar-con-internet.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/red-acciones.test.ts",
+    "a": 24,
+    "d": 12
+   },
+   {
+    "f": "src/ui/red-acciones.ts",
+    "a": 14,
+    "d": 9
+   },
+   {
+    "f": "src/ui/red-patrocinio.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/red-tecla-vuelve.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 651,
+    "d": 77
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 253,
+    "d": 56
+   },
+   {
+    "f": "src/ui/sello-seguro.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sello-seguro.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ui/sello-sin-internet.test.ts",
+    "a": 216,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sello-sin-internet.ts",
+    "a": 183,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/disposicion.test.ts",
+    "a": 22,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/disposicion.ts",
+    "a": 20,
+    "d": 6
+   },
+   {
+    "f": "src/ui/show/escena.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/escena.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/ui/sin-pago-propio.test.ts",
+    "a": 10,
+    "d": 10
+   },
+   {
+    "f": "src/ui/sin-sello-textos.test.ts",
+    "a": 3,
+    "d": 26
+   },
+   {
+    "f": "src/ui/sin-sello-textos.ts",
+    "a": 3,
+    "d": 7
+   },
+   {
+    "f": "src/ui/sin-sello.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sin-sello.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/tapa-la-sala.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/tecla-de-recargar.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/toque-que-espera.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/ui/un-sorteo-un-contrato.test.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 92,
+    "d": 6
+   },
+   {
+    "f": "src/version-nueva.test.ts",
+    "a": 113,
+    "d": 1
+   },
+   {
+    "f": "src/version-nueva.ts",
+    "a": 71,
+    "d": 55
+   },
+   {
+    "f": "workers/enlaces/src/errores.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "b3407a2695304187834e61d2281176a8516557a4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T11:17:08Z",
+  "message": "Las páginas salen sin la sangría del HTML y entran en su tope",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/sin-sangria.d.mts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sin-sangria.mjs",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/sin-sangria.test.mjs",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "c3d389b06f6a5a36094bbd2e923f17a9699ef8d4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T10:57:10Z",
+  "message": "Lo que faltaba al juntar los siete pedidos del show, las redes y el sonido",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/en-tu-compu.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/evento.md",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "docs/local.en.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 16,
+    "d": 4
+   },
+   {
+    "f": "src/cercanos.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-pegado.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-pegado.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/evento-noche-pagina.test.ts",
+    "a": 23,
+    "d": 1
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 54,
+    "d": 11
+   },
+   {
+    "f": "src/games/en-hora.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/games/en-hora.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/pegar-comprobante.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/pegar-comprobante.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/redes.test.ts",
+    "a": 175,
+    "d": 22
+   },
+   {
+    "f": "src/redes.ts",
+    "a": 199,
+    "d": 54
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/comprobar.css",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/figuras.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/sound.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/sound.ts",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "src/state.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.test.ts",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 28,
+    "d": 19
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 1,
+    "d": 15
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/hoja-de-la-herramienta.ts",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.css",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.test.ts",
+    "a": 73,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.ts",
+    "a": 79,
+    "d": 23
+   },
+   {
+    "f": "src/ui/quienes-ya-ganaron.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/repeticion-enlace.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/repeticion-enlace.ts",
+    "a": 8,
+    "d": 14
+   },
+   {
+    "f": "src/ui/reproducir-show.css",
+    "a": 30,
+    "d": 17
+   },
+   {
+    "f": "src/ui/reproducir-show.test.ts",
+    "a": 216,
+    "d": 17
+   },
+   {
+    "f": "src/ui/reproducir-show.ts",
+    "a": 257,
+    "d": 55
+   },
+   {
+    "f": "src/ui/separar-show.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/caminos-al-show.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.ts",
+    "a": 0,
+    "d": 13
+   },
+   {
+    "f": "src/verify-varios-premios.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 55,
+    "d": 36
+   },
+   {
+    "f": "src/video/cuarto.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "verificar.html",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "88595758772cf93dfde1d4153c3bb37154051f46": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T03:08:46Z",
+  "message": "El auditor comprueba la mesa publicada y vuelve a avisar fallas",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/auditores.yml",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-ui.mjs",
+    "a": 138,
+    "d": 21
+   },
+   {
+    "f": "scripts/lib/vistas-flujo.test.mjs",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "725a4672ff05f37bc7cd6a7ed568b3b46010fca5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T00:36:39Z",
+  "message": "Ver de nuevo el show desde Comprobar y el evento",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/evento-noche-pagina.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "src/ui/compartir.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/ui/compartir.ts",
+    "a": 18,
+    "d": 2
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/repeticion-enlace.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/ui/repeticion-enlace.ts",
+    "a": 71,
+    "d": 0
+   },
+   {
+    "f": "src/ui/reproducir-show.css",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/reproducir-show.test.ts",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "src/ui/reproducir-show.ts",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "src/ui/un-sorteo-un-contrato.test.ts",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "src/verify-varios-premios.test.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 18,
+    "d": 4
+   }
+  ]
+ },
+ "af4bc0a0ed827a19a8a3297ab9a3dddb6f76e09e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T03:27:58Z",
+  "message": "Compartir los puestos de un sorteo en redes sin publicar la lista",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/evento.md",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/redes.test.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/redes.ts",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "verificar.html",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "1724e24faf79a41d839dd794322bb7e1971df4f3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T00:57:52Z",
+  "message": "Ver la portada y la herramienta publicadas al revisar un cambio",
+  "parents": 1,
+  "files": [
+   {
+    "f": "CONTRIBUTING.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/en-tu-compu.md",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "docs/local.en.md",
+    "a": 10,
+    "d": 1
+   }
+  ]
+ },
+ "3d7c67b7775762ec02a4fbe3b484048556f729a7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T03:04:47Z",
+  "message": "Abrir los términos junto a Sellar sin perder la lista",
+  "parents": 1,
+  "files": [
+   {
+    "f": "index.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/ui/ficha.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/terminos-al-sellar.test.ts",
+    "a": 5,
+    "d": 2
+   }
+  ]
+ },
+ "a9f0f960d3a1d0ebd9cb1a21d2376e0c402b63ee": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T01:13:06Z",
+  "message": "Liberar los lienzos de las fotos para compartir en iPhone",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/foto/pintar.test.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "src/foto/pintar.ts",
+    "a": 6,
+    "d": 1
+   }
+  ]
+ },
+ "6ab2bce899916b08bcc74efa5a7c441bb8172614": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T00:56:36Z",
+  "message": "Cortar los efectos en curso al apagar el sonido",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/games/llamas/pixi-race.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/sound.test.ts",
+    "a": 54,
+    "d": 1
+   },
+   {
+    "f": "src/sound.ts",
+    "a": 40,
+    "d": 3
+   }
+  ]
+ },
+ "834210b6ba1fdb07e05a97bc976635671cf03a15": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T09:24:57Z",
+  "message": "Los Términos dicen lo de las visitas con menos y entran en su tope",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/contar.test.ts",
+    "a": 6,
+    "d": 12
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/visitas-desde.ts",
+    "a": 0,
+    "d": 5
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "88a64979d946e2e4e19bab8fdc2c2cf25ee51c4d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T08:46:02Z",
+  "message": "Lo que faltaba al juntar los seis pedidos de visitas y medidas",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/operacion.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/tiempos.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/visitas-terminos.md",
+    "a": 0,
+    "d": 67
+   },
+   {
+    "f": "packages/distribution/page.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/fechas-del-mapa.mjs",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "src/analytics.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/campana/cara/pagina.ts",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "src/contar.test.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "src/entrada-portada.ts",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/mundo/noche.ts",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "src/medidas-apagadas.test.ts",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "src/paginas-dicen-lo-de-hoy.test.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/tiempos-informe.ts",
+    "a": 9,
+    "d": 8
+   },
+   {
+    "f": "src/tiempos.test.ts",
+    "a": 22,
+    "d": 19
+   },
+   {
+    "f": "src/tiempos.ts",
+    "a": 7,
+    "d": 16
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/visitas-desde.ts",
+    "a": 13,
+    "d": 7
+   },
+   {
+    "f": "src/visitas.test.ts",
+    "a": 101,
+    "d": 68
+   },
+   {
+    "f": "src/visitas.ts",
+    "a": 32,
+    "d": 36
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/src/conteo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/metricas-diarias.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "workers/metricas-diarias.ts",
+    "a": 22,
+    "d": 30
+   },
+   {
+    "f": "workers/panel/pantalla/README.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "workers/panel/pantalla/calculos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/panel/pantalla/calculos.ts",
+    "a": 16,
+    "d": 14
+   },
+   {
+    "f": "workers/panel/pantalla/ejemplo.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "workers/panel/pantalla/pantalla.test.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "workers/panel/pantalla/pantalla.ts",
+    "a": 18,
+    "d": 17
+   },
+   {
+    "f": "workers/panel/tsconfig.json",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "8e5f2c5831ca8aaf0c1b97555b693001bef4b5ad": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T16:57:09Z",
+  "message": "Explicar el conteo de visitas en los Términos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "public/sitemap.xml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/contar.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/visitas-desde.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "terminos.html",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "b3cdf72b5fe9a61e786c764b3253fdf14cd67567": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-28T02:53:42Z",
+  "message": "Preparar el conteo de visitas sin activarlo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/visitas-terminos.md",
+    "a": 67,
+    "d": 0
+   },
+   {
+    "f": "src/campana/cara/pagina.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/entrada-portada.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/noche.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/pagina.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/visitas.test.ts",
+    "a": 106,
+    "d": 0
+   },
+   {
+    "f": "src/visitas.ts",
+    "a": 53,
+    "d": 0
+   }
+  ]
+ },
+ "bb3b7eab62e87f1ea2d380156969a05ff89973cd": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T13:54:32Z",
+  "message": "El navegador mide cuánto tarda el sello sin guardar datos personales",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/prueba-llave/reglas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 12,
+    "d": 1
+   },
+   {
+    "f": "src/ui/medir-sello.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/medir-sello.ts",
+    "a": 17,
+    "d": 0
+   }
+  ]
+ },
+ "38a31bb0f8de10afac802de370d4372d68f7199f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:22:47Z",
+  "message": "Preparar los tiempos por página sin identificar a quien participa",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/tiempos.md",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/tiempos-informe.ts",
+    "a": 37,
+    "d": 0
+   },
+   {
+    "f": "src/tiempos.test.ts",
+    "a": 122,
+    "d": 0
+   },
+   {
+    "f": "src/tiempos.ts",
+    "a": 124,
+    "d": 0
+   }
+  ]
+ },
+ "5a29136391dabd367c403cb7e73f0c0ab4694166": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T13:07:36Z",
+  "message": "Preparar el resumen diario del portero y la sala con solo cifras",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/metricas-diarias.test.ts",
+    "a": 77,
+    "d": 0
+   },
+   {
+    "f": "workers/metricas-diarias.ts",
+    "a": 107,
+    "d": 0
+   }
+  ]
+ },
+ "1d0106049b52fe982228d9ad3586f804f2187b2d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-28T02:40:04Z",
+  "message": "El panel separa las redes y distingue los días sin datos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/panel/pantalla/README.md",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/calculos.test.ts",
+    "a": 122,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/calculos.ts",
+    "a": 137,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/csv.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/ejemplo.ts",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/pantalla.css",
+    "a": 61,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/pantalla.test.ts",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "workers/panel/pantalla/pantalla.ts",
+    "a": 200,
+    "d": 0
+   }
+  ]
+ },
+ "fb804aff39bb10c46d5b2918d777eef96b1a9fe1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T08:35:51Z",
+  "message": "La página se recupera sola una vez antes de pedir Recargar (#1104)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture.md",
+    "a": 9,
+    "d": 4
+   },
+   {
+    "f": "package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-carga.mjs",
+    "a": 159,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/carga-cortada.mjs",
+    "a": 78,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/carga-cortada.test.mjs",
+    "a": 48,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vigia-de-carga.test.mjs",
+    "a": 58,
+    "d": 14
+   },
+   {
+    "f": "src/cura-de-la-carga.test.ts",
+    "a": 350,
+    "d": 0
+   },
+   {
+    "f": "src/cura-de-la-carga.ts",
+    "a": 166,
+    "d": 0
+   },
+   {
+    "f": "src/entrada-portada.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/main.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/portada-carga.test.ts",
+    "a": 103,
+    "d": 1
+   },
+   {
+    "f": "src/portada-carga.ts",
+    "a": 51,
+    "d": 23
+   },
+   {
+    "f": "src/portada-pendiente.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/vigia-de-carga.js",
+    "a": 78,
+    "d": 55
+   },
+   {
+    "f": "vercel.json",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "cec54c74ee50684d5b501e287fa818b632b68057": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T07:13:50Z",
+  "message": "En vivo: el celular nunca dice que ganó quien ya no tiene el premio (#1103)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/fechas-del-mapa.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/alta-textos-con-cobro.test.ts",
+    "a": 9,
+    "d": 6
+   },
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 9,
+    "d": 5
+   },
+   {
+    "f": "src/confianza-fecha.test.ts",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "src/evento-desde.test.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/i18n-modo-oficial.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/caras.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/celular.ts",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/cara.test.ts",
+    "a": 401,
+    "d": 13
+   },
+   {
+    "f": "src/juntos/mundo/cara.ts",
+    "a": 78,
+    "d": 35
+   },
+   {
+    "f": "src/juntos/mundo/estilos.test.ts",
+    "a": 124,
+    "d": 5
+   },
+   {
+    "f": "src/juntos/mundo/gano-munecos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/gano.test.ts",
+    "a": 44,
+    "d": 4
+   },
+   {
+    "f": "src/juntos/mundo/gano.ts",
+    "a": 38,
+    "d": 10
+   },
+   {
+    "f": "src/juntos/mundo/mi-premio.ts",
+    "a": 99,
+    "d": 30
+   },
+   {
+    "f": "src/juntos/mundo/noche.css",
+    "a": 32,
+    "d": 11
+   },
+   {
+    "f": "src/juntos/pizarra.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/sala.test.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/sala.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/soy.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/participante-vestido.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "terminos.html",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "ee4e4d59bfd3db954db18bc1bdd8838f38825754": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T06:26:21Z",
+  "message": "Lo que faltaba al juntar los siete pedidos del asistente remoto",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/en-el-armado.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/mcp/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/mcp/follow.md",
+    "a": 23,
+    "d": 10
+   },
+   {
+    "f": "packages/mcp/guide.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "packages/mcp/prepare.md",
+    "a": 25,
+    "d": 13
+   },
+   {
+    "f": "packages/mcp/remote.md",
+    "a": 11,
+    "d": 10
+   },
+   {
+    "f": "packages/mcp/src/approvals.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/mcp/src/follow.test.ts",
+    "a": 84,
+    "d": 25
+   },
+   {
+    "f": "packages/mcp/src/follow.ts",
+    "a": 58,
+    "d": 36
+   },
+   {
+    "f": "packages/mcp/src/games.test.ts",
+    "a": 33,
+    "d": 20
+   },
+   {
+    "f": "packages/mcp/src/games.ts",
+    "a": 35,
+    "d": 26
+   },
+   {
+    "f": "packages/mcp/src/guard.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/guide-text.ts",
+    "a": 32,
+    "d": 13
+   },
+   {
+    "f": "packages/mcp/src/guide.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "packages/mcp/src/prepare.test.ts",
+    "a": 112,
+    "d": 37
+   },
+   {
+    "f": "packages/mcp/src/prepare.ts",
+    "a": 73,
+    "d": 85
+   },
+   {
+    "f": "packages/mcp/src/remote.test.ts",
+    "a": 59,
+    "d": 9
+   },
+   {
+    "f": "packages/mcp/src/remote.ts",
+    "a": 26,
+    "d": 8
+   },
+   {
+    "f": "packages/mcp/src/repeat.ts",
+    "a": 168,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/session.ts",
+    "a": 3,
+    "d": 10
+   },
+   {
+    "f": "packages/mcp/src/watch.test.ts",
+    "a": 46,
+    "d": 6
+   },
+   {
+    "f": "packages/mcp/src/watch.ts",
+    "a": 65,
+    "d": 23
+   },
+   {
+    "f": "packages/mcp/vite.config.ts",
+    "a": 2,
+    "d": 12
+   },
+   {
+    "f": "packages/mcp/watch.md",
+    "a": 15,
+    "d": 12
+   },
+   {
+    "f": "packages/sdk/vite.config.ts",
+    "a": 2,
+    "d": 16
+   }
+  ]
+ },
+ "c5926a7476cc0afc0352f2d23bc8894c2eacf21b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:55:38Z",
+  "message": "Cuatro avisos de cambio para el sorteo en la red de prueba",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/api/eventos.md",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "packages/api/draw-events.mjs",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "packages/api/draw-events.test.mjs",
+    "a": 44,
+    "d": 0
+   }
+  ]
+ },
+ "02d927e49b2e2f808875aff5ef4a1fa768d0c3d3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:52:44Z",
+  "message": "feat: revisar y confirmar el sorteo por cuenta en el asistente",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/prepare.md",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/prepare.test.ts",
+    "a": 178,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/prepare.ts",
+    "a": 162,
+    "d": 0
+   }
+  ]
+ },
+ "11eba93e15c3a96c8906be6762b3a45c998ef716": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:52:13Z",
+  "message": "feat: entregar el enlace para ver el sorteo desde el chat",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/src/watch.test.ts",
+    "a": 132,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/watch.ts",
+    "a": 114,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/watch.md",
+    "a": 20,
+    "d": 0
+   }
+  ]
+ },
+ "56fa7783842602f2c81db9d8f4038af509737281": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:43:32Z",
+  "message": "feat: seguir sorteos por cuenta sin dejar abierto el chat",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/follow.md",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/follow.test.ts",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/follow.ts",
+    "a": 125,
+    "d": 0
+   }
+  ]
+ },
+ "c2f372d3b99b658988c51b2ac34e94a564541619": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:38:18Z",
+  "message": "Preparar la guía del asistente y la ayuda de solo lectura",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/guide.md",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/guide-text.ts",
+    "a": 97,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/guide.test.ts",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/guide.ts",
+    "a": 49,
+    "d": 0
+   }
+  ]
+ },
+ "0007cb12e5b1cc975518405693977dbe0efdf17e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:37:25Z",
+  "message": "Preparar el acceso al asistente remoto por cuenta",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/remote.md",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/remote.test.ts",
+    "a": 120,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/remote.ts",
+    "a": 109,
+    "d": 0
+   }
+  ]
+ },
+ "20bc4d55f7d6b440230a6f1f1dadf1f9f699d9c1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:39:19Z",
+  "message": "Consultar y recomendar juegos desde el asistente",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/README.es.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/README.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/games.test.ts",
+    "a": 96,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/games.ts",
+    "a": 116,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/server.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/vite.config.ts",
+    "a": 11,
+    "d": 1
+   }
+  ]
+ },
+ "955d988e5680d7709d2c928cb43da3a95417ce8d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T05:12:03Z",
+  "message": "Lo que faltaba al juntar los siete pedidos del SDK",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": ".gitignore",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/api/README.md",
+    "a": 9,
+    "d": 2
+   },
+   {
+    "f": "docs/distribution.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/lista-con-codigos.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/README.md",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "packages/api/check.py",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "packages/api/contract.test.mjs",
+    "a": 5,
+    "d": 8
+   },
+   {
+    "f": "packages/api/requirements.txt",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "packages/check-built.mjs",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "packages/check-example.mjs",
+    "a": 35,
+    "d": 11
+   },
+   {
+    "f": "packages/check/LICENSE",
+    "a": 0,
+    "d": 21
+   },
+   {
+    "f": "packages/check/README.es.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/check/README.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/check/src/element.test.ts",
+    "a": 11,
+    "d": 7
+   },
+   {
+    "f": "packages/check/src/more.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/distribution/licenses.ts",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "packages/distribution/test.mjs",
+    "a": 22,
+    "d": 6
+   },
+   {
+    "f": "packages/mcp/src/server.test.ts",
+    "a": 11,
+    "d": 12
+   },
+   {
+    "f": "packages/sdk/LICENSE",
+    "a": 0,
+    "d": 21
+   },
+   {
+    "f": "packages/sdk/README.es.md",
+    "a": 17,
+    "d": 12
+   },
+   {
+    "f": "packages/sdk/README.md",
+    "a": 19,
+    "d": 14
+   },
+   {
+    "f": "packages/sdk/examples.test.mjs",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/examples/resume.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "packages/sdk/offline.es.md",
+    "a": 13,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/offline.md",
+    "a": 13,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/src/codes.test.ts",
+    "a": 156,
+    "d": 9
+   },
+   {
+    "f": "packages/sdk/src/codes.ts",
+    "a": 88,
+    "d": 46
+   },
+   {
+    "f": "packages/sdk/src/errors.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/index.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/sdk/src/offline.test.ts",
+    "a": 62,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/src/offline.ts",
+    "a": 57,
+    "d": 28
+   },
+   {
+    "f": "packages/sdk/src/receipt.ts",
+    "a": 20,
+    "d": 4
+   },
+   {
+    "f": "packages/sdk/src/tinkazo.ts",
+    "a": 1,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/src/types.ts",
+    "a": 21,
+    "d": 17
+   },
+   {
+    "f": "packages/sdk/src/verify.ts",
+    "a": 4,
+    "d": 33
+   },
+   {
+    "f": "public/docs/openapi-v1.yaml",
+    "a": 6,
+    "d": 1
+   }
+  ]
+ },
+ "7a9001a6acdb6ad19303ef7a4eed230deece01f5": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:59:21Z",
+  "message": "El SDK comprueba las tres entradas entre cuarenta del asistente",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/mcp/src/server.test.ts",
+    "a": 28,
+    "d": 0
+   }
+  ]
+ },
+ "65e611df6be3c72d1eb6ab3cc4e73444f10b4f91": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:57:54Z",
+  "message": "Un ejemplo para retomar veinte códigos y comprobar el mismo sorteo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/README.md",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/examples.test.mjs",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/examples/resume.ts",
+    "a": 21,
+    "d": 0
+   }
+  ]
+ },
+ "bf477923ac2ad158201121237384656818416f36": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T12:45:24Z",
+  "message": "El SDK y Comprobalo distinguen eventos y versiones más nuevas",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/check/README.es.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/check/README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/check/src/more.test.ts",
+    "a": 24,
+    "d": 1
+   },
+   {
+    "f": "packages/check/src/more.ts",
+    "a": 6,
+    "d": 14
+   },
+   {
+    "f": "packages/check/src/words.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/mcp/src/server.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/README.es.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/README.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/tinkazo.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "packages/sdk/src/verify.ts",
+    "a": 35,
+    "d": 3
+   }
+  ]
+ },
+ "b81fe7dd93fd328421cd136660f5b0795dfcb541": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:42:53Z",
+  "message": "Revisar listas y recomendar juegos sin conectar una cuenta",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/distribution/licenses.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "packages/sdk/offline.es.md",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/offline.md",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/package.json",
+    "a": 8,
+    "d": 2
+   },
+   {
+    "f": "packages/sdk/src/offline.test.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/offline.ts",
+    "a": 89,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/people.ts",
+    "a": 75,
+    "d": 40
+   },
+   {
+    "f": "packages/sdk/src/review.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/tinkazo.ts",
+    "a": 4,
+    "d": 57
+   },
+   {
+    "f": "packages/sdk/types.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/sdk/vite.config.ts",
+    "a": 22,
+    "d": 6
+   }
+  ]
+ },
+ "e4ae2fbc85056d7e2252da2d08f3f1cbb41f1f0e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:48:13Z",
+  "message": "Preparar el SDK y Comprobalo para instalar en otra web",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/distribution.md",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "packages/check-built.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "packages/check/LICENSE",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "packages/check/package.json",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "packages/check/vite.config.ts",
+    "a": 11,
+    "d": 25
+   },
+   {
+    "f": "packages/distribution/licenses.ts",
+    "a": 31,
+    "d": 0
+   },
+   {
+    "f": "packages/distribution/page.mjs",
+    "a": 106,
+    "d": 0
+   },
+   {
+    "f": "packages/distribution/test.mjs",
+    "a": 85,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/LICENSE",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/package.json",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/vite.config.ts",
+    "a": 3,
+    "d": 2
+   }
+  ]
+ },
+ "6454e3144764b520f35bd31a033a53028face775": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T01:13:56Z",
+  "message": "Sorteos con códigos sin publicar la lista de nombres",
+  "parents": 1,
+  "files": [
+   {
+    "f": "packages/check/README.es.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "packages/check/README.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "packages/check/src/element.test.ts",
+    "a": 35,
+    "d": 3
+   },
+   {
+    "f": "packages/sdk/README.es.md",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/README.md",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/codes.test.ts",
+    "a": 69,
+    "d": 25
+   },
+   {
+    "f": "packages/sdk/src/codes.ts",
+    "a": 128,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/index.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "packages/sdk/src/types.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/participaciones.test.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/participaciones.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "1c332549b5fea6c22442d3e58b4d6b29a842a266": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T00:42:45Z",
+  "message": "Contrato HTTP de sorteos con estados, límites y errores",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/api/README.md",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "packages/api/cases.json",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "packages/api/check.py",
+    "a": 87,
+    "d": 0
+   },
+   {
+    "f": "packages/api/contract.test.mjs",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "public/docs/openapi-v1.yaml",
+    "a": 497,
+    "d": 0
+   }
+  ]
+ },
+ "6bdbec2e6e037af99e8a6ff90dbd3557c2e2dcee": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T05:02:24Z",
+  "message": "Entrar contesta enseguida, y la tecla vuelve a decir Entrar para sellar (#1100)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/trozos-en-circulo.d.mts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/trozos-en-circulo.mjs",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/trozos-en-circulo.test.mjs",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/entrada-portada.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/portada-adelanta.test.ts",
+    "a": 79,
+    "d": 0
+   },
+   {
+    "f": "src/portada-adelanta.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/portada-carga.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 14,
+    "d": 0
+   }
+  ]
+ },
+ "de5a72e5f0bfb34d57efa8074c6a90e8a6b5f77d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T04:06:53Z",
+  "message": "La marca de los turnos avisados no hace bajar la herramienta",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/portada-pendiente.test.ts",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "b2e5c7e1459a09fe2da3e29958c05ffc6a4aac99": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-30T03:54:54Z",
+  "message": "Lo que faltaba al juntar los ocho arreglos de pantallas y turnos",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/auditores.yml",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "blog/sorteo-de-temas.html",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-modos.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/browser.mjs",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/humo.mjs",
+    "a": 26,
+    "d": 5
+   },
+   {
+    "f": "scripts/lib/humo.test.mjs",
+    "a": 35,
+    "d": 10
+   },
+   {
+    "f": "scripts/smoke.mjs",
+    "a": 15,
+    "d": 11
+   },
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/al-imprimir.test.ts",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "src/al-imprimir.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/blog/guias-que-contestan.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/enlace-en-otro-navegador.css",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-en-otro-navegador.test.ts",
+    "a": 29,
+    "d": 5
+   },
+   {
+    "f": "src/enlace-en-otro-navegador.ts",
+    "a": 4,
+    "d": 8
+   },
+   {
+    "f": "src/evento.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/mundo/la-lista.ts",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.test.ts",
+    "a": 25,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/puertas.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/puertas.css",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/sitio/puertas.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/styles.css",
+    "a": 12,
+    "d": 3
+   },
+   {
+    "f": "src/textos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/avisar-turno.test.ts",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "src/ui/copiar-texto.ts",
+    "a": 23,
+    "d": 16
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/estadio-controles.test.ts",
+    "a": 23,
+    "d": 5
+   },
+   {
+    "f": "src/ui/estadio-controles.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/lista-de-turnos.ts",
+    "a": 41,
+    "d": 28
+   },
+   {
+    "f": "src/ui/lista-por-tramos.test.ts",
+    "a": 153,
+    "d": 19
+   },
+   {
+    "f": "src/ui/momento-teclas.test.ts",
+    "a": 61,
+    "d": 18
+   },
+   {
+    "f": "src/ui/orden-de-turnos.test.ts",
+    "a": 44,
+    "d": 6
+   },
+   {
+    "f": "src/ui/qr-grande.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/qr-grande.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/qr-tocar.test.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/ui/resultado-ganadores.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/sala.ts",
+    "a": 71,
+    "d": 16
+   },
+   {
+    "f": "src/ui/teclas-de-presentacion.ts",
+    "a": 16,
+    "d": 3
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "178c43fe89b49ede3a7b54fd0b85b627043e1818": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T19:04:36Z",
+  "message": "Comprobar que se dibuje cada juego del selector",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/auditores.yml",
+    "a": 4,
+    "d": 54
+   },
+   {
+    "f": "scripts/lib/humo.mjs",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/humo.test.mjs",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/vistas-flujo.test.mjs",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "scripts/smoke.mjs",
+    "a": 31,
+    "d": 7
+   }
+  ]
+ },
+ "35a5b6bb4f89fcba0f23ff66fcf48232af8feb6b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:30:16Z",
+  "message": "Abrir Turnos desde la tarjeta de exposiciones",
+  "parents": 1,
+  "files": [
+   {
+    "f": "sorteo-en-clase.html",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/puertas.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/puertas.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/puertas.test.ts",
+    "a": 10,
+    "d": 0
+   }
+  ]
+ },
+ "9044c98b7f7149085a46307f3176dcb7a94f031d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:08:23Z",
+  "message": "Mandar al grupo el orden de los turnos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-modos.mjs",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/textos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/lista-de-turnos.ts",
+    "a": 11,
+    "d": 12
+   },
+   {
+    "f": "src/ui/orden-de-turnos.test.ts",
+    "a": 31,
+    "d": 4
+   }
+  ]
+ },
+ "239d91f1a994b07fc8a88f4b291968235f3211a4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:07:55Z",
+  "message": "Avisar cada turno y recordar a quién se avisó",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/avisar-turno.test.ts",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "src/ui/lista-de-turnos.ts",
+    "a": 52,
+    "d": 2
+   },
+   {
+    "f": "src/ui/resultado-ganadores.ts",
+    "a": 5,
+    "d": 2
+   }
+  ]
+ },
+ "e9c4d693a20ab4574e16fbfe8edc2fbfa54c3071": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:07:42Z",
+  "message": "Preguntar antes de salir mientras se arma el video",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/video/fabrica.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/fabrica.ts",
+    "a": 12,
+    "d": 2
+   }
+  ]
+ },
+ "572a9e6bf2568ad49057235fb1ba17db49e5f23f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T17:54:44Z",
+  "message": "Evitar que F5 y Mayús + F5 recarguen en pleno sorteo",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momento-teclas.test.ts",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "src/ui/teclas-de-presentacion.ts",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "c8d2a716283bc7ad4a855efcf8a07445e62c9fd6": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:06:45Z",
+  "message": "Recorrer la lista proyectada sin achicar los nombres de más",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/juntos/mundo/la-lista.ts",
+    "a": 13,
+    "d": 4
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/mundo/pantalla.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/styles.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/lista-por-tramos.test.ts",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sala.ts",
+    "a": 38,
+    "d": 2
+   }
+  ]
+ },
+ "11ba5a534853309f50e0087581d477fe6b400a29": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-29T18:04:28Z",
+  "message": "Esconder el puntero quieto en el juego y las pantallas proyectadas",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/styles.css",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-grande.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/estadio-controles.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pantalla-stand.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/puntero.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sala-mandar.test.ts",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sala.ts",
+    "a": 3,
+    "d": 0
+   }
+  ]
  }
 }

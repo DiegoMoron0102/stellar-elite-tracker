@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-30T04:13:15+00:00",
+ "generado": "2026-12-30T13:25:56+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14740.28,
-   "per_capita": 14740.28,
-   "commits": 2183,
-   "pts_commits": 14326.28,
+   "total": 15115.27,
+   "per_capita": 15115.27,
+   "commits": 2230,
+   "pts_commits": 14701.27,
    "dias_activos": 81,
    "contribuidores": [
     "GuidoSV7",
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 3282.08,
-   "per_capita": 3282.08,
-   "commits": 425,
-   "pts_commits": 2994.08,
-   "dias_activos": 54,
+   "total": 3306.14,
+   "per_capita": 3306.14,
+   "commits": 428,
+   "pts_commits": 3013.14,
+   "dias_activos": 55,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -352,7 +352,8 @@
    "2026-12-26": 36.66,
    "2026-12-27": 32.849999999999994,
    "2026-12-28": 42.47,
-   "2026-12-29": 63.9
+   "2026-12-29": 63.9,
+   "2026-12-30": 19.060000000000002
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -434,9 +435,9 @@
    "2026-12-24": 83.48,
    "2026-12-25": 287.39000000000004,
    "2026-12-26": 344.0099999999999,
-   "2026-12-28": 20.58,
-   "2026-12-29": 263.47,
-   "2026-12-30": 21.72
+   "2026-12-28": 39.48,
+   "2026-12-29": 473.4199999999999,
+   "2026-12-30": 167.86
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -612,7 +613,8 @@
    "2026-12-26": 4,
    "2026-12-27": 4,
    "2026-12-28": 6,
-   "2026-12-29": 8
+   "2026-12-29": 8,
+   "2026-12-30": 3
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -694,9 +696,9 @@
    "2026-12-24": 18,
    "2026-12-25": 48,
    "2026-12-26": 52,
-   "2026-12-28": 3,
-   "2026-12-29": 37,
-   "2026-12-30": 4
+   "2026-12-28": 5,
+   "2026-12-29": 63,
+   "2026-12-30": 23
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -811,6 +813,156 @@
  },
  "commits": [
   {
+   "sha": "043b43d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T13:15:01Z",
+   "msg": "Cuando algo falla, se dice qué pasa y qué tocar (#1108)",
+   "pts": 1.0,
+   "nota": "import masivo (109 archivos)"
+  },
+  {
+   "sha": "b3407a2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T11:17:08Z",
+   "msg": "Las páginas salen sin la sangría del HTML y entran en su tope",
+   "pts": 6.0,
+   "nota": ""
+  },
+  {
+   "sha": "c3d389b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T10:57:10Z",
+   "msg": "Lo que faltaba al juntar los siete pedidos del show, las redes y el sonido",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "834210b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T09:24:57Z",
+   "msg": "Los Términos dicen lo de las visitas con menos y entran en su tope",
+   "pts": 6.7,
+   "nota": ""
+  },
+  {
+   "sha": "88a6497",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T08:46:02Z",
+   "msg": "Lo que faltaba al juntar los seis pedidos de visitas y medidas",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "fb804af",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T08:35:51Z",
+   "msg": "La página se recupera sola una vez antes de pedir Recargar (#1104)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "cec54c7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T07:13:50Z",
+   "msg": "En vivo: el celular nunca dice que ganó quien ya no tiene el premio (#1103)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "ce40709",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-30T06:47:01Z",
+   "msg": "fix(app): say when the wallet is connected but the sign-in failed (#658) (#667)",
+   "pts": 9.13,
+   "nota": ""
+  },
+  {
+   "sha": "0535056",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-30T06:46:58Z",
+   "msg": "fix(app): stop showing a fixed network fee before a payment (#657) (#666)",
+   "pts": 7.93,
+   "nota": ""
+  },
+  {
+   "sha": "99ecf52",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-30T06:46:55Z",
+   "msg": "docs: link docs.puls3.org from the root README (#492) (#649)",
+   "pts": 2.0,
+   "nota": ""
+  },
+  {
+   "sha": "ee4e4d5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T06:26:21Z",
+   "msg": "Lo que faltaba al juntar los siete pedidos del asistente remoto",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "955d988",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T05:12:03Z",
+   "msg": "Lo que faltaba al juntar los siete pedidos del SDK",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6bdbec2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T05:02:24Z",
+   "msg": "Entrar contesta enseguida, y la tecla vuelve a decir Entrar para sellar (#1100)",
+   "pts": 8.69,
+   "nota": ""
+  },
+  {
+   "sha": "de5a72e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T04:06:53Z",
+   "msg": "La marca de los turnos avisados no hace bajar la herramienta",
+   "pts": 2.0,
+   "nota": ""
+  },
+  {
+   "sha": "b2e5c7e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T03:54:54Z",
+   "msg": "Lo que faltaba al juntar los ocho arreglos de pantallas y turnos",
+   "pts": 10,
+   "nota": ""
+  },
+  {
    "sha": "264606e",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -818,6 +970,36 @@
    "date": "2026-12-30T03:35:10Z",
    "msg": "Lo que faltaba al juntar los tres arreglos de velocidad de la portada",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "af4bc0a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:27:58Z",
+   "msg": "Compartir los puestos de un sorteo en redes sin publicar la lista",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "8859575",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:08:46Z",
+   "msg": "El auditor comprueba la mesa publicada y vuelve a avisar fallas",
+   "pts": 8.42,
+   "nota": ""
+  },
+  {
+   "sha": "3d7c67b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T03:04:47Z",
+   "msg": "Abrir los términos junto a Sellar sin perder la lista",
+   "pts": 5.0,
    "nota": ""
   },
   {
@@ -841,6 +1023,36 @@
    "nota": "import masivo (53 archivos)"
   },
   {
+   "sha": "a9f0f96",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T01:13:06Z",
+   "msg": "Liberar los lienzos de las fotos para compartir en iPhone",
+   "pts": 6.29,
+   "nota": ""
+  },
+  {
+   "sha": "1724e24",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T00:57:52Z",
+   "msg": "Ver la portada y la herramienta publicadas al revisar un cambio",
+   "pts": 5.64,
+   "nota": ""
+  },
+  {
+   "sha": "6ab2bce",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T00:56:36Z",
+   "msg": "Cortar los efectos en curso al apagar el sonido",
+   "pts": 7.74,
+   "nota": ""
+  },
+  {
    "sha": "5510b88",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -851,6 +1063,36 @@
    "nota": ""
   },
   {
+   "sha": "725a467",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T00:36:39Z",
+   "msg": "Ver de nuevo el show desde Comprobar y el evento",
+   "pts": 9.83,
+   "nota": ""
+  },
+  {
+   "sha": "178c43f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T19:04:36Z",
+   "msg": "Comprobar que se dibuje cada juego del selector",
+   "pts": 8.38,
+   "nota": ""
+  },
+  {
+   "sha": "35a5b6b",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:30:16Z",
+   "msg": "Abrir Turnos desde la tarjeta de exposiciones",
+   "pts": 5.52,
+   "nota": ""
+  },
+  {
    "sha": "a07740f",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -858,6 +1100,66 @@
    "date": "2026-12-29T18:11:53Z",
    "msg": "Las pruebas que fallaban solas ya no frenan a nadie (#1066)",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9044c98",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:08:23Z",
+   "msg": "Mandar al grupo el orden de los turnos",
+   "pts": 7.07,
+   "nota": ""
+  },
+  {
+   "sha": "239d91f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:07:55Z",
+   "msg": "Avisar cada turno y recordar a quién se avisó",
+   "pts": 7.74,
+   "nota": ""
+  },
+  {
+   "sha": "e9c4d69",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:07:42Z",
+   "msg": "Preguntar antes de salir mientras se arma el video",
+   "pts": 6.39,
+   "nota": ""
+  },
+  {
+   "sha": "c8d2a71",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:06:45Z",
+   "msg": "Recorrer la lista proyectada sin achicar los nombres de más",
+   "pts": 7.94,
+   "nota": ""
+  },
+  {
+   "sha": "11ba5a5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T18:04:28Z",
+   "msg": "Esconder el puntero quieto en el juego y las pantallas proyectadas",
+   "pts": 7.02,
+   "nota": ""
+  },
+  {
+   "sha": "572a9e6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:54:44Z",
+   "msg": "Evitar que F5 y Mayús + F5 recarguen en pleno sorteo",
+   "pts": 6.21,
    "nota": ""
   },
   {
@@ -961,6 +1263,16 @@
    "nota": ""
   },
   {
+   "sha": "8e5f2c5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T16:57:09Z",
+   "msg": "Explicar el conteo de visitas en los Términos",
+   "pts": 6.52,
+   "nota": ""
+  },
+  {
    "sha": "154a371",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1061,6 +1373,16 @@
    "nota": ""
   },
   {
+   "sha": "bb3b7ea",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:54:32Z",
+   "msg": "El navegador mide cuánto tarda el sello sin guardar datos personales",
+   "pts": 7.21,
+   "nota": ""
+  },
+  {
    "sha": "57f7730",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1121,6 +1443,16 @@
    "nota": ""
   },
   {
+   "sha": "5a29136",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:07:36Z",
+   "msg": "Preparar el resumen diario del portero y la sala con solo cifras",
+   "pts": 8.53,
+   "nota": ""
+  },
+  {
    "sha": "f2b25f3",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1141,6 +1473,46 @@
    "nota": ""
   },
   {
+   "sha": "7a9001a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:59:21Z",
+   "msg": "El SDK comprueba las tres entradas entre cuarenta del asistente",
+   "pts": 5.86,
+   "nota": ""
+  },
+  {
+   "sha": "65e611d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:57:54Z",
+   "msg": "Un ejemplo para retomar veinte códigos y comprobar el mismo sorteo",
+   "pts": 7.15,
+   "nota": ""
+  },
+  {
+   "sha": "c5926a7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:55:38Z",
+   "msg": "Cuatro avisos de cambio para el sorteo en la red de prueba",
+   "pts": 7.85,
+   "nota": ""
+  },
+  {
+   "sha": "bf47792",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:45:24Z",
+   "msg": "El SDK y Comprobalo distinguen eventos y versiones más nuevas",
+   "pts": 7.81,
+   "nota": ""
+  },
+  {
    "sha": "11c19fd",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1158,6 +1530,16 @@
    "date": "2026-12-29T12:36:58Z",
    "msg": "Qué revisar en el sonido de los ocho juegos antes de un evento",
    "pts": 5.86,
+   "nota": ""
+  },
+  {
+   "sha": "38a31bb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:22:47Z",
+   "msg": "Preparar los tiempos por página sin identificar a quien participa",
+   "pts": 9.25,
    "nota": ""
   },
   {
@@ -1301,6 +1683,106 @@
    "nota": ""
   },
   {
+   "sha": "6454e31",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T01:13:56Z",
+   "msg": "Sorteos con códigos sin publicar la lista de nombres",
+   "pts": 9.55,
+   "nota": ""
+  },
+  {
+   "sha": "02d927e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:52:44Z",
+   "msg": "feat: revisar y confirmar el sorteo por cuenta en el asistente",
+   "pts": 9.5,
+   "nota": ""
+  },
+  {
+   "sha": "11eba93",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:52:13Z",
+   "msg": "feat: entregar el enlace para ver el sorteo desde el chat",
+   "pts": 9.06,
+   "nota": ""
+  },
+  {
+   "sha": "e4ae2fb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:48:13Z",
+   "msg": "Preparar el SDK y Comprobalo para instalar en otra web",
+   "pts": 9.48,
+   "nota": ""
+  },
+  {
+   "sha": "56fa778",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:43:32Z",
+   "msg": "feat: seguir sorteos por cuenta sin dejar abierto el chat",
+   "pts": 9.03,
+   "nota": ""
+  },
+  {
+   "sha": "b81fe7d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:42:53Z",
+   "msg": "Revisar listas y recomendar juegos sin conectar una cuenta",
+   "pts": 9.9,
+   "nota": ""
+  },
+  {
+   "sha": "1c33254",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:42:45Z",
+   "msg": "Contrato HTTP de sorteos con estados, límites y errores",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "20bc4d5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:39:19Z",
+   "msg": "Consultar y recomendar juegos desde el asistente",
+   "pts": 8.97,
+   "nota": ""
+  },
+  {
+   "sha": "c2f372d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:38:18Z",
+   "msg": "Preparar la guía del asistente y la ayuda de solo lectura",
+   "pts": 8.98,
+   "nota": ""
+  },
+  {
+   "sha": "0007cb1",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T00:37:25Z",
+   "msg": "Preparar el acceso al asistente remoto por cuenta",
+   "pts": 9.03,
+   "nota": ""
+  },
+  {
    "sha": "89f72eb",
    "team": "Puls3",
    "repo": "Zer0-Knowledge-Hack/puls3",
@@ -1371,6 +1853,16 @@
    "nota": ""
   },
   {
+   "sha": "b3cdf72",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-28T02:53:42Z",
+   "msg": "Preparar el conteo de visitas sin activarlo",
+   "pts": 8.9,
+   "nota": ""
+  },
+  {
    "sha": "05d97cd",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1388,6 +1880,16 @@
    "date": "2026-12-28T02:47:49Z",
    "msg": "Recordar el volumen sin apagar el sonido al tocar el aviso",
    "pts": 7.23,
+   "nota": ""
+  },
+  {
+   "sha": "1d01060",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-28T02:40:04Z",
+   "msg": "El panel separa las redes y distingue los días sin datos",
+   "pts": 10,
    "nota": ""
   },
   {
