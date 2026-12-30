@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-29T22:57:07+00:00",
+ "generado": "2026-12-30T04:13:15+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 14516.03,
-   "per_capita": 14516.03,
-   "commits": 2150,
-   "pts_commits": 14112.03,
-   "dias_activos": 79,
+   "total": 14740.28,
+   "per_capita": 14740.28,
+   "commits": 2183,
+   "pts_commits": 14326.28,
+   "dias_activos": 81,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -434,7 +434,9 @@
    "2026-12-24": 83.48,
    "2026-12-25": 287.39000000000004,
    "2026-12-26": 344.0099999999999,
-   "2026-12-29": 91.52
+   "2026-12-28": 20.58,
+   "2026-12-29": 263.47,
+   "2026-12-30": 21.72
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -692,7 +694,9 @@
    "2026-12-24": 18,
    "2026-12-25": 48,
    "2026-12-26": 52,
-   "2026-12-29": 11
+   "2026-12-28": 3,
+   "2026-12-29": 37,
+   "2026-12-30": 4
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -807,6 +811,46 @@
  },
  "commits": [
   {
+   "sha": "264606e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T03:35:10Z",
+   "msg": "Lo que faltaba al juntar los tres arreglos de velocidad de la portada",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "0633572",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T02:55:20Z",
+   "msg": "Quien llega tarde al en vivo también dice quién es, y sabe si ganó (#1093)",
+   "pts": 1.0,
+   "nota": "import masivo (61 archivos)"
+  },
+  {
+   "sha": "7c421a4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T02:31:39Z",
+   "msg": "El paquete ya se puede poner adentro de otra app (#1092)",
+   "pts": 1.0,
+   "nota": "import masivo (53 archivos)"
+  },
+  {
+   "sha": "5510b88",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-30T00:46:47Z",
+   "msg": "Lo que faltaba al juntar los veintiséis arreglos del frente",
+   "pts": 9.72,
+   "nota": ""
+  },
+  {
    "sha": "a07740f",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -837,6 +881,96 @@
    "nota": ""
   },
   {
+   "sha": "57a68e3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:19:49Z",
+   "msg": "Mandar el enlace del equipo por WhatsApp desde la computadora",
+   "pts": 7.44,
+   "nota": ""
+  },
+  {
+   "sha": "2fe5ad3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:19:33Z",
+   "msg": "Copiar el enlace del evento cuando la app bloquea el portapapeles",
+   "pts": 6.93,
+   "nota": ""
+  },
+  {
+   "sha": "7a2453f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:19:19Z",
+   "msg": "Imprimir el comprobante con la lista y los detalles completos",
+   "pts": 7.64,
+   "nota": ""
+  },
+  {
+   "sha": "f08693f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:14:28Z",
+   "msg": "Anunciar el veredicto y el estado de cada comprobación",
+   "pts": 8.0,
+   "nota": ""
+  },
+  {
+   "sha": "be59890",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:12:57Z",
+   "msg": "Avisar mientras se arma el PDF de papelitos y permitir reintentar",
+   "pts": 7.49,
+   "nota": ""
+  },
+  {
+   "sha": "3692dbd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:11:52Z",
+   "msg": "Mantener encendidas las pantallas proyectadas durante la inscripción",
+   "pts": 6.7,
+   "nota": ""
+  },
+  {
+   "sha": "9ff9abb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:10:06Z",
+   "msg": "Volver a leer la lista y el Amigo al cambiar el enlace",
+   "pts": 6.88,
+   "nota": ""
+  },
+  {
+   "sha": "5491d27",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T17:08:44Z",
+   "msg": "Distinguir un navegador viejo de un enlace roto en lista y Amigo",
+   "pts": 7.99,
+   "nota": ""
+  },
+  {
+   "sha": "154a371",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T16:55:51Z",
+   "msg": "Compartir el comprobante aunque el navegador no pueda comprimirlo",
+   "pts": 7.78,
+   "nota": ""
+  },
+  {
    "sha": "43252ae",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -854,6 +988,26 @@
    "date": "2026-12-29T16:23:21Z",
    "msg": "El panel no deja perder la lista ni cerrarla con gente de menos (#1041)",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "673e7ec",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T16:08:34Z",
+   "msg": "Conservar el nombre de Google tal cual en el aviso de entrada",
+   "pts": 5.58,
+   "nota": ""
+  },
+  {
+   "sha": "543d6e5",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T16:02:22Z",
+   "msg": "Aclarar cuándo hace falta la bandera de eventos v3",
+   "pts": 2.58,
    "nota": ""
   },
   {
@@ -907,6 +1061,126 @@
    "nota": ""
   },
   {
+   "sha": "57f7730",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:25:21Z",
+   "msg": "Avisar qué claves faltan en portugués sin frenar el armado",
+   "pts": 7.82,
+   "nota": ""
+  },
+  {
+   "sha": "1651f00",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:24:21Z",
+   "msg": "El medidor de juegos muestra los tirones aislados",
+   "pts": 6.39,
+   "nota": ""
+  },
+  {
+   "sha": "9bc6265",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:21:41Z",
+   "msg": "Comprobar el aviso cuando queda un sello en duda",
+   "pts": 5.86,
+   "nota": ""
+  },
+  {
+   "sha": "0085478",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:19:41Z",
+   "msg": "Distinguir los toques con la cuenta lista según la pantalla",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "4b37a53",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:09:56Z",
+   "msg": "Comprobar aclara cuándo las tandas son de una parte del evento",
+   "pts": 6.52,
+   "nota": ""
+  },
+  {
+   "sha": "2b02cfb",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:09:04Z",
+   "msg": "La cinta propone el nombre del evento al confirmar una lista de Luma",
+   "pts": 7.34,
+   "nota": ""
+  },
+  {
+   "sha": "f2b25f3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:04:35Z",
+   "msg": "Comprobar los dos pliegues del panel después de No llegó",
+   "pts": 4.17,
+   "nota": ""
+  },
+  {
+   "sha": "115f512",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T13:02:38Z",
+   "msg": "Comprobar que el editor del personaje espera al toque",
+   "pts": 6.55,
+   "nota": ""
+  },
+  {
+   "sha": "11c19fd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:45:18Z",
+   "msg": "Aclarar el estado del aviso por correo en los dos idiomas",
+   "pts": 5.91,
+   "nota": ""
+  },
+  {
+   "sha": "99eefba",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:36:58Z",
+   "msg": "Qué revisar en el sonido de los ocho juegos antes de un evento",
+   "pts": 5.86,
+   "nota": ""
+  },
+  {
+   "sha": "75f89df",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:22:41Z",
+   "msg": "La referencia musical comprueba también los rasgueos del remate",
+   "pts": 8.83,
+   "nota": ""
+  },
+  {
+   "sha": "16c473e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T12:13:10Z",
+   "msg": "La guardia documenta las dos excepciones del show",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
    "sha": "32e2a25",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -937,6 +1211,16 @@
    "nota": ""
   },
   {
+   "sha": "f5e33c2",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T11:34:59Z",
+   "msg": "La portada muestra la foto sin esperar a que cargue la herramienta",
+   "pts": 10,
+   "nota": ""
+  },
+  {
    "sha": "85e93e9",
    "team": "Puls3",
    "repo": "Zer0-Knowledge-Hack/puls3",
@@ -964,6 +1248,26 @@
    "date": "2026-12-29T04:39:56Z",
    "msg": "La portada pausa las animaciones que quedan fuera de pantalla",
    "pts": 7.38,
+   "nota": ""
+  },
+  {
+   "sha": "885f251",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T04:13:19Z",
+   "msg": "Evitar que la portada vuelva a pedir las hojas de estilo en una red lenta",
+   "pts": 7.17,
+   "nota": ""
+  },
+  {
+   "sha": "55f4902",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-29T03:56:08Z",
+   "msg": "Abrir la portada en Chrome 87 y distinguir cuándo actualizar el navegador",
+   "pts": 8.13,
    "nota": ""
   },
   {
@@ -1054,6 +1358,36 @@
    "date": "2026-12-28T03:33:29Z",
    "msg": "chore(infra): point testnet at escrow 0.3.0 (#421) (#618)",
    "pts": 9.04,
+   "nota": ""
+  },
+  {
+   "sha": "0d536fc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-28T03:00:09Z",
+   "msg": "Nombrar sello, lista y resultado al comprobar desde el celular",
+   "pts": 5.58,
+   "nota": ""
+  },
+  {
+   "sha": "05d97cd",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-28T02:52:43Z",
+   "msg": "Medir las fichas al compartir el juego",
+   "pts": 7.77,
+   "nota": ""
+  },
+  {
+   "sha": "b8856e7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-28T02:47:49Z",
+   "msg": "Recordar el volumen sin apagar el sonido al tocar el aviso",
+   "pts": 7.23,
    "nota": ""
   },
   {
