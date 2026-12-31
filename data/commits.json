@@ -302898,5 +302898,35 @@
     "d": 2
    }
   ]
+ },
+ "01b36c96c7637d7d48ab935de2ec9c90ffcb753c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-31T01:44:17Z",
+  "message": "docs(cli): document SemVer policy and refresh ADR-0015 (#647) (#650)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/releasing-npm.md",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 20,
+    "d": 0
+   }
+  ]
  }
 }

@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T23:06:33+00:00",
+ "generado": "2026-12-31T04:23:29+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,11 +23,11 @@
   },
   {
    "name": "Puls3",
-   "total": 3341.71,
-   "per_capita": 3341.71,
-   "commits": 432,
-   "pts_commits": 3048.71,
-   "dias_activos": 55,
+   "total": 3353.26,
+   "per_capita": 3353.26,
+   "commits": 433,
+   "pts_commits": 3055.26,
+   "dias_activos": 56,
    "contribuidores": [
     "Pericena",
     "TOMOKI977",
@@ -353,7 +353,8 @@
    "2026-12-27": 32.849999999999994,
    "2026-12-28": 42.47,
    "2026-12-29": 63.9,
-   "2026-12-30": 54.63
+   "2026-12-30": 54.63,
+   "2026-12-31": 6.55
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -614,7 +615,8 @@
    "2026-12-27": 4,
    "2026-12-28": 6,
    "2026-12-29": 8,
-   "2026-12-30": 7
+   "2026-12-30": 7,
+   "2026-12-31": 1
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -812,6 +814,16 @@
   }
  },
  "commits": [
+  {
+   "sha": "01b36c9",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-31T01:44:17Z",
+   "msg": "docs(cli): document SemVer policy and refresh ADR-0015 (#647) (#650)",
+   "pts": 6.55,
+   "nota": ""
+  },
   {
    "sha": "0b69b28",
    "team": "Tinkazo",
