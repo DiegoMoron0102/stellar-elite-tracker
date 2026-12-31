@@ -304428,5 +304428,1700 @@
     "d": 2
    }
   ]
+ },
+ "6eb395b40bd94eb7c6f437921c3ba9a88ee0bd80": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T22:25:50Z",
+  "message": "feat(server): check the approval window before a client funds a hire (#669) (#693)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/architecture/models/puls3_api_exception.spy.yaml",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/security/escrow-invariants.md",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/testing/local-environment.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_flow_controller.dart",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_gateway.dart",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/server_hire_gateway.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/hire_detail_screen.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/hire_sheet.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/helpers.dart",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/hire/server_hire_gateway_test.dart",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/screens/hire_detail_screen_test.dart",
+    "a": 49,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/screens/hire_sheet_test.dart",
+    "a": 56,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/escrow_relay_service.dart",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_relay_config.dart",
+    "a": 22,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_services.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/protocol/puls3_api_exception.spy.yaml",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/agent_runtime_wiring.dart",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "puls3_server/test/e2e/subcontract_expiry_e2e_test.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/e2e/support/subcontract_world.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/hire/escrow_relay_approval_window_test.dart",
+    "a": 150,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/escrow_subcontract_port_test.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/hire_relay_flow_test.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/sdk_contract/sdk_world.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/support/relay_rig.dart",
+    "a": 10,
+    "d": 0
+   }
+  ]
+ },
+ "5eaf8ef236cfb77830a8865b06d20e809a9479b2": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T22:20:41Z",
+  "message": "fix(app,cli,mcp): show no rating for an agent that nobody has rated (#670) (#708)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/quickstart.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/reference.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs/domain/reputation.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/mcp/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 7,
+    "d": 3
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/data/server_agent_repository.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/agent.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/atoms/rating_badge.dart",
+    "a": 15,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/agent_card.dart",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/agent_detail_view.dart",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/agent_grid.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/data/server_agent_repository_test.dart",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/screens/unrated_agent_test.dart",
+    "a": 56,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/test/server.test.ts",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "4f6c8b2275695824dd4f8bc8023d95e361eaab8b": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-31T21:59:05Z",
+  "message": "chore(mcp): release @puls3_org/mcp 0.1.1 from CI (#573) (#714)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/publish-mcp-ts.yml",
+    "a": 61,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/changelog.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/setup.md",
+    "a": 19,
+    "d": 35
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/compatibility.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 9,
+    "d": 8
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/mcp/changelog.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 19,
+    "d": 35
+   },
+   {
+    "f": "docs/sdk/compatibility.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_mcp_ts/CHANGELOG.md",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "puls3_mcp_ts/README.md",
+    "a": 12,
+    "d": 11
+   },
+   {
+    "f": "puls3_mcp_ts/package-lock.json",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/package.json",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_mcp_ts/src/server.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "c1ab17db434fdb0d2e5a46265c193a50e0b3c2d9": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-31T21:35:31Z",
+  "message": "feat(domain): tools and tools_budget in the agent manifest (#275) (#589)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture/examples/manifest-problems.json",
+    "a": 415,
+    "d": 2
+   },
+   {
+    "f": "docs/domain/model.md",
+    "a": 36,
+    "d": 35
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/cli.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/manifest.ts",
+    "a": 95,
+    "d": 4
+   },
+   {
+    "f": "puls3_cli_ts/test/cli.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 16,
+    "d": 3
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/client.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/protocol.dart",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/studio/tool_float.dart",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/lib/src/errors.dart",
+    "a": 21,
+    "d": 2
+   },
+   {
+    "f": "puls3_domain/lib/src/manifest.dart",
+    "a": 270,
+    "d": 16
+   },
+   {
+    "f": "puls3_domain/test/manifest_test.dart",
+    "a": 333,
+    "d": 13
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/studio_form_check.dart",
+    "a": 13,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/dart_test.yaml",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/usdc_balance.dart",
+    "a": 139,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/agent/usdc_trustline.dart",
+    "a": 13,
+    "d": 11
+   },
+   {
+    "f": "puls3_server/lib/src/generated/endpoints.dart",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.dart",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.yaml",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/studio/tool_float.dart",
+    "a": 152,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/listed_integrations.dart",
+    "a": 135,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/listing_check.dart",
+    "a": 126,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/paid_tool_calls.dart",
+    "a": 65,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/payment/tool_budget.dart",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/payment/tool_name.dart",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/agent_runtime_wiring.dart",
+    "a": 101,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/hire_runner.dart",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/paid_tools.dart",
+    "a": 459,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/run_manifest.dart",
+    "a": 16,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/studio_run_manifest_source.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/subcontract_setup.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/subcontract_wiring.dart",
+    "a": 33,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/tool_loop.dart",
+    "a": 145,
+    "d": 19
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_deploy_service.dart",
+    "a": 18,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_deploy_wiring.dart",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_endpoint.dart",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_test_run_service.dart",
+    "a": 11,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_tool_policy.dart",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_tool_samples.dart",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/studio/tool_float.spy.yaml",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/test_tools/serverpod_test_tools.dart",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/live/tia_listing_live_test.dart",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/studio/studio_deploy_service_test.dart",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/studio/studio_endpoint_test.dart",
+    "a": 205,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/studio/studio_test_run_service_test.dart",
+    "a": 31,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/test/studio/studio_tool_samples_test.dart",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/agent/usdc_balance_test.dart",
+    "a": 188,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/listed_integrations_test.dart",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/listing_check_test.dart",
+    "a": 124,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/payment/tool_budget_test.dart",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/agent_runtime_wiring_test.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/hire_runner_loop_test.dart",
+    "a": 72,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/paid_tools_test.dart",
+    "a": 1070,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/run_manifest_test.dart",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/scripted_delegator_test.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/tool_loop_test.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/studio/studio_tool_policy_test.dart",
+    "a": 24,
+    "d": 0
+   }
+  ]
+ },
+ "d4746b047bcecce2b54e92d16ea9880b6afebeef": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T20:58:55Z",
+  "message": "docs(adr): decide the marketplace page of an agent (#640) (#641)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0004-agent-manifest-and-deployment.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0022-agent-marketplace-page.md",
+    "a": 121,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-agent-detail-1440.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-agent-detail-390.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-agent-detail-empty-1440.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-marketplace-1440.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-marketplace-390.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-marketplace-768.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-states-1440.png",
+    "a": 0,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/images/0022-studio-listing-1440.png",
+    "a": 0,
+    "d": 0
+   }
+  ]
+ },
+ "b7f419eaa840ef5f39edcf5d2fa9a8dc5c095934": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T20:12:50Z",
+  "message": "feat(infra): renew the testnet contracts before users pay their rent (#622) (#694)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/contract-rent.yml",
+    "a": 38,
+    "d": 0
+   },
+   {
+    "f": "docs/README.md",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "docs/adr/0017-sdk-public-network-and-network-guard.md",
+    "a": 19,
+    "d": 1
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/operations/contract-rent.md",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "puls3_sdk_ts/test/guard.test.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "scripts/renew-contract-ttl.sh",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/renew-contract-ttl.test.sh",
+    "a": 152,
+    "d": 0
+   }
+  ]
+ },
+ "71f79bf53482e6cfc51674b67c11325d9bcfaa18": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T19:44:57Z",
+  "message": "feat(app): work on testnet or mainnet (#571) (#690)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "odd/tasks/app-network.md",
+    "a": 29,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/README.md",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 36,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 66,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/main.dart",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/app.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/project_links.dart",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/puls3_network.dart",
+    "a": 226,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/stellar_explorer.dart",
+    "a": 14,
+    "d": 45
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_flow_controller.dart",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_gateway.dart",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/server_hire_gateway.dart",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/wallet_funds.dart",
+    "a": 37,
+    "d": 23
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/agent_detail_screen.dart",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/developers_screen.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/landing_screen.dart",
+    "a": 8,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/wallet_sheet.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/state/wallet_controller.dart",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/molecules/mainnet_strip.dart",
+    "a": 70,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/agent_hire_panel.dart",
+    "a": 17,
+    "d": 10
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/deploy/deploy_copy.dart",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/developer_mcp_card.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/developer_path_card.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/hire_detail_view.dart",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/hire_payment_view.dart",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/site_footer.dart",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/wallet_panel.dart",
+    "a": 18,
+    "d": 12
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/freighter/freighter_wallet.dart",
+    "a": 16,
+    "d": 11
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/mock_wallet.dart",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/stellar_chain.dart",
+    "a": 1,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/transaction_guard.dart",
+    "a": 12,
+    "d": 13
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/wallet_port.dart",
+    "a": 1,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/domain/puls3_network_test.dart",
+    "a": 229,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/domain/stellar_explorer_test.dart",
+    "a": 0,
+    "d": 21
+   },
+   {
+    "f": "puls3_flutter/test/helpers.dart",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/hire/wallet_funds_test.dart",
+    "a": 107,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/screens/mainnet_app_test.dart",
+    "a": 247,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/wallet/freighter_wallet_test.dart",
+    "a": 138,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/wallet/transaction_guard_test.dart",
+    "a": 4,
+    "d": 7
+   },
+   {
+    "f": "scripts/cloudflare-pages-build.sh",
+    "a": 57,
+    "d": 0
+   },
+   {
+    "f": "scripts/mainnet-web-text.sh",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/cloudflare-pages-build.test.sh",
+    "a": 60,
+    "d": 0
+   },
+   {
+    "f": "scripts/tests/env-inventory.test.sh",
+    "a": 3,
+    "d": 1
+   }
+  ]
+ },
+ "c63329e0a6a896b7bf59f7692a0b870448776b2c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T19:44:37Z",
+  "message": "docs(site): audit the docs site against its design and fix the differences (#504) (#705)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/docusaurus.config.mjs",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "docs-site/src/css/theme.css",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "docs-site/test/front-matter.test.mjs",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "docs/blueprints/README.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/blueprints/docs-site-audit.md",
+    "a": 98,
+    "d": 0
+   },
+   {
+    "f": "docs/blueprints/docs-site.md",
+    "a": 21,
+    "d": 0
+   }
+  ]
+ },
+ "eb6dae22e3a5a674ddd33d05d3bb92831539c9b4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-31T17:16:25Z",
+  "message": "docs(security): close the testnet multisig rehearsal (#528) (#706)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/verification/528-multisig-accounts.md",
+    "a": 48,
+    "d": 9
+   }
+  ]
+ },
+ "c5ad96102e26c110c0a6717b39fd6b7ed8e5f43c": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T14:03:29Z",
+  "message": "fix(server): bound request sizes and clean up expired sign-in challenges (#634) (#635)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture/api.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/client.dart",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/web/_headers",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/challenge_store.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/serverpod_challenge_store.dart",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/wallet_auth_endpoint.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/auth/wallet_auth_service.dart",
+    "a": 42,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_endpoint.dart",
+    "a": 2,
+    "d": 3
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_service.dart",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/studio/serverpod_studio_deploy_store.dart",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "puls3_server/test/integration/studio_deploy_store_test.dart",
+    "a": 43,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/wallet_auth_endpoint_test.dart",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/support/challenge_store_contract.dart",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/support/in_memory_challenge_store.dart",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/hire/hire_service_create_test.dart",
+    "a": 68,
+    "d": 0
+   }
+  ]
+ },
+ "54e24f8209de0d168749e473a88f74fb42ef163b": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T14:03:13Z",
+  "message": "fix(app): say that the escrow pays the agent when the approval window ends (#656) (#668)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture/api.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/hire_terms.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 26,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 26,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 40,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 40,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 120,
+    "d": 6
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_gateway.dart",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/server_hire_gateway.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/hire_sheet.dart",
+    "a": 11,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/hire_payment_view.dart",
+    "a": 28,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/test/hire/server_hire_gateway_test.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/screens/hire_sheet_test.dart",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/ui/hire_payment_view_test.dart",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/hire_terms.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_service.dart",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_services.dart",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/protocol/hire_terms.spy.yaml",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/hire/hire_terms_test.dart",
+    "a": 26,
+    "d": 0
+   }
+  ]
+ },
+ "cbff604621b737e09f1866ad7e52bb8cc8fd872e": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T14:02:50Z",
+  "message": "docs(site): check the package version each docs section states (#493) (#704)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-mcp/current/setup.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-sdk/current/releasing-npm.md",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 5,
+    "d": 5
+   },
+   {
+    "f": "docs-site/test/compatibility.test.mjs",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "docs/cli/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/mcp/setup.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/sdk/changelog.md",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "docs/sdk/releasing-npm.md",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "b3940c85c95b424dddd1d1b3e36087eb8ff93994": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T14:02:37Z",
+  "message": "docs(verification): record the Freighter run of the MCP hire hand-off (#525) (#686)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/verification/525-mcp-hire-handoff.md",
+    "a": 67,
+    "d": 24
+   }
+  ]
+ },
+ "ba76e5a2562a7289f387626b56decd322afe501b": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T14:02:15Z",
+  "message": "fix(app): check what the wallet signs (#681)",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".env.example",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "docs/infra/secrets.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "puls3_flutter/README.md",
+    "a": 21,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/integration_test/support/automated_key_wallet.dart",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/lib/main.dart",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/deploy/deploy_flow_controller.dart",
+    "a": 119,
+    "d": 22
+   },
+   {
+    "f": "puls3_flutter/lib/src/deploy/deploy_gateway.dart",
+    "a": 23,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/lib/src/deploy/fake_deploy_gateway.dart",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/deploy/server_deploy_gateway.dart",
+    "a": 10,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/agent_draft.dart",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/domain/stellar_explorer.dart",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_flow_controller.dart",
+    "a": 90,
+    "d": 18
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_gateway.dart",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/server_hire_gateway.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/hire_detail_screen.dart",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/hire_sheet.dart",
+    "a": 12,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/rate_hire_sheet.dart",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/studio_deploy.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/state/wallet_controller.dart",
+    "a": 7,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/wallet_panel.dart",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/expected_call.dart",
+    "a": 142,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/freighter/freighter_wallet.dart",
+    "a": 103,
+    "d": 5
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/mock_wallet.dart",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/stellar_chain.dart",
+    "a": 193,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/transaction_guard.dart",
+    "a": 440,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/wallet/wallet_port.dart",
+    "a": 53,
+    "d": 10
+   },
+   {
+    "f": "puls3_flutter/test/cli/cli_session_test.dart",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/deploy/deploy_flow_test.dart",
+    "a": 272,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/deploy/server_deploy_gateway_test.dart",
+    "a": 25,
+    "d": 9
+   },
+   {
+    "f": "puls3_flutter/test/hire/hire_flow_controller_test.dart",
+    "a": 50,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/hire/server_hire_gateway_test.dart",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/screens/hire_detail_screen_test.dart",
+    "a": 99,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/screens/hire_sheet_test.dart",
+    "a": 108,
+    "d": 4
+   },
+   {
+    "f": "puls3_flutter/test/state/wallet_controller_session_test.dart",
+    "a": 8,
+    "d": 3
+   },
+   {
+    "f": "puls3_flutter/test/studio/server_studio_gateway_test.dart",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "puls3_flutter/test/wallet/describe_call.dart",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/wallet/freighter_wallet_test.dart",
+    "a": 384,
+    "d": 41
+   },
+   {
+    "f": "puls3_flutter/test/wallet/stellar_chain_test.dart",
+    "a": 190,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/wallet/transaction_guard_test.dart",
+    "a": 765,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/wallet/wallet_connection_test.dart",
+    "a": 10,
+    "d": 6
+   }
+  ]
  }
 }

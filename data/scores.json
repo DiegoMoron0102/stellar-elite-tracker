@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:41:02+00:00",
+ "generado": "2026-12-31T22:58:00+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
@@ -23,10 +23,10 @@
   },
   {
    "name": "Puls3",
-   "total": 3388.52,
-   "per_capita": 3388.52,
-   "commits": 442,
-   "pts_commits": 3090.52,
+   "total": 3495.29,
+   "per_capita": 3495.29,
+   "commits": 456,
+   "pts_commits": 3197.29,
    "dias_activos": 56,
    "contribuidores": [
     "Pericena",
@@ -354,7 +354,7 @@
    "2026-12-28": 42.47,
    "2026-12-29": 63.9,
    "2026-12-30": 54.63,
-   "2026-12-31": 41.81
+   "2026-12-31": 148.58
   },
   "Tinkazo": {
    "2026-09-16": 66.21000000000001,
@@ -617,7 +617,7 @@
    "2026-12-28": 6,
    "2026-12-29": 8,
    "2026-12-30": 7,
-   "2026-12-31": 10
+   "2026-12-31": 24
   },
   "Tinkazo": {
    "2026-09-16": 8,
@@ -816,6 +816,146 @@
   }
  },
  "commits": [
+  {
+   "sha": "6eb395b",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T22:25:50Z",
+   "msg": "feat(server): check the approval window before a client funds a hire (#669) (#693)",
+   "pts": 9.8,
+   "nota": ""
+  },
+  {
+   "sha": "5eaf8ef",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T22:20:41Z",
+   "msg": "fix(app,cli,mcp): show no rating for an agent that nobody has rated (#670) (#708)",
+   "pts": 8.77,
+   "nota": ""
+  },
+  {
+   "sha": "4f6c8b2",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-31T21:59:05Z",
+   "msg": "chore(mcp): release @puls3_org/mcp 0.1.1 from CI (#573) (#714)",
+   "pts": 8.95,
+   "nota": ""
+  },
+  {
+   "sha": "c1ab17d",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-31T21:35:31Z",
+   "msg": "feat(domain): tools and tools_budget in the agent manifest (#275) (#589)",
+   "pts": 1.0,
+   "nota": "import masivo (60 archivos)"
+  },
+  {
+   "sha": "d4746b0",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T20:58:55Z",
+   "msg": "docs(adr): decide the marketplace page of an agent (#640) (#641)",
+   "pts": 7.95,
+   "nota": ""
+  },
+  {
+   "sha": "b7f419e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T20:12:50Z",
+   "msg": "feat(infra): renew the testnet contracts before users pay their rent (#622) (#694)",
+   "pts": 9.81,
+   "nota": ""
+  },
+  {
+   "sha": "71f79bf",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-31T19:44:57Z",
+   "msg": "feat(app): work on testnet or mainnet (#571) (#690)",
+   "pts": 1.0,
+   "nota": "import masivo (52 archivos)"
+  },
+  {
+   "sha": "c63329e",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T19:44:37Z",
+   "msg": "docs(site): audit the docs site against its design and fix the differences (#504) (#705)",
+   "pts": 8.81,
+   "nota": ""
+  },
+  {
+   "sha": "eb6dae2",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "moises-cisneros",
+   "date": "2026-12-31T17:16:25Z",
+   "msg": "docs(security): close the testnet multisig rehearsal (#528) (#706)",
+   "pts": 7.0,
+   "nota": ""
+  },
+  {
+   "sha": "c5ad961",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T14:03:29Z",
+   "msg": "fix(server): bound request sizes and clean up expired sign-in challenges (#634) (#635)",
+   "pts": 9.23,
+   "nota": ""
+  },
+  {
+   "sha": "54e24f8",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T14:03:13Z",
+   "msg": "fix(app): say that the escrow pays the agent when the approval window ends (#656) (#668)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "cbff604",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "Pericena",
+   "date": "2026-12-31T14:02:50Z",
+   "msg": "docs(site): check the package version each docs section states (#493) (#704)",
+   "pts": 6.93,
+   "nota": ""
+  },
+  {
+   "sha": "b3940c8",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-31T14:02:37Z",
+   "msg": "docs(verification): record the Freighter run of the MCP hire hand-off (#525) (#686)",
+   "pts": 7.52,
+   "nota": ""
+  },
+  {
+   "sha": "ba76e5a",
+   "team": "Puls3",
+   "repo": "Zer0-Knowledge-Hack/puls3",
+   "author": "TOMOKI977",
+   "date": "2026-12-31T14:02:15Z",
+   "msg": "fix(app): check what the wallet signs (#681)",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "895b8c6",
    "team": "Puls3",
