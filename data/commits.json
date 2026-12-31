@@ -302928,5 +302928,1505 @@
     "d": 0
    }
   ]
+ },
+ "895b8c65cdda8afc042ffcfa296d439cd0d209e4": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T08:34:29Z",
+  "message": "docs(operations): add the mainnet deploy steps and their testnet rehearsal (#568) (#702)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/operations/mainnet-deploy.md",
+    "a": 154,
+    "d": 0
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 8,
+    "d": 19
+   },
+   {
+    "f": "docs/verification/568-mainnet-deploy-rehearsal.md",
+    "a": 74,
+    "d": 0
+   }
+  ]
+ },
+ "4f770e14c24e04395004063627021c87ba0649d8": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T08:17:15Z",
+  "message": "feat(app,server): minimum price and platform fee before publishing (#567) (#651)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/quickstart.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/docusaurus-plugin-content-docs-cli/current/run-locally.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs-site/i18n/es/sources.json",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/architecture/api.md",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "docs/architecture/examples/manifest-problems.json",
+    "a": 45,
+    "d": 0
+   },
+   {
+    "f": "docs/architecture/models/puls3_api_exception.spy.yaml",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/quickstart.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/reference.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/cli/run-locally.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/domain/model.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_cli_ts/CHANGELOG.md",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/src/manifest.ts",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_cli_ts/test/manifest.test.ts",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "puls3_client/lib/src/protocol/client.dart",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/lib/puls3_domain.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/lib/src/errors.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/lib/src/manifest.dart",
+    "a": 38,
+    "d": 14
+   },
+   {
+    "f": "puls3_domain/lib/src/pricing.dart",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "puls3_domain/test/manifest_test.dart",
+    "a": 24,
+    "d": 2
+   },
+   {
+    "f": "puls3_domain/test/pricing_test.dart",
+    "a": 41,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_en.arb",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_es.arb",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt.arb",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_BR.arb",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/app_pt_PT.arb",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations.dart",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_en.dart",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_es.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/l10n/generated/app_localizations_pt.dart",
+    "a": 27,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/main.dart",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/hire_gateway.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/hire/server_hire_gateway.dart",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/screens/studio_screen.dart",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/fake_studio_gateway.dart",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/server_studio_gateway.dart",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/studio_form_check.dart",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/lib/src/studio/studio_gateway.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/lib/src/ui/organisms/agent_form.dart",
+    "a": 32,
+    "d": 1
+   },
+   {
+    "f": "puls3_flutter/test/hire/server_hire_gateway_test.dart",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "puls3_flutter/test/screens/studio_screen_test.dart",
+    "a": 51,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/endpoints.dart",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/generated/protocol.yaml",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/agent_price_below_minimum.dart",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/escrow_relay_service.dart",
+    "a": 10,
+    "d": 2
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_endpoint.dart",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/hire/hire_service.dart",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/ledger/ledger_errors.dart",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/lib/src/protocol/puls3_api_exception.spy.yaml",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/runtime/studio_run_manifest_source.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/studio/registration_route.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_deploy_service.dart",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "puls3_server/lib/src/studio/studio_endpoint.dart",
+    "a": 21,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/hire/escrow_relay_service_test.dart",
+    "a": 25,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/integration/test_tools/serverpod_test_tools.dart",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/studio/studio_endpoint_test.dart",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/hire/hire_service_create_test.dart",
+    "a": 47,
+    "d": 0
+   },
+   {
+    "f": "puls3_server/test/unit/runtime/run_manifest_test.dart",
+    "a": 11,
+    "d": 0
+   }
+  ]
+ },
+ "539e88ec654b4dc21a484cedb7ff99c254ddf18d": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T07:58:27Z",
+  "message": "docs(security): link each mainnet gate item to its evidence (#523) (#698)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 29,
+    "d": 11
+   }
+  ]
+ },
+ "83d84fad64e59e5186fec58b09d0599c6575b54a": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T07:30:14Z",
+  "message": "chore(deps): update the vulnerable ws versions in the docs site and Wrangler (#700) (#701)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/package-lock.json",
+    "a": 6,
+    "d": 6
+   },
+   {
+    "f": "tool/wrangler/package-lock.json",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "tool/wrangler/package.json",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "ef797889b860c41c5f22369986be90f4537f329b": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "dependabot[bot]",
+  "date": "2026-12-31T07:30:11Z",
+  "message": "chore(deps): bump js-yaml from 4.3.2 to 4.3.3 in /docs-site (#699)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs-site/package-lock.json",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "96cede61e9739be8ab183439ed13bc01a61d1fe5": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "dependabot[bot]",
+  "date": "2026-12-31T07:07:47Z",
+  "message": "chore(deps-dev): bump minimatch from 11.0.12 to 11.0.31 (#685)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "package-lock.json",
+    "a": 11,
+    "d": 11
+   }
+  ]
+ },
+ "8f237c1f1346499fc77d7b8e4e51f4d1877551b7": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "Pericena",
+  "date": "2026-12-31T07:07:45Z",
+  "message": "chore(deps): override the vulnerable axios version in the custody spike (#696) (#697)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "spikes/smart-account-custody/testnet/package-lock.json",
+    "a": 5,
+    "d": 15
+   },
+   {
+    "f": "spikes/smart-account-custody/testnet/package.json",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "23b2c1d38f81540c5599e4b18b72c3b0d631a8fb": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "TOMOKI977",
+  "date": "2026-12-31T06:51:37Z",
+  "message": "docs(adr): record that the escrow limits are accepted (#523) (#695)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 9,
+    "d": 9
+   }
+  ]
+ },
+ "68cea8b724b3ca1ffc478a9b28c9eeb2223a6153": {
+  "team": "Puls3",
+  "repo": "Zer0-Knowledge-Hack/puls3",
+  "author": "moises-cisneros",
+  "date": "2026-12-31T06:24:01Z",
+  "message": "docs(adr): accept the ADRs in use and refresh implementation status (#530) (#687)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/adr/0001-system-architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0002-agent-registry-on-soroban.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0003-payment-rail-and-custody.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0004-agent-manifest-and-deployment.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0005-align-agent-commerce-with-erc-8183-and-erc-8004.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0006-integrations-and-agent-tools.md",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "docs/adr/0007-developer-sdk.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0008-reputation-formula-off-chain.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0009-ratings-after-the-escrow-job-archives.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0010-npm-sdk-signs-with-a-developer-key.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0011-budget-bearing-escrow-and-agent-subcontracting.md",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0012-one-rating-per-client.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0013-keep-rated-jobs-alive-on-chain.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0014-installable-skills.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0015-branching-and-artifact-versioning.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0016-typescript-is-the-only-sdk.md",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "docs/adr/0017-sdk-public-network-and-network-guard.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0018-contract-upgrade-policy.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0019-mainnet-gate-and-accepted-risks.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "docs/adr/0020-agent-wallets-are-smart-accounts-on-mainnet.md",
+    "a": 9,
+    "d": 9
+   },
+   {
+    "f": "docs/security/mainnet-readiness.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "03ff60a9b4058a8313a32b837980e14b6914491a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T08:01:29Z",
+  "message": "Cambiar de cuenta no corta otra pestaña, y el aviso acostado no tapa",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/limite.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/campana/limite.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/campana/sesion.test.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/campana/sesion.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/confirmado/ayuda-de-pruebas.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/confirmado/pagina.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/confirmado/ventana.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/confirmado/ventana.ts",
+    "a": 8,
+    "d": 6
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 10
+   },
+   {
+    "f": "src/main.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 55,
+    "d": 6
+   },
+   {
+    "f": "src/stellar/pollar-guardado.ts",
+    "a": 59,
+    "d": 38
+   },
+   {
+    "f": "src/stellar/pollar-salir-pendiente.test.ts",
+    "a": 55,
+    "d": 3
+   },
+   {
+    "f": "src/stellar/wallet-pollar-soltar.test.ts",
+    "a": 70,
+    "d": 1
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 47,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cambiar-de-cuenta.test.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cambiar-de-cuenta.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.ts",
+    "a": 3,
+    "d": 6
+   },
+   {
+    "f": "src/ui/cobro.test.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cobro.ts",
+    "a": 18,
+    "d": 15
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/freeze-premio.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 6,
+    "d": 7
+   },
+   {
+    "f": "src/ui/mundo/a-la-vista.test.ts",
+    "a": 9,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.css",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 31,
+    "d": 8
+   },
+   {
+    "f": "src/ui/mundo/mundo.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/piezas.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "src/ui/salir-cierra-el-proveedor.test.ts",
+    "a": 93,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 41,
+    "d": 17
+   }
+  ]
+ },
+ "9fd4516f3e074775a05907e4ff2cb68901fe39d4": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T16:50:32Z",
+  "message": "Acostado, el aviso de la red cede lo de alrededor para que la pantalla entre entera",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 8,
+    "d": 6
+   }
+  ]
+ },
+ "d26bab523bf06989abee95b8d99ac99f2c5fe446": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T16:46:24Z",
+  "message": "fix: no cerrar la sesión guardada para cambiar de cuenta si otra pestaña la está usando",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/i18n.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.test.ts",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/campana-comision-real.ts",
+    "a": 6,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cobro.ts",
+    "a": 6,
+    "d": 2
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/ui/salir-cierra-el-proveedor.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 7,
+    "d": 0
+   }
+  ]
+ },
+ "d13a0ca3a09b4fc9ac80c2ba9439f462ab77f47b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T08:01:02Z",
+  "message": "El QR del resultado no retrocede y el premio pagado queda en su lugar",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/bateria-proceso.mjs",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/enlace-corto.test.ts",
+    "a": 91,
+    "d": 0
+   },
+   {
+    "f": "src/enlace-corto.ts",
+    "a": 61,
+    "d": 9
+   },
+   {
+    "f": "src/juntos/celular.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/celular.ts",
+    "a": 17,
+    "d": 7
+   },
+   {
+    "f": "src/juntos/mundo/cara.test.ts",
+    "a": 115,
+    "d": 3
+   },
+   {
+    "f": "src/juntos/mundo/cara.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/mundo/mi-premio.ts",
+    "a": 51,
+    "d": 12
+   },
+   {
+    "f": "src/juntos/pizarra.test.ts",
+    "a": 18,
+    "d": 1
+   },
+   {
+    "f": "src/juntos/pizarra.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/juntos/sala.test.ts",
+    "a": 65,
+    "d": 0
+   },
+   {
+    "f": "src/juntos/sala.ts",
+    "a": 14,
+    "d": 10
+   },
+   {
+    "f": "src/juntos/soy.ts",
+    "a": 10,
+    "d": 4
+   },
+   {
+    "f": "src/juntos/textos.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/state.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-repartida.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 11,
+    "d": 6
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/noche.ts",
+    "a": 10,
+    "d": 7
+   },
+   {
+    "f": "src/ui/pagar-premio-frenado.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pagar-premio.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagos-que-salen.test.ts",
+    "a": 61,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagos-recordados.test.ts",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pagos-resultado.ts",
+    "a": 19,
+    "d": 2
+   },
+   {
+    "f": "src/ui/panel-ganadores.ts",
+    "a": 17,
+    "d": 3
+   },
+   {
+    "f": "src/ui/quien-no-esta.test.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/ui/quien-no-esta.ts",
+    "a": 16,
+    "d": 7
+   },
+   {
+    "f": "src/ui/show/enganche.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 28,
+    "d": 2
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "src/ui/show/otro-corto.ts",
+    "a": 34,
+    "d": 15
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.test.ts",
+    "a": 146,
+    "d": 10
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 40,
+    "d": 17
+   }
+  ]
+ },
+ "06e80b6623dfe73d7d031e95cfbcfdcfc7bc169f": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T08:00:59Z",
+  "message": "Abrir un sorteo arranca su show, siempre",
+  "parents": 1,
+  "files": [
+   {
+    "f": ".github/workflows/ci.yml",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 22,
+    "d": 5
+   },
+   {
+    "f": "scripts/audit-legible.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-modos.mjs",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "scripts/audit-politica.mjs",
+    "a": 6,
+    "d": 4
+   },
+   {
+    "f": "scripts/check-paginas.mjs",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/check-verificacion.mjs",
+    "a": 119,
+    "d": 16
+   },
+   {
+    "f": "scripts/lib/bateria.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/ganador-altura-transicion.mjs",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/legible.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/vigia-de-carga.test.mjs",
+    "a": 7,
+    "d": 0
+   },
+   {
+    "f": "scripts/probar-sitio.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/recorrido-llave.mjs",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/a-la-vista.test.ts",
+    "a": 62,
+    "d": 0
+   },
+   {
+    "f": "src/a-la-vista.ts",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "src/arranque-del-show.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/callar-quien-gano.css",
+    "a": 0,
+    "d": 12
+   },
+   {
+    "f": "src/callar-quien-gano.ts",
+    "a": 0,
+    "d": 34
+   },
+   {
+    "f": "src/contar.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ejemplo.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/en-marcha-textos.ts",
+    "a": 8,
+    "d": 0
+   },
+   {
+    "f": "src/en-marcha.css",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/en-marcha.ts",
+    "a": 254,
+    "d": 0
+   },
+   {
+    "f": "src/enlaces-de-antes.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/en-hora.test.ts",
+    "a": 24,
+    "d": 0
+   },
+   {
+    "f": "src/games/en-hora.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/games/mundo/index.ts",
+    "a": 5,
+    "d": 2
+   },
+   {
+    "f": "src/games/mundo/mundo.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/games/overlay.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/cuadro-seguro.ts",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/i18n.ts",
+    "a": 0,
+    "d": 2
+   },
+   {
+    "f": "src/mirar-sorteo.test.ts",
+    "a": 114,
+    "d": 147
+   },
+   {
+    "f": "src/mirar-sorteo.ts",
+    "a": 27,
+    "d": 31
+   },
+   {
+    "f": "src/redes.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/redes.ts",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "src/saltos-de-pagina.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/siempre-el-show.test.ts",
+    "a": 1198,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/comprobar.css",
+    "a": 53,
+    "d": 2
+   },
+   {
+    "f": "src/sitio/comprobar.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/munecos.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/paginas/comprobar.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/sitio/textos-comprobar.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/state.ts",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "src/ui/donde-va.ts",
+    "a": 55,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-a-la-par.test.ts",
+    "a": 28,
+    "d": 0
+   },
+   {
+    "f": "src/ui/draw-premio.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw-ya-grabado.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/draw.ts",
+    "a": 6,
+    "d": 5
+   },
+   {
+    "f": "src/ui/espectador-comprobante.test.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/ui/espectador.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/ui/gamecard.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/ui/hoja-de-la-herramienta.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.test.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/ofrecer-repeticion.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/ui/repeticion-enlace.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/repeticion-enlace.ts",
+    "a": 18,
+    "d": 9
+   },
+   {
+    "f": "src/ui/reproducir-show-sonido.test.ts",
+    "a": 9,
+    "d": 3
+   },
+   {
+    "f": "src/ui/reproducir-show.test.ts",
+    "a": 63,
+    "d": 5
+   },
+   {
+    "f": "src/ui/reproducir-show.ts",
+    "a": 285,
+    "d": 50
+   },
+   {
+    "f": "src/ui/separar-show.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/show-en-chico.css",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show-en-chico.ts",
+    "a": 40,
+    "d": 0
+   },
+   {
+    "f": "src/ui/video/lo-comprobado.test.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/verificacion-textos.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/verify-codigo.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/verify-finalizar.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/verify-noche-pagina.test.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/verify-personas.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/verify-varios-premios.test.ts",
+    "a": 10,
+    "d": 9
+   },
+   {
+    "f": "src/verify.ts",
+    "a": 333,
+    "d": 83
+   },
+   {
+    "f": "src/vigia-de-carga.js",
+    "a": 7,
+    "d": 4
+   },
+   {
+    "f": "vercel.json",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "workers/enlaces/README.md",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "41e2c090b8ccb57e29af07d41715edd213ee29a3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T08:00:57Z",
+  "message": "La pantalla de sortear baja 51 KB menos y se ve igual",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/campana/textos-del-sello.ts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "src/campana/textos-sala.ts",
+    "a": 5,
+    "d": 12
+   },
+   {
+    "f": "src/textos-de-la-herramienta-en-el-build.test.ts",
+    "a": 76,
+    "d": 5
+   },
+   {
+    "f": "src/textos-de-la-herramienta-en-el-build.ts",
+    "a": 132,
+    "d": 9
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "vite.config.ts",
+    "a": 23,
+    "d": 7
+   }
+  ]
+ },
+ "1c2d29e346ae205195ec51393e1f01e5d61912fa": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T08:00:55Z",
+  "message": "En la Piñata nadie desaparece a mitad del juego",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/pinata.md",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/gente/README.md",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/games/tres/gente/formas-tarde.test.ts",
+    "a": 33,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/gente/gente.test.ts",
+    "a": 49,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/gente/gente.ts",
+    "a": 80,
+    "d": 64
+   },
+   {
+    "f": "src/games/tres/gente/pelos.ts",
+    "a": 16,
+    "d": 16
+   },
+   {
+    "f": "src/games/tres/gente/poses.ts",
+    "a": 19,
+    "d": 15
+   },
+   {
+    "f": "src/games/tres/gente/vinilo.ts",
+    "a": 52,
+    "d": 31
+   },
+   {
+    "f": "src/games/tres/pinata-3d-baja.test.ts",
+    "a": 364,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/pinata-3d-patio.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/pinata-3d-piezas.ts",
+    "a": 4,
+    "d": 4
+   },
+   {
+    "f": "src/games/tres/pinata-3d-ronda.ts",
+    "a": 120,
+    "d": 24
+   },
+   {
+    "f": "src/games/tres/pinata-3d.test.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/games/tres/pinata-3d.ts",
+    "a": 2,
+    "d": 2
+   }
+  ]
  }
 }
