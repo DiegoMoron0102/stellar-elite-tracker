@@ -1,14 +1,14 @@
 {
- "generado": "2027-01-01T14:12:01+00:00",
+ "generado": "2027-01-01T23:00:53+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15624.01,
-   "per_capita": 15624.01,
-   "commits": 2296,
-   "pts_commits": 15200.01,
+   "total": 15633.59,
+   "per_capita": 15633.59,
+   "commits": 2298,
+   "pts_commits": 15209.59,
    "dias_activos": 83,
    "contribuidores": [
     "GuidoSV7",
@@ -440,7 +440,7 @@
    "2026-12-29": 492.3099999999999,
    "2026-12-30": 395.31000000000006,
    "2026-12-31": 111.77000000000001,
-   "2027-01-01": 140.63000000000002
+   "2027-01-01": 150.21000000000004
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -704,7 +704,7 @@
    "2026-12-29": 65,
    "2026-12-30": 52,
    "2026-12-31": 15,
-   "2027-01-01": 20
+   "2027-01-01": 22
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -818,6 +818,26 @@
   }
  },
  "commits": [
+  {
+   "sha": "811e05f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T14:29:37Z",
+   "msg": "axios y ws pasan a versiones sin avisos de seguridad (#1149)",
+   "pts": 3.58,
+   "nota": ""
+  },
+  {
+   "sha": "e24aee7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T14:20:56Z",
+   "msg": "La demo del asistente se corre con una sola orden (#1148)",
+   "pts": 6.0,
+   "nota": ""
+  },
   {
    "sha": "fed067a",
    "team": "Tinkazo",

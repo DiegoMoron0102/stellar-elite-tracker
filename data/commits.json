@@ -307268,5 +307268,55 @@
     "d": 5
    }
   ]
+ },
+ "811e05ffb68878077533da8ef340c82f5aa70059": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T14:29:37Z",
+  "message": "axios y ws pasan a versiones sin avisos de seguridad (#1149)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/architecture.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "pnpm-lock.yaml",
+    "a": 11,
+    "d": 17
+   },
+   {
+    "f": "pnpm-workspace.yaml",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "e24aee7f015f94421e57f7a744f7eb0eaaeade10": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T14:20:56Z",
+  "message": "La demo del asistente se corre con una sola orden (#1148)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "README.es.md",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "README.md",
+    "a": 13,
+    "d": 2
+   },
+   {
+    "f": "package.json",
+    "a": 1,
+    "d": 0
+   }
+  ]
  }
 }
