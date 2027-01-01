@@ -306123,5 +306123,285 @@
     "d": 6
    }
   ]
+ },
+ "7275c165a7d4c7209e5e510f4e300a58e1946569": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T02:52:50Z",
+  "message": "Lo nuevo del armado se trae junto a las otras piezas de la pantalla",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/main.ts",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "7085fc38d2abbf6929d5d44be3c38788273521d9": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T02:18:07Z",
+  "message": "La prueba de escritura conoce una propiedad más de los estilos",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/escritura.mjs",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "058a09829101794b88fecf6b02a194827fdb10b3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T01:51:47Z",
+  "message": "Mientras espera al mundo, la mesa escondida no se acomoda",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/mundo/bandera.test.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/bandera.ts",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "0b32bd0549ededfdd71de7e4cfed3bb4dcd53a45": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T01:27:42Z",
+  "message": "La mesa se arma en un solo turno, y la barra va detrás",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/main.ts",
+    "a": 13,
+    "d": 13
+   },
+   {
+    "f": "src/ui/arranque-visual.ts",
+    "a": 6,
+    "d": 10
+   },
+   {
+    "f": "src/ui/etapas-del-armado.test.ts",
+    "a": 7,
+    "d": 2
+   },
+   {
+    "f": "src/ui/etapas-del-armado.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/momentos/momentos.test.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "ab5a14208e8fbdd2dbeb074df6b24ade7aa9d5d1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T01:27:42Z",
+  "message": "Dos pruebas del comprobante terminan su show antes de irse",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/siempre-el-show.test.ts",
+    "a": 3,
+    "d": 0
+   }
+  ]
+ },
+ "25914dcbda121753639dd47b7574ea630d4d1649": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T00:47:34Z",
+  "message": "Una etapa del armado que falla no deja a nadie esperando",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/main.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/ui/etapas-del-armado.test.ts",
+    "a": 42,
+    "d": 0
+   },
+   {
+    "f": "src/ui/etapas-del-armado.ts",
+    "a": 14,
+    "d": 2
+   },
+   {
+    "f": "src/ui/toque-temprano.ts",
+    "a": 2,
+    "d": 1
+   }
+  ]
+ },
+ "b9ee70772b7b1180816e4e85f5516f50d8849a0a": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T15:21:12Z",
+  "message": "Separar el armado de la herramienta en etapas (#1000, segunda parte)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/main.ts",
+    "a": 24,
+    "d": 25
+   },
+   {
+    "f": "src/ui/arranque-visual.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/etapas-del-armado.test.ts",
+    "a": 136,
+    "d": 0
+   },
+   {
+    "f": "src/ui/etapas-del-armado.ts",
+    "a": 53,
+    "d": 0
+   },
+   {
+    "f": "src/ui/momentos/momentos.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/enganche.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/stand-sala-recarga.test.ts",
+    "a": 44,
+    "d": 0
+   }
+  ]
+ },
+ "b3f8fdac09dcbd7d09447ae1dcbca6049adfcea7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T00:16:48Z",
+  "message": "La prueba del ingreso mira también el historial y la sesión vacía",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ingreso/portada-inicio.test.ts",
+    "a": 6,
+    "d": 0
+   }
+  ]
+ },
+ "1aee49af83fb87151ee293aa8013488953b66163": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T23:56:12Z",
+  "message": "Las pruebas de los eventos no dependen del día en que corren",
+  "parents": 1,
+  "files": [
+   {
+    "f": "workers/patrocinio/src/eventos-v3.test.ts",
+    "a": 5,
+    "d": 1
+   }
+  ]
+ },
+ "1c849a6586bd72262574d73ccf53425200d56c44": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2026-12-31T23:33:59Z",
+  "message": "Con Sellar esperando, ningún aviso vuelve a leer la cuenta",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/cuenta-lista-flujo-quieta.test.ts",
+    "a": 106,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 14,
+    "d": 6
+   }
+  ]
+ },
+ "5846cd0af480398041fd392d46dbfc9408ca39a1": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T18:07:23Z",
+  "message": "Probar el clic de Sellar cuando alguien que ya ganó vuelve a la lista",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/sellar-orden.test.ts",
+    "a": 61,
+    "d": 30
+   }
+  ]
+ },
+ "1e98cd9a0a7c5700135f355a485b5b7bba50d700": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T18:06:33Z",
+  "message": "Comprobar el ingreso desde la portada sin buscar texto en main.ts",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ingreso/portada-inicio.test.ts",
+    "a": 63,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/portada.test.ts",
+    "a": 0,
+    "d": 7
+   }
+  ]
+ },
+ "a7843021b3eeb6f9eb9c9411767f2e14f184cf05": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T18:06:35Z",
+  "message": "El reloj de la cuenta no vuelve a leer mientras Sellar espera",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/cuenta-lista-flujo-quieta.test.ts",
+    "a": 44,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 4,
+    "d": 1
+   }
+  ]
  }
 }

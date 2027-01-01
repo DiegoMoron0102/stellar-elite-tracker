@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-31T22:58:00+00:00",
+ "generado": "2027-01-01T04:41:45+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15382.35,
-   "per_capita": 15382.35,
-   "commits": 2263,
-   "pts_commits": 14963.35,
-   "dias_activos": 82,
+   "total": 15461.62,
+   "per_capita": 15461.62,
+   "commits": 2276,
+   "pts_commits": 15037.62,
+   "dias_activos": 83,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -439,7 +439,8 @@
    "2026-12-28": 39.48,
    "2026-12-29": 492.3099999999999,
    "2026-12-30": 370.83000000000004,
-   "2026-12-31": 40.22
+   "2026-12-31": 82.63000000000001,
+   "2027-01-01": 31.859999999999996
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -702,7 +703,8 @@
    "2026-12-28": 5,
    "2026-12-29": 65,
    "2026-12-30": 49,
-   "2026-12-31": 5
+   "2026-12-31": 11,
+   "2027-01-01": 7
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -817,6 +819,96 @@
  },
  "commits": [
   {
+   "sha": "7275c16",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T02:52:50Z",
+   "msg": "Lo nuevo del armado se trae junto a las otras piezas de la pantalla",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "7085fc3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T02:18:07Z",
+   "msg": "La prueba de escritura conoce una propiedad más de los estilos",
+   "pts": 2.58,
+   "nota": ""
+  },
+  {
+   "sha": "058a098",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T01:51:47Z",
+   "msg": "Mientras espera al mundo, la mesa escondida no se acomoda",
+   "pts": 4.81,
+   "nota": ""
+  },
+  {
+   "sha": "0b32bd0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T01:27:42Z",
+   "msg": "La mesa se arma en un solo turno, y la barra va detrás",
+   "pts": 6.81,
+   "nota": ""
+  },
+  {
+   "sha": "ab5a142",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T01:27:42Z",
+   "msg": "Dos pruebas del comprobante terminan su show antes de irse",
+   "pts": 3.0,
+   "nota": ""
+  },
+  {
+   "sha": "25914dc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T00:47:34Z",
+   "msg": "Una etapa del armado que falla no deja a nadie esperando",
+   "pts": 7.04,
+   "nota": ""
+  },
+  {
+   "sha": "b3f8fda",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T00:16:48Z",
+   "msg": "La prueba del ingreso mira también el historial y la sesión vacía",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "1aee49a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-31T23:56:12Z",
+   "msg": "Las pruebas de los eventos no dependen del día en que corren",
+   "pts": 3.81,
+   "nota": ""
+  },
+  {
+   "sha": "1c849a6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2026-12-31T23:33:59Z",
+   "msg": "Con Sellar esperando, ningún aviso vuelve a leer la cuenta",
+   "pts": 7.99,
+   "nota": ""
+  },
+  {
    "sha": "6eb395b",
    "team": "Puls3",
    "repo": "Zer0-Knowledge-Hack/puls3",
@@ -897,6 +989,36 @@
    "nota": ""
   },
   {
+   "sha": "5846cd0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T18:07:23Z",
+   "msg": "Probar el clic de Sellar cuando alguien que ya ganó vuelve a la lista",
+   "pts": 7.52,
+   "nota": ""
+  },
+  {
+   "sha": "a784302",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T18:06:35Z",
+   "msg": "El reloj de la cuenta no vuelve a leer mientras Sellar espera",
+   "pts": 6.64,
+   "nota": ""
+  },
+  {
+   "sha": "1e98cd9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T18:06:33Z",
+   "msg": "Comprobar el ingreso desde la portada sin buscar texto en main.ts",
+   "pts": 7.15,
+   "nota": ""
+  },
+  {
    "sha": "eb6dae2",
    "team": "Puls3",
    "repo": "Zer0-Knowledge-Hack/puls3",
@@ -904,6 +1026,16 @@
    "date": "2026-12-31T17:16:25Z",
    "msg": "docs(security): close the testnet multisig rehearsal (#528) (#706)",
    "pts": 7.0,
+   "nota": ""
+  },
+  {
+   "sha": "b9ee707",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T15:21:12Z",
+   "msg": "Separar el armado de la herramienta en etapas (#1000, segunda parte)",
+   "pts": 9.3,
    "nota": ""
   },
   {
