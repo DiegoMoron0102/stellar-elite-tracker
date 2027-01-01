@@ -306403,5 +306403,870 @@
     "d": 1
    }
   ]
+ },
+ "fed067a7979419debd07e4709444f46f989b4cdf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T09:13:13Z",
+  "message": "La llave perdida espera a las otras pestañas y dice el motivo una vez",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 7,
+    "d": 7
+   },
+   {
+    "f": "scripts/lib/sin-prueba-de-llave.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 103,
+    "d": 7
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 34,
+    "d": 22
+   },
+   {
+    "f": "src/ingreso/tecla.ts",
+    "a": 73,
+    "d": 5
+   },
+   {
+    "f": "src/llave/en-el-build.ts",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "src/llave/otra-pestana.test.ts",
+    "a": 80,
+    "d": 0
+   },
+   {
+    "f": "src/llave/otra-pestana.ts",
+    "a": 39,
+    "d": 0
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 101,
+    "d": 8
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 66,
+    "d": 24
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 15,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 34,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 36,
+    "d": 8
+   }
+  ]
+ },
+ "6cddab313ceb865bd94f61ad7772c1d02bc45c81": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T09:13:13Z",
+  "message": "Si el sello vuelve a fallar por la cuenta, lo leído de ella se olvida",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/cuenta-lista-flujo-quieta.test.ts",
+    "a": 20,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 6,
+    "d": 3
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze-proteger.test.ts",
+    "a": 14,
+    "d": 1
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/proteger-flujo.ts",
+    "a": 12,
+    "d": 0
+   }
+  ]
+ },
+ "8cd44d8225293c1a7f4e2260ce727c5f85c1cd03": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2027-01-01T07:10:25Z",
+  "message": "Evitar cuatro formateadores de fecha al abrir la herramienta (#1000, tercera parte)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/alta-textos-con-cobro.ts",
+    "a": 3,
+    "d": 13
+   },
+   {
+    "f": "src/fecha-de-los-terminos.ts",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/fechas-del-arranque.test.ts",
+    "a": 23,
+    "d": 0
+   },
+   {
+    "f": "src/video-desde.ts",
+    "a": 3,
+    "d": 4
+   },
+   {
+    "f": "src/visitas-desde.ts",
+    "a": 3,
+    "d": 3
+   }
+  ]
+ },
+ "071ecb4fa67ff4dcf2d8d193aaf0ae542fc637e3": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2027-01-01T07:11:07Z",
+  "message": "Releer al proteger la cuenta y cuando el sello pide revisarla (#663)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/cuenta-lista-flujo-al-sorteo.test.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo-quieta.test.ts",
+    "a": 52,
+    "d": 0
+   },
+   {
+    "f": "src/ui/cuenta-lista-flujo.ts",
+    "a": 21,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista.test.ts",
+    "a": 5,
+    "d": 1
+   },
+   {
+    "f": "src/ui/cuenta-lista.ts",
+    "a": 4,
+    "d": 3
+   },
+   {
+    "f": "src/ui/proteger-flujo.ts",
+    "a": 1,
+    "d": 1
+   }
+  ]
+ },
+ "e595754d99ae1ce4f294ac2b612ed280bf8e5b9d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2027-01-01T07:05:37Z",
+  "message": "Conservar la cuenta durante el sorteo y explicar cada pérdida de llave (#663)",
+  "parents": 1,
+  "files": [
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 18,
+    "d": 5
+   },
+   {
+    "f": "src/ingreso/entrada.test.ts",
+    "a": 132,
+    "d": 8
+   },
+   {
+    "f": "src/ingreso/entrada.ts",
+    "a": 33,
+    "d": 18
+   },
+   {
+    "f": "src/ingreso/tecla.ts",
+    "a": 7,
+    "d": 1
+   },
+   {
+    "f": "src/llave/pagina.test.ts",
+    "a": 61,
+    "d": 2
+   },
+   {
+    "f": "src/llave/pagina.ts",
+    "a": 30,
+    "d": 9
+   },
+   {
+    "f": "src/llave/sin-resolver.test.ts",
+    "a": 11,
+    "d": 0
+   },
+   {
+    "f": "src/llave/sin-resolver.ts",
+    "a": 14,
+    "d": 0
+   },
+   {
+    "f": "src/ui/llave-sello.test.ts",
+    "a": 60,
+    "d": 1
+   },
+   {
+    "f": "src/ui/llave-sello.ts",
+    "a": 26,
+    "d": 5
+   }
+  ]
+ },
+ "f89b3b6751c1a5959361ff4fa18399451f3bda87": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T08:10:34Z",
+  "message": "Los auditores miran la Piñata en un celular y cuentan bien los toques\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos.md",
+    "a": 3,
+    "d": 2
+   },
+   {
+    "f": "docs/ux.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/audit-flujo.mjs",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 11,
+    "d": 11
+   },
+   {
+    "f": "scripts/lib/comprension-conocidas.mjs",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/comprension-pagina.mjs",
+    "a": 3,
+    "d": 11
+   },
+   {
+    "f": "scripts/lib/delatores-nombres.mjs",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/delatores-nombres.test.mjs",
+    "a": 9,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/toques-contados.d.mts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/toques-contados.mjs",
+    "a": 19,
+    "d": 0
+   },
+   {
+    "f": "src/auditores-toques.test.ts",
+    "a": 14,
+    "d": 1
+   }
+  ]
+ },
+ "6245dc391d92c24ce00438a20aae94644d2dcff7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T08:10:33Z",
+  "message": "La lista de quienes ganaron no parte un apellido ancho\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/letra-agrandada.test.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 35,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 15,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 2,
+    "d": 2
+   }
+  ]
+ },
+ "3c95e320573b5c8800269c8ae8c5ef0883e03bbf": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T08:10:32Z",
+  "message": "En la ruleta, el nombre que señala la flecha va con su ancho entero\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.test.ts",
+    "a": 37,
+    "d": 5
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.ts",
+    "a": 26,
+    "d": 8
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 5,
+    "d": 7
+   }
+  ]
+ },
+ "0cd170f212d2fffe44c5e5b76c224d3e8f47d221": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T08:10:32Z",
+  "message": "En la Piñata nadie aparece ni se va de golpe, y el piso queda libre\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/pinata.md",
+    "a": 18,
+    "d": 5
+   },
+   {
+    "f": "src/games/pixi/pinata-labels.test.ts",
+    "a": 28,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-labels.ts",
+    "a": 32,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-piso.test.ts",
+    "a": 105,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/pinata-piso.ts",
+    "a": 107,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.test.ts",
+    "a": 83,
+    "d": 9
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.ts",
+    "a": 88,
+    "d": 9
+   },
+   {
+    "f": "src/games/pixi/pinata-salidas.test.ts",
+    "a": 265,
+    "d": 11
+   },
+   {
+    "f": "src/games/pixi/pinata.ts",
+    "a": 131,
+    "d": 56
+   },
+   {
+    "f": "src/games/pixi/salida-vista.test.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/salida-vista.ts",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "src/games/pixi/salida.ts",
+    "a": 2,
+    "d": 0
+   },
+   {
+    "f": "src/games/tres/pinata-3d-baja.test.ts",
+    "a": 194,
+    "d": 11
+   },
+   {
+    "f": "src/games/tres/pinata-3d-ronda.ts",
+    "a": 146,
+    "d": 74
+   },
+   {
+    "f": "src/games/tres/pinata-3d-tipos.ts",
+    "a": 5,
+    "d": 0
+   }
+  ]
+ },
+ "16aeee064aad77cb35eba8dcda0ce5f0eb81c317": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T22:21:29Z",
+  "message": "La Piñata en el celular muestra a quienes esperan y les pasa el lugar\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/pinata.md",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "scripts/lib/comprension-conocidas.mjs",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-labels.ts",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.test.ts",
+    "a": 11,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/pinata-ronda.ts",
+    "a": 12,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/pinata.ts",
+    "a": 33,
+    "d": 20
+   },
+   {
+    "f": "src/games/tres/pinata-3d-ronda.ts",
+    "a": 66,
+    "d": 5
+   }
+  ]
+ },
+ "43cb2e99a18322aa923b450b166ccf652764cfb7": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T15:28:39Z",
+  "message": "La lista del show agranda los nombres en el celular cuando ganan muchos\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/show/ganaron.test.ts",
+    "a": 30,
+    "d": 1
+   },
+   {
+    "f": "src/ui/show/ganaron.ts",
+    "a": 10,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.css",
+    "a": 1,
+    "d": 0
+   },
+   {
+    "f": "src/ui/show/show.ts",
+    "a": 1,
+    "d": 0
+   }
+  ]
+ },
+ "cbd13e32f7c19b80982c092691be47bb9a8cf98e": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T21:24:26Z",
+  "message": "El auditor de flujo cuenta los toques del ingreso propio\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/ux.md",
+    "a": 2,
+    "d": 2
+   },
+   {
+    "f": "scripts/audit-flujo.mjs",
+    "a": 4,
+    "d": 2
+   },
+   {
+    "f": "scripts/lib/auditoria-llave.mjs",
+    "a": 244,
+    "d": 63
+   },
+   {
+    "f": "scripts/lib/toques-contados.d.mts",
+    "a": 22,
+    "d": 0
+   },
+   {
+    "f": "scripts/lib/toques-contados.mjs",
+    "a": 32,
+    "d": 0
+   },
+   {
+    "f": "src/auditores-toques.test.ts",
+    "a": 30,
+    "d": 0
+   },
+   {
+    "f": "src/ingreso/toques.ts",
+    "a": 7,
+    "d": 5
+   }
+  ]
+ },
+ "34f1f6de3e0a304af0fdfbbb3e61edeb5504821b": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-30T22:54:40Z",
+  "message": "fix(ruleta): resaltar el nombre que señala la flecha en el celular\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "docs/juegos/ruleta.md",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/comprension-conocidas.mjs",
+    "a": 0,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/delatores-nombres.mjs",
+    "a": 2,
+    "d": 1
+   },
+   {
+    "f": "scripts/lib/delatores-nombres.test.mjs",
+    "a": 6,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel-lugares.test.ts",
+    "a": 3,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/wheel-lugares.ts",
+    "a": 3,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.test.ts",
+    "a": 10,
+    "d": 1
+   },
+   {
+    "f": "src/games/pixi/wheel-nombres.ts",
+    "a": 4,
+    "d": 0
+   },
+   {
+    "f": "src/games/pixi/wheel.ts",
+    "a": 6,
+    "d": 4
+   }
+  ]
+ },
+ "9f92612b593e03a288617fa8a9d0be08da4b93bd": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T06:21:28Z",
+  "message": "Con cualquier aviso de la red se ven la gente, los premios y la tecla\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/avisos-de-la-herramienta.css",
+    "a": 46,
+    "d": 0
+   },
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 82,
+    "d": 19
+   },
+   {
+    "f": "src/ui/mundo/a-la-vista.test.ts",
+    "a": 4,
+    "d": 1
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 43,
+    "d": 13
+   }
+  ]
+ },
+ "700555e8450f6d143067c9188536b3360e165e1d": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T06:21:27Z",
+  "message": "Seguir sin sello no insiste con la otra cuenta si se sella con llave\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/ui/freeze-propia-sin-grande.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/ui/freeze.ts",
+    "a": 5,
+    "d": 4
+   },
+   {
+    "f": "src/ui/red.test.ts",
+    "a": 71,
+    "d": 1
+   },
+   {
+    "f": "src/ui/red.ts",
+    "a": 23,
+    "d": 3
+   }
+  ]
+ },
+ "225fe4251319077815da9496865f9d5126895f27": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T06:21:27Z",
+  "message": "El QR de pago se lee con el zoom al 200 %, con Abrir al lado\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/styles.css",
+    "a": 5,
+    "d": 0
+   },
+   {
+    "f": "src/ui/pago-panel.test.ts",
+    "a": 3,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pago-panel.ts",
+    "a": 7,
+    "d": 6
+   },
+   {
+    "f": "src/ui/qr-fijo.test.ts",
+    "a": 80,
+    "d": 2
+   },
+   {
+    "f": "src/ui/qr.ts",
+    "a": 39,
+    "d": 10
+   }
+  ]
+ },
+ "e2de83108ffd53f13942ff39d55466cad1287483": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "nema1502",
+  "date": "2027-01-01T06:21:26Z",
+  "message": "Quien entra después de un cambio de cuenta no ve la de antes\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/stellar/pollar-guardado.ts",
+    "a": 94,
+    "d": 19
+   },
+   {
+    "f": "src/stellar/pollar-salir-pendiente.test.ts",
+    "a": 64,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar-soltar.test.ts",
+    "a": 16,
+    "d": 0
+   },
+   {
+    "f": "src/stellar/wallet-pollar.ts",
+    "a": 5,
+    "d": 3
+   },
+   {
+    "f": "src/ui/salir-cierra-el-proveedor.test.ts",
+    "a": 294,
+    "d": 5
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 67,
+    "d": 22
+   }
+  ]
+ },
+ "a6cd7be3ed25036ec817296a4480f5116270e766": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T15:56:25Z",
+  "message": "Los avisos de red dejan ver a la gente y no prometen seguir al salir\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/sitio/a-la-vista.test.ts",
+    "a": 13,
+    "d": 4
+   },
+   {
+    "f": "src/ui/freeze-sin-internet.test.ts",
+    "a": 17,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/a-la-vista.test.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/despues.test.ts",
+    "a": 26,
+    "d": 0
+   },
+   {
+    "f": "src/ui/mundo/mundo.css",
+    "a": 17,
+    "d": 6
+   },
+   {
+    "f": "src/ui/mundo/mundo.ts",
+    "a": 13,
+    "d": 0
+   },
+   {
+    "f": "src/ui/sello-sin-internet.ts",
+    "a": 14,
+    "d": 1
+   }
+  ]
+ },
+ "e93518727b3ee099cb263525d914ca5d6d801c19": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T15:23:38Z",
+  "message": "Mostrar el respaldo al abrir la app y ajustar el QR en pantallas bajas\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/styles.css",
+    "a": 1,
+    "d": 1
+   },
+   {
+    "f": "src/ui/pago-panel.test.ts",
+    "a": 29,
+    "d": 3
+   },
+   {
+    "f": "src/ui/pago-panel.ts",
+    "a": 17,
+    "d": 11
+   }
+  ]
+ },
+ "f5afaca4040efca26e1cf527010f4d1b06c19a28": {
+  "team": "Tinkazo",
+  "repo": "nema1502/tinkazo",
+  "author": "GuidoSV7",
+  "date": "2026-12-31T15:23:03Z",
+  "message": "Distinguir Usar otra cuenta de Salir en la cabecera\r",
+  "parents": 1,
+  "files": [
+   {
+    "f": "src/stellar/pollar-guardado.ts",
+    "a": 18,
+    "d": 0
+   },
+   {
+    "f": "src/ui/salir-cierra-el-proveedor.test.ts",
+    "a": 68,
+    "d": 0
+   },
+   {
+    "f": "src/ui/wallet-ui.ts",
+    "a": 14,
+    "d": 5
+   }
+  ]
  }
 }

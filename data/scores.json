@@ -1,14 +1,14 @@
 {
- "generado": "2027-01-01T04:41:45+00:00",
+ "generado": "2027-01-01T14:12:01+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15461.62,
-   "per_capita": 15461.62,
-   "commits": 2276,
-   "pts_commits": 15037.62,
+   "total": 15624.01,
+   "per_capita": 15624.01,
+   "commits": 2296,
+   "pts_commits": 15200.01,
    "dias_activos": 83,
    "contribuidores": [
     "GuidoSV7",
@@ -438,9 +438,9 @@
    "2026-12-26": 344.0099999999999,
    "2026-12-28": 39.48,
    "2026-12-29": 492.3099999999999,
-   "2026-12-30": 370.83000000000004,
-   "2026-12-31": 82.63000000000001,
-   "2027-01-01": 31.859999999999996
+   "2026-12-30": 395.31000000000006,
+   "2026-12-31": 111.77000000000001,
+   "2027-01-01": 140.63000000000002
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -702,9 +702,9 @@
    "2026-12-26": 52,
    "2026-12-28": 5,
    "2026-12-29": 65,
-   "2026-12-30": 49,
-   "2026-12-31": 11,
-   "2027-01-01": 7
+   "2026-12-30": 52,
+   "2026-12-31": 15,
+   "2027-01-01": 20
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -818,6 +818,136 @@
   }
  },
  "commits": [
+  {
+   "sha": "fed067a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T09:13:13Z",
+   "msg": "La llave perdida espera a las otras pestañas y dice el motivo una vez",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6cddab3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T09:13:13Z",
+   "msg": "Si el sello vuelve a fallar por la cuenta, lo leído de ella se olvida",
+   "pts": 7.09,
+   "nota": ""
+  },
+  {
+   "sha": "f89b3b6",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T08:10:34Z",
+   "msg": "Los auditores miran la Piñata en un celular y cuentan bien los toques\r",
+   "pts": 7.73,
+   "nota": ""
+  },
+  {
+   "sha": "6245dc3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T08:10:33Z",
+   "msg": "La lista de quienes ganaron no parte un apellido ancho\r",
+   "pts": 6.86,
+   "nota": ""
+  },
+  {
+   "sha": "3c95e32",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T08:10:32Z",
+   "msg": "En la ruleta, el nombre que señala la flecha va con su ancho entero\r",
+   "pts": 7.51,
+   "nota": ""
+  },
+  {
+   "sha": "0cd170f",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T08:10:32Z",
+   "msg": "En la Piñata nadie aparece ni se va de golpe, y el piso queda libre\r",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "071ecb4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2027-01-01T07:11:07Z",
+   "msg": "Releer al proteger la cuenta y cuando el sello pide revisarla (#663)",
+   "pts": 7.67,
+   "nota": ""
+  },
+  {
+   "sha": "8cd44d8",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2027-01-01T07:10:25Z",
+   "msg": "Evitar cuatro formateadores de fecha al abrir la herramienta (#1000, tercera parte)",
+   "pts": 7.17,
+   "nota": ""
+  },
+  {
+   "sha": "e595754",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2027-01-01T07:05:37Z",
+   "msg": "Conservar la cuenta durante el sorteo y explicar cada pérdida de llave (#663)",
+   "pts": 9.79,
+   "nota": ""
+  },
+  {
+   "sha": "9f92612",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T06:21:28Z",
+   "msg": "Con cualquier aviso de la red se ven la gente, los premios y la tecla\r",
+   "pts": 8.71,
+   "nota": ""
+  },
+  {
+   "sha": "700555e",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T06:21:27Z",
+   "msg": "Seguir sin sello no insiste con la otra cuenta si se sella con llave\r",
+   "pts": 7.95,
+   "nota": ""
+  },
+  {
+   "sha": "225fe42",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T06:21:27Z",
+   "msg": "El QR de pago se lee con el zoom al 200 %, con Abrir al lado\r",
+   "pts": 8.29,
+   "nota": ""
+  },
+  {
+   "sha": "e2de831",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T06:21:26Z",
+   "msg": "Quien entra después de un cambio de cuenta no ve la de antes\r",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "7275c16",
    "team": "Tinkazo",
@@ -1026,6 +1156,46 @@
    "date": "2026-12-31T17:16:25Z",
    "msg": "docs(security): close the testnet multisig rehearsal (#528) (#706)",
    "pts": 7.0,
+   "nota": ""
+  },
+  {
+   "sha": "a6cd7be",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T15:56:25Z",
+   "msg": "Los avisos de red dejan ver a la gente y no prometen seguir al salir\r",
+   "pts": 7.97,
+   "nota": ""
+  },
+  {
+   "sha": "43cb2e9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T15:28:39Z",
+   "msg": "La lista del show agranda los nombres en el celular cuando ganan muchos\r",
+   "pts": 6.46,
+   "nota": ""
+  },
+  {
+   "sha": "e935187",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T15:23:38Z",
+   "msg": "Mostrar el respaldo al abrir la app y ajustar el QR en pantallas bajas\r",
+   "pts": 6.98,
+   "nota": ""
+  },
+  {
+   "sha": "f5afaca",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-31T15:23:03Z",
+   "msg": "Distinguir Usar otra cuenta de Salir en la cabecera\r",
+   "pts": 7.73,
    "nota": ""
   },
   {
@@ -1239,6 +1409,16 @@
    "nota": ""
   },
   {
+   "sha": "34f1f6d",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T22:54:40Z",
+   "msg": "fix(ruleta): resaltar el nombre que señala la flecha en el celular\r",
+   "pts": 6.49,
+   "nota": ""
+  },
+  {
    "sha": "0b69b28",
    "team": "Tinkazo",
    "repo": "nema1502/tinkazo",
@@ -1246,6 +1426,16 @@
    "date": "2026-12-30T22:51:36Z",
    "msg": "Lo que se manda invita a ver el show, y no dice quién ganó (#1130)",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "16aeee0",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T22:21:29Z",
+   "msg": "La Piñata en el celular muestra a quienes esperan y les pasa el lugar\r",
+   "pts": 8.3,
    "nota": ""
   },
   {
@@ -1266,6 +1456,16 @@
    "date": "2026-12-30T21:27:20Z",
    "msg": "Lo que faltaba para que los tres anden juntos en el camino de sellar",
    "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "cbd13e3",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "GuidoSV7",
+   "date": "2026-12-30T21:24:26Z",
+   "msg": "El auditor de flujo cuenta los toques del ingreso propio\r",
+   "pts": 9.69,
    "nota": ""
   },
   {
