@@ -1,15 +1,15 @@
 {
- "generado": "2027-01-01T23:00:53+00:00",
+ "generado": "2027-01-02T04:06:28+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15633.59,
-   "per_capita": 15633.59,
-   "commits": 2298,
-   "pts_commits": 15209.59,
-   "dias_activos": 83,
+   "total": 15694.96,
+   "per_capita": 15694.96,
+   "commits": 2307,
+   "pts_commits": 15265.96,
+   "dias_activos": 84,
    "contribuidores": [
     "GuidoSV7",
     "muimui69",
@@ -440,7 +440,8 @@
    "2026-12-29": 492.3099999999999,
    "2026-12-30": 395.31000000000006,
    "2026-12-31": 111.77000000000001,
-   "2027-01-01": 150.21000000000004
+   "2027-01-01": 163.21000000000004,
+   "2027-01-02": 43.37
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -704,7 +705,8 @@
    "2026-12-29": 65,
    "2026-12-30": 52,
    "2026-12-31": 15,
-   "2027-01-01": 22
+   "2027-01-01": 26,
+   "2027-01-02": 5
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -818,6 +820,96 @@
   }
  },
  "commits": [
+  {
+   "sha": "69b28b7",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T04:02:27Z",
+   "msg": "La bolsa del día alcanza para todos y la hora no queda a la vista (#1162)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "7458b22",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T02:53:11Z",
+   "msg": "La página del celular vuelve a tener lugar en su tope de peso (#1165)",
+   "pts": 9.2,
+   "nota": ""
+  },
+  {
+   "sha": "a98cf06",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T01:14:16Z",
+   "msg": "Todo se lee, cada botón contesta y la Navidad termina el 31",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "9bc4296",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T00:52:13Z",
+   "msg": "Los ritmos se escuchan en tres estilos, para elegir el de la casa",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "6ce60fc",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T00:29:19Z",
+   "msg": "Los servicios aceptan el costo nuevo de mandar un premio",
+   "pts": 4.17,
+   "nota": ""
+  },
+  {
+   "sha": "3119cc4",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T23:04:59Z",
+   "msg": "La marca de la empresa, en grande detrás de quienes ganaron",
+   "pts": 1.0,
+   "nota": "import masivo (70 archivos)"
+  },
+  {
+   "sha": "3c76c51",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T23:04:28Z",
+   "msg": "La herramienta no dice quién ganó antes de su show",
+   "pts": 1.0,
+   "nota": "import masivo (65 archivos)"
+  },
+  {
+   "sha": "4d15036",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T23:04:23Z",
+   "msg": "En el en vivo quién ganó se descubre viendo el show",
+   "pts": 1.0,
+   "nota": "import masivo (57 archivos)"
+  },
+  {
+   "sha": "940b97a",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-01T23:04:14Z",
+   "msg": "La página de un evento se descubre con su show",
+   "pts": 10,
+   "nota": ""
+  },
   {
    "sha": "811e05f",
    "team": "Tinkazo",
