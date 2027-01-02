@@ -1,14 +1,14 @@
 {
- "generado": "2027-01-02T04:06:28+00:00",
+ "generado": "2027-01-02T12:49:20+00:00",
  "programa": "Stellar Elite",
  "start_date": "2026-09-02T00:00:00Z",
  "teams": [
   {
    "name": "Tinkazo",
-   "total": 15694.96,
-   "per_capita": 15694.96,
-   "commits": 2307,
-   "pts_commits": 15265.96,
+   "total": 15707.96,
+   "per_capita": 15707.96,
+   "commits": 2311,
+   "pts_commits": 15278.96,
    "dias_activos": 84,
    "contribuidores": [
     "GuidoSV7",
@@ -441,7 +441,7 @@
    "2026-12-30": 395.31000000000006,
    "2026-12-31": 111.77000000000001,
    "2027-01-01": 163.21000000000004,
-   "2027-01-02": 43.37
+   "2027-01-02": 56.37
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1.0,
@@ -706,7 +706,7 @@
    "2026-12-30": 52,
    "2026-12-31": 15,
    "2027-01-01": 26,
-   "2027-01-02": 5
+   "2027-01-02": 9
   },
   "CompraGasolinaBidon": {
    "2026-09-06": 1,
@@ -820,6 +820,46 @@
   }
  },
  "commits": [
+  {
+   "sha": "cd85caa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T07:20:06Z",
+   "msg": "Entrar con la huella en un aparato ya preparado, todavía apagado (#1170)",
+   "pts": 1.0,
+   "nota": "import masivo (106 archivos)"
+  },
+  {
+   "sha": "04638f9",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T05:51:48Z",
+   "msg": "Una huella al entrar y ninguna al sortear, todavía apagado (#1169)",
+   "pts": 1.0,
+   "nota": "import masivo (68 archivos)"
+  },
+  {
+   "sha": "ca4f4aa",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T05:17:22Z",
+   "msg": "Quien vuelve a la lista juega, y todos sus celulares se enteran (#1168)",
+   "pts": 10,
+   "nota": ""
+  },
+  {
+   "sha": "3a45174",
+   "team": "Tinkazo",
+   "repo": "nema1502/tinkazo",
+   "author": "nema1502",
+   "date": "2027-01-02T04:49:20Z",
+   "msg": "Los dólares cobrados pasan solos de Polygon a Stellar, todavía apagado (#1163)",
+   "pts": 1.0,
+   "nota": "import masivo (67 archivos)"
+  },
   {
    "sha": "69b28b7",
    "team": "Tinkazo",
